@@ -1,0 +1,11 @@
+---
+import Play from './Play.astro';
+import { t } from '../lib.mjs';
+const { num, name, side, color, audio, lang } = Astro.props;
+---
+<div class="sec-head">
+  <span class="sec-num" style={color ? `color:${color}` : undefined}>/ {num}</span>
+  <span class="sec-name" style={color && Astro.props.tint ? `color:${color}` : undefined}>{name}</span>
+  {audio && <Play k={audio} lang={lang} label={`${t(lang).listenSection}: ${name}`} />}
+  {side && <span class="sec-side caps">{side}</span>}
+</div>

@@ -1,0 +1,16 @@
+---
+const { n, row = false, tag = 'h3' } = Astro.props;
+const H = tag;
+const ext = !n.internal;
+---
+{row ? (
+  <a class="news-row" href={n.href} style={`--c:${n.color}`} rel={ext ? 'noopener' : undefined} data-news data-cat={n.category} data-text={`${n.title} ${n.summary} ${n.source} ${n.cat} ${n.dateLabel}`}>
+    <span class="meta"><b>{n.date ? <time datetime={n.date}>{n.dateLabel}</time> : n.dateLabel}</b><span>{n.source}</span><i>{n.cat}</i></span>
+    <span class="txt"><H>{n.title}</H><p>{n.summary}</p><span class="more">{n.cta}</span></span>
+  </a>
+) : (
+  <a class="news" href={n.href} style={`--c:${n.color}`} rel={ext ? 'noopener' : undefined}>
+    <span class="news-meta"><span>{n.source} · {n.date ? <time datetime={n.date}>{n.dateLabel}</time> : n.dateLabel}</span><b>{n.cat}</b></span>
+    <H>{n.title}</H><p>{n.summary}</p><span class="more">{n.cta}</span>
+  </a>
+)}

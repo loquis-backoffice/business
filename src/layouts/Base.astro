@@ -1,0 +1,99 @@
+---
+import '@fontsource-variable/dm-sans';
+import '@fontsource-variable/josefin-sans';
+import '../styles/site.css';
+import { LANGS, LANG_NAMES, HREFLANG, SITE, url } from '../config.mjs';
+import { t } from '../lib.mjs';
+import { institutions } from '../data/home.mjs';
+import analytics from '../snippets/analytics.html?raw';
+import iubenda from '../snippets/iubenda.html?raw';
+
+const { lang, title, description, alternates, canonical, image = '/img/hero-civita.webp', jsonld = [], light = false } = Astro.props;
+const d = t(lang);
+const abs = (p) => new URL(p, Astro.site).href;
+const self = canonical || Astro.url.pathname;
+const alts = alternates || Object.fromEntries(LANGS.map((l) => [l, url(l, 'home')]));
+const home = url(lang, 'home');
+const org = {
+  '@type': 'Organization', '@id': abs('/#organization'), name: 'Loquis', legalName: SITE.legalName, url: abs(home),
+  logo: abs('/img/loquis-logo.svg'), foundingDate: SITE.foundingDate, email: SITE.email, description: d.meta.orgDescription,
+  sameAs: [SITE.consumerSite, SITE.social.facebook, SITE.social.instagram, SITE.social.linkedin],
+};
+const site = { '@type': 'WebSite', '@id': abs('/#website'), name: SITE.name, url: abs(home), inLanguage: lang, publisher: { '@id': abs('/#organization') } };
+const graph = JSON.stringify({ '@context': 'https://schema.org', '@graph': [org, site, ...jsonld] });
+const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+{!SITE.indexable && <meta name="robots" content="noindex, nofollow">}
+<link rel="canonical" href={abs(self)}>
+{Object.entries(alts).map(([l, p]) => <link rel="alternate" hreflang={HREFLANG[l]} href={abs(p)}>)}
+{alts.it && <link rel="alternate" hreflang="x-default" href={abs(alts.it)}>}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content={SITE.name}>
+<meta property="og:locale" content={d.locale}>
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={abs(self)}>
+<meta property="og:image" content={abs(image)}>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json" set:html={graph}></script>
+{hasSnippet(iubenda) && <Fragment set:html={iubenda} />}
+{hasSnippet(analytics) && <Fragment set:html={analytics} />}
+</head>
+<body>
+<a class="skip" href="#contenuto">↓</a>
+<nav class="nav" aria-label={d.nav.label}>
+  <a class="nav-logo" href={home} aria-label={d.nav.home}><img src="/img/loquis-logo.svg" alt="Loquis" width="132" height="28"></a>
+  <div class="nav-links" id="nav-links">
+    <a href={home + '#produzione'}>{d.nav.factory}</a>
+    <a href={home + '#soluzioni'}>{d.nav.solutions}</a>
+    <a href={home + '#progetti'}>{d.nav.projects}</a>
+    <a href={home + '#osservatorio'}>{d.nav.observatory}</a>
+    <a href={home + '#chi-siamo'}>{d.nav.about}</a>
+  </div>
+  <div class="nav-side">
+    <div class="nav-lang" role="group" aria-label={d.nav.language}>
+      {Object.entries(alts).map(([l, p]) => <a href={p} hreflang={l} lang={l} aria-label={LANG_NAMES[l]} aria-current={l === lang ? 'true' : undefined}>{l}</a>)}
+    </div>
+    <a class="btn nav-cta" href={home + '#modulo'}>{d.nav.contact} ↗</a>
+    <button type="button" class="nav-toggle" aria-label={d.nav.menu} aria-expanded="false" aria-controls="nav-links">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+    </button>
+  </div>
+</nav>
+<main id="contenuto" class={light ? 'light' : undefined}>
+<slot />
+</main>
+<section class="inst" aria-label={d.inst.aria}>
+  <span set:html={d.inst.label}></span>
+  {institutions.map(([alt, file, w]) => <img src={'/img/inst/' + file} alt={alt} width={w} height="32" loading="lazy">)}
+</section>
+<footer class="footer">
+  <span>{d.footer.trademark}</span>
+  <nav aria-label="Footer">
+    <a href={url(lang, 'privacy')}>{d.footer.privacy}</a>
+    <a href={url(lang, 'cookie')}>{d.footer.cookie}</a>
+    <a href={url(lang, 'accessibility')}>{d.footer.accessibility}</a>
+    <a href={SITE.social.facebook} rel="noopener">Facebook</a>
+    <a href={SITE.social.instagram} rel="noopener">Instagram</a>
+    <a href={SITE.social.linkedin} rel="noopener">LinkedIn</a>
+  </nav>
+</footer>
+<script>
+  const btn = document.querySelector('.nav-toggle');
+  const links = document.getElementById('nav-links');
+  if (btn && links) {
+    const set = (open) => { links.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', String(open)); };
+    btn.addEventListener('click', () => set(!links.classList.contains('is-open')));
+    links.addEventListener('click', () => set(false));
+  }
+</script>
+</body>
+</html>

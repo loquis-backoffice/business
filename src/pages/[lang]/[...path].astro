@@ -1,0 +1,141 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsCard from '../../components/NewsCard.astro';
+import { LANGS, ROUTES, SITE, url } from '../../config.mjs';
+import { t, getNews, getPress, getCases, formatDate } from '../../lib.mjs';
+
+export function getStaticPaths() {
+  const out = [];
+  const alts = (key, slug) => Object.fromEntries(LANGS.map((l) => [l, url(l, key, slug)]));
+  for (const lang of LANGS) {
+    for (const key of ['magazine', 'press', 'privacy', 'cookie', 'accessibility']) {
+      out.push({ params: { lang, path: ROUTES[key][lang] }, props: { kind: key, alternates: alts(key) } });
+    }
+    for (const p of getPress()) {
+      out.push({ params: { lang, path: `${ROUTES.press[lang]}/${p.slug}` }, props: { kind: 'pressItem', slug: p.slug, alternates: alts('press', p.slug) } });
+    }
+    for (const c of getCases(lang)) {
+      out.push({ params: { lang, path: `${ROUTES.cases[lang]}/${c.slug}` }, props: { kind: 'case', slug: c.slug, alternates: alts('cases', c.slug) } });
+    }
+  }
+  return out;
+}
+
+const { lang } = Astro.params;
+const { kind, slug, alternates } = Astro.props;
+const d = t(lang);
+const abs = (p) => new URL(p, Astro.site).href;
+const home = url(lang, 'home');
+
+const news = kind === 'magazine' ? getNews(lang) : [];
+const press = kind === 'press' || kind === 'pressItem' ? getPress() : [];
+const item = kind === 'pressItem' ? press.find((p) => p.slug === slug) : null;
+const cs = kind === 'case' ? getCases(lang).find((c) => c.slug === slug) : null;
+const cats = kind === 'magazine' ? [...new Set(news.map((n) => n.category))] : [];
+
+let title = '', description = '', jsonld = [], canonical, image;
+if (kind === 'magazine') {
+  title = d.magazine.title; description = d.magazine.description;
+  jsonld = [{ '@type': 'CollectionPage', name: d.magazine.label, url: abs(url(lang, 'magazine')), inLanguage: lang,
+    mainEntity: { '@type': 'ItemList', itemListElement: news.map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: n.internal ? abs(n.href) : n.href, name: n.title })) } }];
+} else if (kind === 'press') {
+  title = d.press.title; description = d.press.description;
+} else if (kind === 'pressItem') {
+  title = `${item.title} | ${d.press.label} | Loquis`; description = item.summary;
+  // Le uscite stampa sono scritte in italiano: le versioni nelle altre lingue rimandano a quella italiana.
+  canonical = url('it', 'press', slug);
+  jsonld = [{ '@type': 'NewsArticle', headline: item.title, datePublished: item.date, description: item.summary, inLanguage: 'it',
+    url: abs(canonical), publisher: { '@id': abs('/#organization') }, isBasedOn: item.sourceUrl || undefined }];
+} else if (kind === 'case') {
+  title = `${cs.title} | ${d.cases.label} | Loquis`; description = cs.summary; image = cs.image;
+  jsonld = [{ '@type': 'Article', headline: cs.title, description: cs.summary, image: abs(cs.image), inLanguage: lang, url: abs(cs.href),
+    author: { '@id': abs('/#organization') }, publisher: { '@id': abs('/#organization') }, about: cs.client }];
+} else {
+  title = `${d.legal[kind].title} | Loquis`; description = d.legal[kind].description;
+}
+---
+<Base lang={lang} title={title} description={description} alternates={alternates} canonical={canonical} image={image} jsonld={jsonld} light>
+  <div class="section">
+    {kind === 'magazine' && (<Fragment>
+      <a class="caps back" href={home + '#osservatorio'}>← {d.magazine.back}</a>
+      <div class="sec-head" style="margin-top:40px;margin-bottom:32px"><span class="sec-num accent-dark">/ MG</span><span class="sec-name">{d.magazine.label}</span><span class="sec-side caps">{d.magazine.side}</span></div>
+      <div class="page-head"><h1 set:html={d.magazine.h1}></h1><p>{d.magazine.intro}</p></div>
+      <div class="tools">
+        <label class="field">{d.magazine.search}<input type="search" id="mg-q" placeholder={d.magazine.placeholder}></label>
+        <div class="chips" role="group" aria-label={d.magazine.filter}>
+          <button type="button" class="chip" data-cat="" aria-pressed="true">{d.magazine.all}</button>
+          {cats.map((c) => <button type="button" class="chip" data-cat={c} aria-pressed="false">{d.obs.cat[c]}</button>)}
+        </div>
+      </div>
+      <p class="count caps" role="status" id="mg-count" data-one={d.magazine.one} data-many={d.magazine.many}>{news.length} {news.length === 1 ? d.magazine.one : d.magazine.many}</p>
+      <div id="mg-list">{news.map((n) => <NewsCard n={n} row tag="h2" />)}</div>
+      <p id="mg-empty" hidden style="border-top:1px solid #cdd5c8;padding:40px 0;font-size:17px;color:#3f4a3f">{d.magazine.empty}</p>
+    </Fragment>)}
+
+    {kind === 'press' && (<Fragment>
+      <a class="caps back" href={home + '#osservatorio'}>← {d.magazine.back}</a>
+      <div class="sec-head" style="margin-top:40px;margin-bottom:32px"><span class="sec-num accent-dark">/ RS</span><span class="sec-name">{d.press.label}</span><span class="sec-side caps">{d.press.side}</span></div>
+      <div class="page-head"><h1 set:html={d.press.h1}></h1><p>{d.press.intro}</p></div>
+      {press.length === 0 && <p style="border-top:1px solid #cdd5c8;padding:40px 0;font-size:17px;color:#3f4a3f">{d.press.empty}</p>}
+      {press.map((p) => (
+        <a class="news-row" href={url(lang, 'press', p.slug)} style="--c:#006d32">
+          <span class="meta"><b><time datetime={p.date}>{formatDate(p.date, lang)}</time></b><span>{p.source}</span></span>
+          <span class="txt"><h2>{p.title}</h2><p>{p.summary}</p><span class="more">{d.press.read} →</span></span>
+        </a>
+      ))}
+    </Fragment>)}
+
+    {kind === 'pressItem' && (<Fragment>
+      <a class="caps back" href={url(lang, 'press')}>← {d.press.back}</a>
+      <article class="prose" style="margin-top:40px" lang="it">
+        <p class="caps kicker">{item.source} · <time datetime={item.date}>{formatDate(item.date, lang)}</time></p>
+        <h1>{item.title}</h1>
+        <p style="font-size:20px;color:#3f4a3f">{item.summary}</p>
+        <item.Content />
+        {item.sourceUrl && <p><a class="btn btn-line" href={item.sourceUrl} rel="noopener">{d.press.source} ↗</a></p>}
+      </article>
+    </Fragment>)}
+
+    {kind === 'case' && (<Fragment>
+      <a class="caps back" href={home + '#progetti'}>← {d.cases.back}</a>
+      <article class="prose" style="margin-top:40px">
+        <p class="caps kicker">{d.proj.caseKicker} · {cs.client}</p>
+        <h1>{cs.title}</h1>
+        <p style="font-size:20px;color:#3f4a3f">{cs.summary}</p>
+        <img src={cs.image} alt={cs.imageAlt} width="1280" height="720">
+        {cs.body.map((p) => <p>{p}</p>)}
+        <p><a class="btn" href={home + '#modulo'}>{d.cases.cta} ↗</a></p>
+      </article>
+    </Fragment>)}
+
+    {['privacy', 'cookie', 'accessibility'].includes(kind) && (
+      <article class="prose">
+        <h1>{d.legal[kind].title}</h1>
+        <p>{d.legal.pending}</p>
+      </article>
+    )}
+  </div>
+</Base>
+<script>
+  const q = document.getElementById('mg-q') as HTMLInputElement | null;
+  if (q) {
+        const rows = Array.from(document.querySelectorAll<HTMLElement>('[data-news]'));
+        const chips = Array.from(document.querySelectorAll<HTMLElement>('.chip'));
+        const count = document.getElementById('mg-count')!;
+        const empty = document.getElementById('mg-empty')!;
+        const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        let cat = '';
+        const apply = () => {
+          const words = norm(q.value).split(/\s+/).filter(Boolean);
+          let n = 0;
+          rows.forEach((r) => {
+            const ok = (!cat || r.dataset.cat === cat) && words.every((w) => norm(r.dataset.text || '').includes(w));
+            r.hidden = !ok; if (ok) n++;
+          });
+          count.textContent = n + ' ' + (n === 1 ? count.dataset.one : count.dataset.many);
+          empty.hidden = n > 0;
+        };
+        q.addEventListener('input', apply);
+        chips.forEach((c) => c.addEventListener('click', () => { cat = c.dataset.cat || ''; chips.forEach((x) => x.setAttribute('aria-pressed', String(x === c))); apply(); }));
+  }
+</script>

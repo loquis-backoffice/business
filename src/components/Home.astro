@@ -1,0 +1,309 @@
+---
+import Play from './Play.astro';
+import SecHead from './SecHead.astro';
+import NewsCard from './NewsCard.astro';
+import ContactForm from './ContactForm.astro';
+import { SITE, url } from '../config.mjs';
+import { t, getNews, getCases } from '../lib.mjs';
+import { clients, projects } from '../data/home.mjs';
+
+const { lang } = Astro.props;
+const d = t(lang);
+const news = getNews(lang).slice(0, 9);
+const cases = getCases(lang);
+const heroAudio = (SITE.audio[lang] || {}).hero;
+const pad = (n) => String(n).padStart(2, '0');
+const numColors = ['#78db8e', '#a3afff', '#ffb86b', '#f0f0f4'];
+const numIcons = [
+  '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 13.6c3 .3 5.5 2.8 5.5 5.9"/>',
+  '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/>',
+  '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/>',
+];
+const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp[k]).join(', ')}`;
+---
+<section class="hero" id="top">
+  <div class="hero-img" aria-hidden="true"><img src="/img/hero-civita.webp" alt="" width="1920" height="1280" fetchpriority="high"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  {heroAudio && (
+    <button type="button" class="hero-play" data-audio="hero" data-src={heroAudio} data-name={d.player.names.hero} aria-label={d.hero.listen}>
+      <span class="pulse"></span><span class="pulse"></span>
+      <span class="core">
+        <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+        <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg>
+      </span>
+    </button>
+  )}
+  <div class="hero-credit">{d.hero.credit}</div>
+  <div class="hero-body">
+    <p class="hero-kicker caps">{d.hero.kicker}</p>
+    <h1 set:html={d.hero.h1}></h1>
+    <div class="hero-foot caps">
+      <span><span style="color:var(--green)">{d.hero.tags[0]}</span> · <span style="color:var(--blue)">{d.hero.tags[1]}</span> · <span style="color:var(--orange)">{d.hero.tags[2]}</span></span>
+      <span>{d.hero.scroll} ↓</span>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="chi-siamo">
+  <div class="about">
+    <h2 set:html={d.about.h2}></h2>
+    <div class="about-text">
+      <p set:html={d.about.p1}></p>
+      <p set:html={d.about.p2}></p>
+      <p set:html={d.about.p3}></p>
+    </div>
+    <figure>
+      <div class="devices">
+        <img src="/img/loquis-desktop.png" alt={d.about.altDesktop} width="743" height="432" loading="lazy">
+        <img src="/img/loquis-app.png" alt={d.about.altPhone} width="300" height="465" loading="lazy">
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="section rule" id="produzione">
+  <SecHead num="01" name={d.prod.label} side={d.prod.side} color="var(--green)" tint audio="prod" lang={lang} />
+  <div class="split">
+    <div class="col-a">
+      <h2 class="h-sec" set:html={d.prod.h2}></h2>
+      <p class="lead" set:html={d.prod.p}></p>
+      <a class="btn" href="#modulo">{d.prod.cta} ↗</a>
+    </div>
+    <div class="col-b">
+      <p class="caps" style="color:var(--dim);margin-bottom:8px">{d.prod.stylesLabel}</p>
+      <ol class="rows big">
+        {d.prod.styles.map(([name, desc], i) => <li><span class="n" style="color:var(--green)">{pad(i + 1)}</span><h3>{name}</h3><p>{desc}</p></li>)}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section rule" id="distribuzione">
+  <SecHead num="02" name={d.distr.label} side={d.distr.side} color="var(--blue)" tint audio="distr" lang={lang} />
+  <div class="split">
+    <div class="col-a"><h2 class="h-sec">{d.distr.h2}</h2><p class="lead">{d.distr.p}</p></div>
+    <ul class="rows col-b">
+      {d.distr.items.map(([name, desc], i) => <li><span class="n" style="color:var(--blue)">{pad(i + 1)}</span><h3>{name}</h3><p>{desc}</p></li>)}
+    </ul>
+  </div>
+</section>
+
+<section class="section rule" id="promozione">
+  <SecHead num="03" name={d.prom.label} side={d.prom.side} color="var(--orange)" tint audio="prom" lang={lang} />
+  <div class="split">
+    <div class="col-a"><h2 class="h-sec">{d.prom.h2}</h2><p class="lead">{d.prom.p}</p></div>
+    <ul class="rows col-b">
+      {d.prom.items.map(([name, desc], i) => <li><span class="n" style="color:var(--orange)">{pad(i + 1)}</span><h3>{name}</h3><p>{desc}</p></li>)}
+    </ul>
+  </div>
+</section>
+
+<section class="section solutions" id="soluzioni">
+  <SecHead num="04" name={d.sol.label} side={d.sol.side} audio="sol" lang={lang} />
+  <h2 class="h-sec" style="margin-bottom:16px">{d.sol.h2}</h2>
+  <p class="lead" style="max-width:760px;margin-bottom:40px" set:html={d.sol.p}></p>
+  <div class="sol-grid">
+    {d.sol.cards.map((c) => (
+      <a class="sol-card" href="#modulo">
+        <span class="sol-top">
+          <span class="sol-aud">{c.aud}</span>
+          <span class="sol-dots" role="img" aria-label={compLabel(c.c)}>
+            {['p', 'd', 'r'].map((k) => <i class={c.c.includes(k) ? 'on-' + k : undefined}></i>)}
+          </span>
+        </span>
+        <h3>{c.name} <span aria-hidden="true" style="color:#5b5e6c">↗</span></h3>
+        <p set:html={c.body}></p>
+      </a>
+    ))}
+  </div>
+</section>
+
+<section class="section light" id="progetti">
+  <SecHead num="05" name={d.proj.label} side={d.proj.side} color="var(--green-d)" lang={lang} />
+  <h2 style="font-size:clamp(44px,5vw,72px);line-height:.95;max-width:900px;margin-bottom:48px">{d.proj.h2}</h2>
+
+  {cases.length > 0 && (
+    <div class="carousel" role="group" aria-roledescription="carousel" aria-label={d.proj.carousel} data-carousel data-auto="7000">
+      <div class="carousel-view">
+        <div class="track">
+          {cases.map((c) => (
+            <article class="case">
+              <img src={c.image} alt={c.imageAlt} width="1280" height="720" loading="lazy">
+              <div class="case-text">
+                <span class="caps kicker">{d.proj.caseKicker} · {c.client}</span>
+                <h3>{c.title}</h3>
+                <p>{c.summary}</p>
+                <a class="caps kicker" href={c.href}>{d.proj.caseCta} ↗</a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+      {cases.length > 1 && (
+        <div class="carousel-bar">
+          <span class="caps">{d.proj.carouselCount} · <span data-count>01</span> / {pad(cases.length)}</span>
+          <div class="arrows">
+            <button type="button" class="arrow" data-prev aria-label={d.proj.prev}>←</button>
+            <button type="button" class="arrow fill" data-next aria-label={d.proj.next}>→</button>
+          </div>
+        </div>
+      )}
+    </div>
+  )}
+
+  <div class="marquee" aria-label={d.proj.clientsAria}>
+    <p class="caps kicker">{d.proj.clients}</p>
+    <div class="marquee-run">
+      {[false, true].map((dup) => (
+        <ul aria-hidden={dup ? 'true' : undefined}>
+          {clients.map(([name, file, cat]) => (
+            <li><img src={`/img/clients/${file}.jpg`} alt={dup ? '' : name} width="72" height="72" loading="lazy"><span><strong>{name}</strong><span>{d.proj.cat[cat]}</span></span></li>
+          ))}
+        </ul>
+      ))}
+    </div>
+  </div>
+
+  <div class="maps-head">
+    <span class="caps kicker">{d.proj.maps}</span>
+    <div class="arrows">
+      <button type="button" class="arrow" data-pj-prev aria-label={d.proj.prev}>←</button>
+      <button type="button" class="arrow fill" data-pj-next aria-label={d.proj.next}>→</button>
+    </div>
+  </div>
+  <div class="carousel-view">
+    <div class="track pj-track" data-pj-track>
+      {projects.map(([name, file, cat, href], i) => (
+        <div class="pj">
+          <div class="pj-cover">
+            <img src={`/img/projects/${file}.jpg`} alt={name} width="300" height="300" loading="lazy">
+            <Play k={'pj' + i} src="estratto" lang={lang} label={`${d.proj.excerpt}: ${name}`} />
+          </div>
+          <a href={href} rel="noopener"><span class="caps kicker">{d.proj.cat[cat]}</span><strong>{name} <span class="accent-dark" aria-hidden="true">↗</span></strong></a>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="numeri">
+  <SecHead num="06" name={d.num.label} color="var(--green)" audio="num" lang={lang} />
+  <div class="nums">
+    {d.num.items.map(([value, label, desc], i) => (
+      <div class="num" style={`--c:${numColors[i]}`}>
+        <svg viewBox="0 0 24 24" aria-hidden="true" set:html={numIcons[i]}></svg>
+        <strong>{value}</strong><span class="caps">{label}</span><p>{desc}</p>
+      </div>
+    ))}
+  </div>
+</section>
+
+<section class="section light" id="osservatorio">
+  <SecHead num="07" name={d.obs.label} side={d.obs.side} audio="oss" lang={lang} />
+  <div class="obs-head">
+    <h2 class="h-sec" style="max-width:820px">{d.obs.h2}</h2>
+    <p set:html={d.obs.p}></p>
+  </div>
+  <div class="news-grid">{news.map((n) => <NewsCard n={n} />)}</div>
+  <a class="btn btn-line" style="margin-top:40px" href={url(lang, 'magazine')}>{d.obs.all} ↗</a>
+</section>
+
+<section class="section faq" id="faq">
+  <SecHead num="FAQ" name={d.faq.label} color="var(--green)" lang={lang} />
+  <div class="split">
+    <h2 class="h-sec col-a">{d.faq.h2}</h2>
+    <div class="col-b">
+      {d.faq.items.map(([q, a]) => <details><summary><h3>{q}</h3></summary><p>{a}</p></details>)}
+    </div>
+  </div>
+</section>
+
+<section class="section rule contact" id="contatti">
+  <SecHead num="08" name={d.contact.label} color="var(--green)" audio="cont" lang={lang} />
+  <h2 set:html={d.contact.h2}></h2>
+  <a class="contact-mail" href={`mailto:${SITE.email}`}>{SITE.email}</a>
+  <div class="form-box" id="modulo">
+    <div class="intro">
+      <h3 class="h-sec">{d.contact.h3}</h3>
+      <p class="lead">{d.contact.p1}</p>
+      <p>{d.contact.p2}</p>
+    </div>
+    <div class="form-wrap"><ContactForm lang={lang} /></div>
+  </div>
+</section>
+
+<div class="bar" id="audio-bar" role="region" aria-label="Audio">
+  <span class="info"><span class="top"><b data-bar-name></b><span data-bar-time></span></span><span class="line"><i data-bar-line></i></span></span>
+  <button type="button" class="tg" data-bar-toggle aria-label={d.player.toggle}><svg viewBox="0 0 24 24" aria-hidden="true"><path data-bar-ico d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg></button>
+  <button type="button" data-bar-next>{d.player.next} →</button>
+  <button type="button" class="x" data-bar-close aria-label={d.player.close}>×</button>
+</div>
+
+<script>
+  // Audio: un solo lettore per tutta la pagina, comandato dai pulsanti [data-audio].
+  const ORDER = ['hero', 'prod', 'distr', 'prom', 'sol', 'num', 'oss', 'cont'];
+  const buttons = Array.from(document.querySelectorAll<HTMLElement>('[data-audio]'));
+  const bar = document.getElementById('audio-bar');
+  if (buttons.length && bar) {
+    const audio = new Audio();
+    audio.preload = 'none';
+    let current: HTMLElement | null = null;
+    const q = (s: string) => bar.querySelector<HTMLElement>(s)!;
+    const mmss = (x: number) => Math.floor(x / 60) + ':' + ('0' + Math.floor(x % 60)).slice(-2);
+    const paint = () => {
+      buttons.forEach((b) => { const on = b === current && !audio.paused; b.classList.toggle('is-playing', on); if (b !== current) b.style.removeProperty('--pct'); });
+      bar.classList.toggle('is-on', !!current);
+      if (!current) return;
+      const dur = audio.duration || 0;
+      const pct = dur ? Math.min(100, (audio.currentTime / dur) * 100) : 0;
+      current.style.setProperty('--pct', pct + '%');
+      q('[data-bar-name]').textContent = current.dataset.name || '';
+      q('[data-bar-time]').textContent = dur ? mmss(audio.currentTime) + ' / ' + mmss(dur) : '';
+      q('[data-bar-line]').style.width = pct + '%';
+      q('[data-bar-ico]').setAttribute('d', audio.paused ? 'M8 5v14l11-7z' : 'M7 5h4v14H7zM13 5h4v14h-4z');
+      const i = ORDER.indexOf(current.dataset.audio || '');
+      q('[data-bar-next]').style.display = i >= 0 && nextFrom(i) ? '' : 'none';
+    };
+    const nextFrom = (i: number) => { for (let k = i + 1; k < ORDER.length; k++) { const b = buttons.find((x) => x.dataset.audio === ORDER[k]); if (b) return b; } return null; };
+    const play = (b: HTMLElement) => { current = b; audio.src = b.dataset.src || ''; audio.currentTime = 0; audio.play().catch(() => {}); paint(); };
+    const toggle = (b: HTMLElement) => { if (current !== b) return play(b); if (audio.paused) audio.play().catch(() => {}); else audio.pause(); };
+    const stop = () => { audio.pause(); current = null; paint(); };
+    buttons.forEach((b) => b.addEventListener('click', () => toggle(b)));
+    ['timeupdate', 'play', 'pause', 'loadedmetadata'].forEach((ev) => audio.addEventListener(ev, paint));
+    audio.addEventListener('ended', stop);
+    q('[data-bar-toggle]').addEventListener('click', () => current && toggle(current));
+    q('[data-bar-close]').addEventListener('click', stop);
+    q('[data-bar-next]').addEventListener('click', () => { const n = current && nextFrom(ORDER.indexOf(current.dataset.audio || '')); if (n) play(n); });
+  }
+
+  // Carosello degli approfondimenti.
+  const reduce = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((c) => {
+    const track = c.querySelector<HTMLElement>('.track')!;
+    const n = track.children.length;
+    if (n < 2) return;
+    let i = 0; let touched = false;
+    const go = (k: number) => {
+      i = ((k % n) + n) % n;
+      track.style.transform = `translateX(${-i * 100}%)`;
+      const cnt = c.querySelector('[data-count]'); if (cnt) cnt.textContent = String(i + 1).padStart(2, '0');
+      Array.from(track.children).forEach((el, j) => (el as HTMLElement).toggleAttribute('inert', j !== i));
+    };
+    c.querySelector('[data-prev]')?.addEventListener('click', () => { touched = true; go(i - 1); });
+    c.querySelector('[data-next]')?.addEventListener('click', () => { touched = true; go(i + 1); });
+    c.addEventListener('focusin', () => { touched = true; });
+    go(0);
+    const ms = Number(c.dataset.auto || 0);
+    if (ms) setInterval(() => { if (!touched && !reduce() && !c.matches(':hover')) go(i + 1); }, ms);
+  });
+
+  // Scorrimento delle mappe sonore.
+  const pj = document.querySelector<HTMLElement>('[data-pj-track]');
+  if (pj) {
+    let i = 0; const n = pj.children.length;
+    const go = (k: number) => { i = ((k % n) + n) % n; pj.style.transform = `translateX(${-i * 324}px)`; };
+    document.querySelector('[data-pj-prev]')?.addEventListener('click', () => go(i - 1));
+    document.querySelector('[data-pj-next]')?.addEventListener('click', () => go(i + 1));
+  }
+</script>

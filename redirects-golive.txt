@@ -1,0 +1,11 @@
+# Reindirizzamenti da attivare al passaggio su business.loquis.com.
+# Copiare questo file in public/_redirects (Netlify, Cloudflare Pages) e completare
+# con gli indirizzi delle pagine soluzione e settore del sito attuale.
+/it/chi-siamo/                   /it/#chi-siamo                 301
+/it/contatti/                    /it/#modulo                    301
+/it/news/                        /it/magazine/                  301
+/it/news/*                       /it/magazine/                  301
+/it/factory/                     /it/#produzione                301
+/it/agency/                      /it/#promozione                301
+/it/case-study/                  /it/#progetti                  301
+/it/dichiarazione-accessibilita/ /it/accessibilita/             301

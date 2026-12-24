@@ -1,0 +1,33 @@
+---
+import { SITE, url } from '../config.mjs';
+import { t } from '../lib.mjs';
+const { lang } = Astro.props;
+const c = t(lang).contact;
+const privacy = c.privacy.replace('{privacy}', url(lang, 'privacy'));
+---
+{SITE.pipedriveFormUrl ? (
+  <div class="pipedriveWebForms" data-pd-webforms={SITE.pipedriveFormUrl}>
+    <script is:inline src="https://webforms.pipedrive.com/f/loader"></script>
+  </div>
+) : (
+  <form class="form" aria-label={c.formAria} data-mailto={SITE.email} data-subject={c.mailSubject}>
+    <label class="field">{c.name} *<input type="text" name="name" required autocomplete="name"></label>
+    <label class="field">{c.org} *<input type="text" name="organization" required autocomplete="organization"></label>
+    <label class="field">{c.email} *<input type="email" name="email" required autocomplete="email"></label>
+    <label class="field">{c.phone}<input type="tel" name="phone" autocomplete="tel"></label>
+    <label class="field wide">{c.message} *<textarea name="message" rows="5" required placeholder={c.placeholder}></textarea></label>
+    <label class="check wide"><input type="checkbox" name="privacy" required><span><Fragment set:html={privacy} /> *</span></label>
+    <button type="submit" class="btn wide">{c.submit} ↗</button>
+  </form>
+  <script>
+    // Modulo di riserva: finché non è configurato Pipedrive, apre una email precompilata.
+    document.querySelectorAll('form[data-mailto]').forEach((f) => {
+      f.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const v = (n) => (f.elements[n] ? f.elements[n].value : '');
+        const body = [v('name'), v('organization'), v('email'), v('phone'), '', v('message')].join('\n');
+        location.href = `mailto:${f.dataset.mailto}?subject=${encodeURIComponent(f.dataset.subject)}&body=${encodeURIComponent(body)}`;
+      });
+    });
+  </script>
+)}

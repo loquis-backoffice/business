@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "italia-it-videopodcast",
+    "draft": false,
+    "image": "/img/italia-it-videopodcast.jpg",
+    "client": "Ministero del Turismo",
+    "title": { "it": "Italia.it Videopodcast", "es": "Italia.it Videopodcast", "en": "Italia.it Videopodcast" },
+    "imageAlt": {
+      "it": "Italia.it Videopodcast: un viaggio tra le regioni italiane, con il Ministero del Turismo e Loquis",
+      "es": "Italia.it Videopodcast: un viaje por las regiones italianas, con el Ministerio de Turismo italiano y Loquis",
+      "en": "Italia.it Videopodcast: a journey through the Italian regions, with Italy’s Ministry of Tourism and Loquis"
+    },
+    "summary": {
+      "it": "Contenuti audio e video di approfondimento integrati nell’app italia.it, con una sezione dedicata e notifiche geolocalizzate.",
+      "es": "Contenidos de audio y vídeo integrados en la app italia.it, con una sección propia y notificaciones geolocalizadas.",
+      "en": "In-depth audio and video content integrated into the italia.it app, with a dedicated section and geolocated notifications."
+    },
+    "body": {
+      "it": ["[Da completare: obiettivi del progetto, cosa ha fatto Loquis, risultati e numeri.]"],
+      "es": ["[Por completar: objetivos del proyecto, qué hizo Loquis, resultados y cifras.]"],
+      "en": ["[To be completed: project goals, what Loquis did, results and figures.]"]
+    }
+  },
+  {
+    "slug": "esempio-caso-studio",
+    "draft": true,
+    "image": "",
+    "client": "[Cliente]",
+    "title": { "it": "[Titolo]", "es": "[Título]", "en": "[Title]" },
+    "imageAlt": { "it": "", "es": "", "en": "" },
+    "summary": { "it": "[Due o tre righe.]", "es": "[Dos o tres líneas.]", "en": "[Two or three lines.]" },
+    "body": { "it": ["[Testo.]"], "es": ["[Texto.]"], "en": ["[Text.]"] }
+  }
+]

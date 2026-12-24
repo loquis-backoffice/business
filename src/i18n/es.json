@@ -1,0 +1,173 @@
+{
+  "locale": "es_ES",
+  "meta": {
+    "title": "Loquis | Podcasts geolocalizados para territorios, cultura y empresas",
+    "description": "Loquis es la primera plataforma del mundo de podcasts geolocalizados (travel podcast). Producimos, distribuimos y promocionamos las historias de los lugares para destinos, instituciones, museos y empresas.",
+    "orgDescription": "Loquis es la primera plataforma del mundo de podcasts geolocalizados (travel podcast): produce, distribuye y promociona las historias de los lugares para destinos turísticos, entidades públicas, museos y empresas."
+  },
+  "nav": { "label": "Navegación principal", "home": "Loquis, volver al inicio", "factory": "Factory", "solutions": "Soluciones", "projects": "Proyectos", "observatory": "Observatorio", "about": "Quiénes somos", "contact": "Contáctanos", "menu": "Abrir o cerrar el menú", "language": "Idioma" },
+  "hero": {
+    "kicker": "Podcasts geolocalizados para territorios, cultura y empresas",
+    "h1": "Cada lugar<br>tiene una <span class=\"accent\">voz.</span>",
+    "listen": "Escucha: cada lugar tiene una historia que contar",
+    "tags": ["Producción", "Distribución", "Promoción"],
+    "scroll": "scroll",
+    "credit": "Civita di Bagnoregio · foto Paris Orlando / Wikimedia Commons"
+  },
+  "about": {
+    "h2": "Nosotros<br>la hacemos<br><span class=\"accent-dark\">escuchar.</span>",
+    "p1": "<b>Loquis</b> es la primera plataforma del mundo de <b>podcasts geolocalizados</b> (travel podcast). Desde 2018 recogemos las historias de los lugares y las hacemos escuchar a quienes los visitan y a quienes sueñan con visitarlos.",
+    "p2": "Acompañamos a destinos turísticos, entidades públicas, museos e instituciones culturales y empresas de todo tipo para contar las historias de sus lugares. Estamos a su lado en todo el recorrido: <b class=\"p\">producimos</b> los contenidos, los <b class=\"d\">distribuimos</b> donde hacen falta y los <b class=\"r\">damos a conocer</b> al público adecuado.",
+    "p3": "Un solo socio, de la idea a la escucha. <b>Loquis.</b>",
+    "altDesktop": "La plataforma Loquis en ordenador: mapa con los podcasts geolocalizados",
+    "altPhone": "La app Loquis en el móvil"
+  },
+  "listenSection": "Escucha la sección",
+  "prod": {
+    "label": "Producción", "side": "Loquis Factory",
+    "h2": "De un lugar<br>a su podcast.",
+    "p": "<b class=\"accent\">Loquis Factory es la única productora de podcasts especializada en el relato de los lugares.</b> Una red de más de 100 autores, locutores, creadores y diseñadores de sonido convierte cada lugar en su podcast: investigación sobre el terreno, guion, voces y diseño sonoro.",
+    "cta": "Descubre la Factory",
+    "stylesLabel": "Estilos de producción",
+    "styles": [
+      ["Narrativo", "Una voz cuenta la historia, con música y sonidos del lugar."],
+      ["Auténtico", "Investigación sobre el terreno, testimonios y materiales de archivo."],
+      ["Entrevista", "Conversaciones con protagonistas, expertos y vecinos."],
+      ["Audioguía", "Paradas breves para escuchar in situ, una por cada punto."],
+      ["Audiodrama", "Voces y actores devuelven a la vida personajes y épocas."],
+      ["Paisaje sonoro", "Los sonidos del lugar en primer plano, con poca voz."]
+    ]
+  },
+  "distr": {
+    "label": "Distribución", "side": "dónde se escucha",
+    "h2": "Las historias se escuchan donde nacieron. Y en todas partes.",
+    "p": "Publicamos cada contenido en varios canales a la vez, para que llegue a quien está en el lugar y a quien escucha desde casa.",
+    "items": [
+      ["En Loquis, geolocalizadas", "Publicadas en el mapa sonoro, en la app y en la web: se escuchan cuando estás en el lugar adecuado."],
+      ["En todas las plataformas de podcast", "Spotify, Apple Podcasts y las demás apps de escucha."],
+      ["En el territorio", "Códigos QR y señalización turística llevan a la escucha delante del monumento, a lo largo del camino, en el hotel."],
+      ["En las webs de los socios", "Widgets listos para integrar en las webs de entidades, destinos y portales."]
+    ]
+  },
+  "prom": {
+    "label": "Promoción", "side": "dar a conocer",
+    "h2": "Y llegan a quien debe escucharlas.",
+    "p": "Acompañamos el proyecto también después de la publicación, con un plan para darlo a conocer en línea y en el territorio.",
+    "items": [
+      ["Estrategia y contenidos", "Análisis, objetivos, plan de promoción y storytelling."],
+      ["Promoción y medios", "Redes sociales, marketing digital, campañas y gabinete de prensa."],
+      ["Activación local", "Eventos, lanzamiento in situ e implicación de los operadores."]
+    ]
+  },
+  "sol": {
+    "label": "Soluciones", "side": "para entidades y empresas",
+    "h2": "Elige por dónde empezar.",
+    "p": "Cada solución es un formato listo que combina <b class=\"p\">producción</b>, <b class=\"d\">distribución</b> y <b class=\"r\">promoción</b> en la medida justa para tu proyecto. Los puntos de cada ficha muestran qué componentes incluye.",
+    "includes": "Incluye",
+    "comp": { "p": "producción", "d": "distribución", "r": "promoción" },
+    "cards": [
+      { "aud": "Entidades, destinos, marcas", "name": "Branded Channel", "c": "pdr", "body": "<b class=\"p\">Producimos</b> las historias de tu territorio o de tu marca, las <b class=\"d\">publicamos</b> en tu canal Loquis y las <b class=\"r\">promocionamos</b> con un plan de lanzamiento." },
+      { "aud": "Pymes turísticas y culturales", "name": "Genius Loquis", "c": "pd", "body": "<b class=\"p\">Producimos</b> el podcast de tu negocio y lo <b class=\"d\">hacemos escuchar</b> a tus clientes con QR y notificaciones de proximidad." },
+      { "aud": "Destinos y caminos", "name": "Señalización interactiva", "c": "dr", "body": "<b class=\"d\">Diseñamos</b> carteles QR y tótems a lo largo de rutas y caminos y los <b class=\"r\">damos a conocer</b> a quien visita el territorio." },
+      { "aud": "Empresas del territorio", "name": "Local Advertising", "c": "pr", "body": "<b class=\"p\">Grabamos</b> tu mensaje de audio y lo <b class=\"r\">hacemos llegar</b> a quien pasa cerca de tu negocio, con GPS y notificaciones." },
+      { "aud": "Museos, parques arqueológicos, galerías y exposiciones", "name": "Podcast Tour", "c": "pd", "body": "La evolución de las antiguas audioguías de museo: un <b class=\"p\">estilo narrativo</b> mucho más emocionante y una <b class=\"d\">experiencia</b> por fin accesible para todos." },
+      { "aud": "Agencias, aerolíneas, editores", "name": "Licensing", "c": "d", "body": "Te <b class=\"d\">damos acceso</b> a los podcasts geolocalizados de Loquis, para integrarlos en tus webs o apps móviles con widget, API, SDK y marca blanca." },
+      { "aud": "Marcas, medios, empresas", "name": "Videopodcast", "c": "pdr", "body": "<b class=\"p\">Grabamos</b> el podcast también en vídeo, lo <b class=\"d\">publicamos</b> en YouTube y en redes sociales y lo <b class=\"r\">promocionamos</b> con clips breves." },
+      { "aud": "Entidades, museos, destinos", "name": "Proyectos digitales", "c": "pr", "body": "<b class=\"p\">Diseñamos</b> webs, apps y experiencias interactivas en torno a tus historias y las <b class=\"r\">damos a conocer</b> en línea." },
+      { "aud": "Proyectos multilingües y a gran escala", "name": "Producción con IA", "c": "p", "body": "<b class=\"p\">Producimos</b> contenidos de audio con voces sintéticas y traducciones, para muchos idiomas y muchos lugares en poco tiempo." },
+      { "aud": "Empresas, entidades, formación", "name": "Webinar", "c": "pdr", "body": "<b class=\"p\">Diseñamos y conducimos</b> webinars para tu equipo o tu público, los <b class=\"r\">promocionamos</b> y los <b class=\"d\">publicamos</b> también como podcast." }
+    ]
+  },
+  "proj": {
+    "label": "Proyectos", "side": "escucha",
+    "h2": "Del Ministerio de Turismo italiano a los pequeños pueblos.",
+    "caseKicker": "Caso de estudio",
+    "caseCta": "Descubre el proyecto",
+    "carousel": "Casos de estudio y reportajes",
+    "carouselCount": "Reportajes",
+    "prev": "Anterior", "next": "Siguiente",
+    "clients": "Nos han elegido",
+    "clientsAria": "Marcas y socios que han elegido Loquis",
+    "maps": "Los mapas sonoros creados en Loquis",
+    "excerpt": "Escucha un fragmento",
+    "cat": { "hospitality": "Hostelería", "mobility": "Movilidad", "publishing": "Editorial", "culture": "Cultura", "travel": "Viajes", "public": "Institución", "museums": "Museos", "destinations": "Destinos", "pubdest": "Editorial y destino", "intl": "Tour internacional", "trails": "Caminos y territorios", "quiz": "Quiz y territorio" }
+  },
+  "num": {
+    "label": "En cifras",
+    "items": [
+      ["2M+", "usuarios", "Personas que escuchan Loquis en la app y en la web"],
+      ["10M", "escuchas", "Historias escuchadas desde 2018"],
+      ["700", "canales verificados", "Entidades, museos y creadores que publican"],
+      ["7", "idiomas", "Para quien llega de todo el mundo"]
+    ]
+  },
+  "obs": {
+    "label": "Observatorio", "side": "actualizado cada semana",
+    "h2": "Qué pasa en el marketing territorial.",
+    "p": "<b>El storytelling de los lugares, observado de cerca.</b> Noticias, proyectos y convocatorias sobre cómo destinos, entidades y empresas cuentan sus lugares, de la más reciente a la más antigua. Cada noticia enlaza al artículo original.",
+    "all": "Todas las noticias en el Magazine",
+    "readOn": "Leer en",
+    "readPress": "Leer en la sala de prensa",
+    "featured": "Destacado",
+    "cat": { "dati": "Datos", "podcast": "Podcast y digital", "bandi": "Convocatorias", "itinerari": "Itinerarios", "citta": "Ciudades", "stampa": "Loquis en la prensa" }
+  },
+  "faq": {
+    "label": "Preguntas frecuentes",
+    "h2": "Loquis y los podcasts geolocalizados, en breve.",
+    "items": [
+      ["¿Qué es un podcast geolocalizado?", "Es un contenido de audio vinculado a un punto concreto del mapa: se escucha in situ, cuando estás cerca del lugar que cuenta, o a distancia, desde la app y la web. También se llama travel podcast."],
+      ["¿Qué es Loquis?", "Loquis es la primera plataforma del mundo de podcasts geolocalizados. Desde 2018 recoge las historias de los lugares y las hace escuchar a quienes los visitan y a quienes sueñan con visitarlos: cuenta con más de 2 millones de usuarios, 700 canales verificados y contenidos en 7 idiomas."],
+      ["¿A quién se dirige Loquis Business?", "A destinos turísticos, entidades públicas, museos e instituciones culturales y empresas de todo tipo que quieren contar las historias de sus lugares. Loquis cubre todo el recorrido: producción, distribución y promoción."],
+      ["¿Qué hace Loquis Factory?", "Loquis Factory es la única productora de podcasts especializada en el relato de los lugares. Con una red de más de 100 autores, locutores, creadores y diseñadores de sonido se ocupa de la investigación sobre el terreno, el guion, las voces y el diseño sonoro."],
+      ["¿Dónde se escuchan los podcasts producidos con Loquis?", "En el mapa sonoro de Loquis, en la app y en la web; en plataformas de podcast como Spotify y Apple Podcasts; en el territorio, con códigos QR y señalización; en las webs de los socios, con widgets integrables."],
+      ["¿Cómo se pone en marcha un proyecto con Loquis?", "Basta con rellenar el formulario de contacto o escribir a business@loquis.com: el equipo de Loquis responde para definir lugar, público y objetivo y encontrar la solución más adecuada."]
+    ]
+  },
+  "contact": {
+    "label": "Contacto",
+    "h2": "¿Tienes una historia<br>que hacer <span class=\"accent\">escuchar?</span>",
+    "h3": "Ponte en contacto con el equipo.",
+    "p1": "Cuéntanos lugar, público y objetivo: el equipo te ayudará a encontrar el recorrido más adecuado.",
+    "p2": "Deja tus datos en el formulario: el equipo de Loquis se pondrá en contacto contigo para profundizar en tu solicitud.",
+    "formAria": "Formulario de contacto",
+    "name": "Nombre y apellidos", "org": "Entidad o empresa", "email": "Email", "phone": "Teléfono",
+    "message": "Describe tu idea o proyecto",
+    "placeholder": "El territorio o la organización, el público y la idea de la que quieres partir…",
+    "privacy": "He leído la <a href=\"{privacy}\">política de privacidad</a> y acepto el tratamiento de mis datos para que se pongan en contacto conmigo.",
+    "submit": "Enviar la solicitud",
+    "mailSubject": "Solicitud desde la web de Loquis Business"
+  },
+  "inst": { "aria": "Apoyo institucional", "label": "Proyecto realizado<br>con el apoyo de" },
+  "footer": { "trademark": "Loquis es una marca registrada de Georadio SRL", "privacy": "Privacidad", "cookie": "Cookies", "accessibility": "Accesibilidad" },
+  "player": { "toggle": "Pausar o reanudar", "next": "Siguiente", "close": "Cerrar", "names": { "hero": "Loquis", "prod": "01 Producción", "distr": "02 Distribución", "prom": "03 Promoción", "sol": "04 Soluciones", "num": "06 En cifras", "oss": "07 Observatorio", "cont": "08 Contacto", "estratto": "Fragmento" } },
+  "magazine": {
+    "title": "Magazine | Noticias sobre marketing territorial y storytelling de los lugares | Loquis",
+    "description": "El archivo del Observatorio Loquis: noticias, proyectos y convocatorias sobre marketing territorial y storytelling de los lugares.",
+    "back": "Volver al Observatorio", "label": "Magazine", "side": "archivo",
+    "h1": "Todas las<br><span class=\"accent-dark\">noticias.</span>",
+    "intro": "El archivo del Observatorio sobre marketing territorial y storytelling de los lugares, de la noticia más reciente a la más antigua.",
+    "search": "Buscar en el Magazine", "placeholder": "Título, medio, tema…", "filter": "Filtrar por tema", "all": "Todas",
+    "one": "noticia", "many": "noticias",
+    "empty": "Ninguna noticia coincide con la búsqueda. Prueba con otra palabra o quita el filtro."
+  },
+  "press": {
+    "title": "Sala de prensa | Loquis",
+    "description": "Artículos, entrevistas y reportajes que hablan de Loquis y de sus proyectos.",
+    "label": "Sala de prensa", "side": "archivo",
+    "h1": "Loquis<br><span class=\"accent-dark\">en la prensa.</span>",
+    "intro": "Artículos, entrevistas y reportajes que hablan de Loquis y de sus proyectos, del más reciente al más antiguo.",
+    "empty": "Las apariciones en prensa se publicarán aquí.",
+    "source": "Leer en el medio", "back": "Volver a la sala de prensa", "read": "Leer"
+  },
+  "cases": {
+    "title": "Casos de estudio | Loquis", "description": "Los proyectos realizados por Loquis para entidades, destinos y empresas.",
+    "label": "Casos de estudio", "back": "Volver a los proyectos", "client": "Cliente", "cta": "Hablemos de tu proyecto"
+  },
+  "legal": {
+    "privacy": { "title": "Política de privacidad", "description": "Información sobre el tratamiento de los datos personales en la web de Loquis Business." },
+    "cookie": { "title": "Política de cookies", "description": "Información sobre las cookies y los servicios utilizados por la web de Loquis Business." },
+    "accessibility": { "title": "Declaración de accesibilidad", "description": "Información sobre la accesibilidad de la web de Loquis Business." },
+    "pending": "[Texto pendiente.]"
+  },
+  "months": ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sept", "oct", "nov", "dic"]
+}

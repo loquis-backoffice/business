@@ -1,0 +1,52 @@
+import it from './i18n/it.json';
+import es from './i18n/es.json';
+import en from './i18n/en.json';
+import newsData from './data/news.json';
+import casesData from './data/cases.json';
+import { url, CAT_COLORS } from './config.mjs';
+
+const DICT = { it, es, en };
+export const t = (lang) => DICT[lang] || it;
+
+// Uscite stampa: file Markdown in src/press (quelli che iniziano con "_" sono ignorati).
+const pressFiles = import.meta.glob('./press/*.md', { eager: true });
+export function getPress() {
+  return Object.entries(pressFiles)
+    .map(([file, mod]) => ({ slug: file.split('/').pop().replace(/\.md$/, ''), ...mod.frontmatter, Content: mod.Content }))
+    .filter((p) => !p.slug.startsWith('_') && !p.draft)
+    .map((p) => ({ ...p, date: p.date ? new Date(p.date).toISOString().slice(0, 10) : null }))
+    .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+}
+
+export function formatDate(iso, lang) {
+  if (!iso) return '';
+  const [y, m, d] = iso.split('-').map(Number);
+  return `${d} ${t(lang).months[m - 1]} ${y}`;
+}
+
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+
+// Notizie del Magazine: esterne (news.json) + interne (rassegna stampa), dalla più recente.
+export function getNews(lang) {
+  const d = t(lang);
+  const external = newsData.map((n) => ({
+    id: n.id, date: n.date, source: n.source, category: n.category, internal: false,
+    href: n.url, title: n.title[lang] || n.title.it, summary: n.summary[lang] || n.summary.it,
+    cta: `${d.obs.readOn} ${n.source.split(' · ')[0]} ↗`,
+  }));
+  const internal = getPress().map((p) => ({
+    id: 'press-' + p.slug, date: p.date, source: p.source, category: 'stampa', internal: true,
+    href: url(lang, 'press', p.slug), title: p.title, summary: p.summary, cta: `${d.obs.readPress} →`,
+  }));
+  return [...external, ...internal]
+    .map((n) => ({ ...n, color: CAT_COLORS[n.category] || '#006d32', cat: d.obs.cat[n.category] || n.category, dateLabel: n.date ? formatDate(n.date, lang) : d.obs.featured, host: host(n.href) }))
+    .sort((a, b) => (a.date === b.date ? 0 : (b.date || '') > (a.date || '') ? 1 : -1));
+}
+
+export function getCases(lang) {
+  return casesData.filter((c) => !c.draft).map((c) => ({
+    slug: c.slug, image: c.image, client: c.client, title: c.title[lang] || c.title.it,
+    imageAlt: c.imageAlt[lang] || c.imageAlt.it, summary: c.summary[lang] || c.summary.it, body: c.body[lang] || c.body.it,
+    href: url(lang, 'cases', c.slug),
+  }));
+}

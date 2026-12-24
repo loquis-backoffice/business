@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import Home from '../../components/Home.astro';
+import { LANGS } from '../../config.mjs';
+import { t } from '../../lib.mjs';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+const d = t(lang);
+const faq = {
+  '@type': 'FAQPage',
+  mainEntity: d.faq.items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+};
+---
+<Base lang={lang} title={d.meta.title} description={d.meta.description} jsonld={[faq]}>
+  <Home lang={lang} />
+</Base>
