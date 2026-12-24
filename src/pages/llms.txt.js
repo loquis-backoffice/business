@@ -1,10 +1,10 @@
-import { LANGS, SITE, url } from '../config.mjs';
+import { LANGS, SITE, url, absUrl } from '../config.mjs';
 import { t, getCases } from '../lib.mjs';
 
 // Sintesi del sito per gli assistenti AI (formato llms.txt).
 export function GET({ site }) {
   const d = t('it');
-  const abs = (p) => new URL(p, site).href;
+  const abs = absUrl;
   const lines = [
     '# Loquis',
     '',

@@ -1,5 +1,9 @@
 // Impostazioni del sito. I valori "da fornire" si impostano qui o come variabili d'ambiente dell'hosting.
 
+// Indirizzo pubblico completo del sito, senza barra finale (può includere un percorso).
+export const SITE_URL = (process.env.SITE_URL || 'https://business.loquis.com').replace(/\/$/, '');
+export const absUrl = (p) => (/^https?:/.test(p) ? p : SITE_URL + p);
+
 export const LANGS = ['it', 'es', 'en'];
 export const DEFAULT_LANG = 'it';
 export const LANG_NAMES = { it: 'Italiano', es: 'Español', en: 'English' };

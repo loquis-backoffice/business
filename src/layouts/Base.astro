@@ -2,7 +2,7 @@
 import '@fontsource-variable/dm-sans';
 import '@fontsource-variable/josefin-sans';
 import '../styles/site.css';
-import { LANGS, LANG_NAMES, HREFLANG, SITE, url } from '../config.mjs';
+import { LANGS, LANG_NAMES, HREFLANG, SITE, url, absUrl } from '../config.mjs';
 import { t } from '../lib.mjs';
 import { institutions } from '../data/home.mjs';
 import analytics from '../snippets/analytics.html?raw';
@@ -10,8 +10,8 @@ import iubenda from '../snippets/iubenda.html?raw';
 
 const { lang, title, description, alternates, canonical, image = '/img/hero-civita.webp', jsonld = [], light = false } = Astro.props;
 const d = t(lang);
-const abs = (p) => new URL(p, Astro.site).href;
-const self = canonical || Astro.url.pathname;
+const abs = absUrl;
+const self = canonical || Astro.url.pathname.replace(/\/?$/, '/');
 const alts = alternates || Object.fromEntries(LANGS.map((l) => [l, url(l, 'home')]));
 const home = url(lang, 'home');
 const org = {
