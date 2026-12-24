@@ -21,7 +21,9 @@ Collegare il repository a Netlify, Vercel o Cloudflare Pages con:
   - `SITE_INDEXABLE`: `false` sul sito di prova, `true` solo su business.loquis.com
   - `PIPEDRIVE_FORM_URL`: indirizzo del Web Form Pipedrive
 
-Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex` e `robots.txt` chiude il sito ai motori.
+Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex`, sia nell'HTML sia nell'intestazione
+`X-Robots-Tag` (file `_headers`, letto da Netlify e Cloudflare Pages). La scansione non è bloccata in
+`robots.txt` apposta: così i motori vedono il `noindex`.
 
 ## Cosa va fornito
 
