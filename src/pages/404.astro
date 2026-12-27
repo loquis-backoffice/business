@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { LANGS, url } from '../config.mjs';
+import { t } from '../lib.mjs';
+const d = t('it').notFound;
+---
+<Base lang="it" title={`${d.title} | Loquis`} description={d.text} noindex translated={[]} light>
+  <div class="section">
+    <article class="prose">
+      <h1>{d.title}</h1>
+      {LANGS.map((l) => <p lang={l}>{t(l).notFound.text}<br><a href={url(l, 'home')}>{t(l).notFound.home}</a> · <a href={url(l, 'magazine')}>{t(l).magazine.label}</a> · <a href={url(l, 'press')}>{t(l).press.label}</a></p>)}
+    </article>
+  </div>
+</Base>

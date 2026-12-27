@@ -4,15 +4,20 @@ source: "Loquis"
 date: 2026-07-06
 categories: [podcast, turismo]
 summary: "Un progetto sonoro geolocalizzato che unisce l’architettura asburgica alla grande arte culinaria dell’Ottocento, con la narrazione immersiva firmata da Stefano Fresi."
+seoTitle: "Castelli della Boemia e Moravia: podcast con Fresi"
+seoDescription: "Il podcast geolocalizzato sui castelli della Boemia e Moravia: architettura asburgica e cucina dell’Ottocento, con la voce di Stefano Fresi."
 image: /img/press/tra-i-castelli-della-boemia-e-moravia.webp
 imageAlt: "Copertina del canale Tra i castelli della Boemia e Moravia: un cuoco con un castello sul cappello"
 imageSize: [1600, 900]
 es:
   title: "Entre los castillos de Bohemia y Moravia"
   summary: "Un proyecto sonoro geolocalizado que une la arquitectura de los Habsburgo con el gran arte culinario del siglo XIX, con la narración inmersiva de Stefano Fresi."
+  seoTitle: "Castillos de Bohemia y Moravia: el podcast"
 en:
   title: "Among the castles of Bohemia and Moravia"
   summary: "A geolocated audio project that brings together Habsburg architecture and the great culinary art of the nineteenth century, with immersive narration by Stefano Fresi."
+  seoTitle: "Castles of Bohemia and Moravia: the podcast"
+  seoDescription: "A geolocated podcast on the castles of Bohemia and Moravia: Habsburg architecture and nineteenth-century cooking, narrated by Stefano Fresi."
 links:
   - source: "Travelling Interline"
     title: "Se la storia ha il sapore del grand tour i castelli cechi si svelano in un podcast d’autore"

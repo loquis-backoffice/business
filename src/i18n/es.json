@@ -1,8 +1,8 @@
 {
   "locale": "es_ES",
   "meta": {
-    "title": "Loquis | Podcasts geolocalizados para territorios, cultura y empresas",
-    "description": "Loquis es la primera plataforma del mundo de podcasts geolocalizados (travel podcast). Producimos, distribuimos y promocionamos las historias de los lugares para destinos, instituciones, museos y empresas.",
+    "title": "Podcasts geolocalizados para destinos, museos y empresas | Loquis",
+    "description": "La primera plataforma del mundo de podcasts geolocalizados: producimos, distribuimos y promocionamos historias de lugares para destinos, museos y empresas.",
     "orgDescription": "Loquis es la primera plataforma del mundo de podcasts geolocalizados (travel podcast): produce, distribuye y promociona las historias de los lugares para destinos turísticos, entidades públicas, museos y empresas."
   },
   "nav": { "label": "Navegación principal", "home": "Loquis, volver al inicio", "factory": "Factory", "solutions": "Soluciones", "projects": "Proyectos", "observatory": "Observatorio", "about": "Quiénes somos", "contact": "Contáctanos", "menu": "Abrir o cerrar el menú", "language": "Idioma" },
@@ -140,8 +140,8 @@
   "footer": { "trademark": "Loquis es una marca registrada de Georadio SRL", "privacy": "Privacidad", "cookie": "Cookies", "accessibility": "Accesibilidad" },
   "player": { "toggle": "Pausar o reanudar", "next": "Siguiente", "close": "Cerrar", "names": { "hero": "Loquis", "prod": "01 Producción", "distr": "02 Distribución", "prom": "03 Promoción", "sol": "04 Soluciones", "num": "06 En cifras", "oss": "07 Observatorio", "cont": "08 Contacto", "estratto": "Fragmento" } },
   "magazine": {
-    "title": "Magazine | Noticias sobre marketing territorial y storytelling de los lugares | Loquis",
-    "description": "El archivo del Observatorio Loquis: noticias, proyectos y convocatorias sobre marketing territorial y storytelling de los lugares.",
+    "title": "Magazine: marketing territorial y storytelling | Loquis",
+    "description": "Noticias y proyectos sobre cómo destinos, museos y empresas cuentan sus lugares: turismo, cultura, podcasts y marketing territorial.",
     "back": "Volver al Observatorio", "label": "Magazine", "side": "archivo",
     "h1": "Todas las<br><span class=\"accent-dark\">noticias.</span>",
     "intro": "Observatorio sobre marketing territorial y storytelling de los lugares.",
@@ -152,8 +152,8 @@
     "emptyTopic": "Por ahora no hay noticias sobre este tema."
   },
   "press": {
-    "title": "Sala de prensa | Loquis",
-    "description": "Artículos, entrevistas y reportajes que hablan de Loquis y de sus proyectos.",
+    "title": "Sala de prensa: los podcasts de los lugares | Loquis",
+    "description": "Artículos y noticias sobre los podcasts de Loquis con ayuntamientos, GAL, museos y destinos turísticos, de Ferrara a Ragusa, con enlaces a los medios.",
     "label": "Sala de prensa", "side": "archivo",
     "h1": "Loquis<br><span class=\"accent-dark\">en la prensa.</span>",
     "intro": "Artículos, entrevistas y reportajes que hablan de Loquis y de sus proyectos, del más reciente al más antiguo.",
@@ -174,5 +174,6 @@
     "accessibility": { "title": "Declaración de accesibilidad", "description": "Información sobre la accesibilidad de la web de Loquis Business." },
     "pending": "[Texto pendiente.]"
   },
+  "notFound": { "title": "Página no encontrada", "text": "La dirección ha cambiado o la página ya no existe.", "home": "Ir al inicio" },
   "months": ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sept", "oct", "nov", "dic"]
 }

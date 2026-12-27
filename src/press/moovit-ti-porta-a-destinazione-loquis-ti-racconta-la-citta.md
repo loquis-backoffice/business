@@ -4,12 +4,16 @@ source: "Loquis"
 date: 2026-12-09
 categories: [podcast, turismo]
 summary: "A Natale, Moovit e Loquis ti fanno scoprire Roma, Milano, Napoli, Firenze e Venezia da una nuova prospettiva. Trova il tuo percorso con Moovit e ascolta su Loquis le storie dei luoghi che attraversi."
+seoTitle: "Moovit e Loquis: le storie della città in viaggio"
+seoDescription: "A Natale Moovit e Loquis fanno scoprire Roma, Milano, Napoli, Firenze e Venezia: trovi il percorso e ascolti le storie dei luoghi che attraversi."
 image: /img/press/moovit-ti-porta-a-destinazione-loquis-ti-racconta-la-citta.webp
 imageAlt: "Campagna Loquis e Moovit “Prossima fermata: Natale”: una persona con le cuffie guarda le luminarie dal finestrino"
 imageSize: [1024, 768]
 es:
   title: "Moovit te lleva a tu destino, Loquis te cuenta la ciudad."
   summary: "En Navidad, Moovit y Loquis te invitan a descubrir Roma, Milán, Nápoles, Florencia y Venecia desde una nueva perspectiva. Encuentra tu ruta con Moovit y escucha en Loquis las historias de los lugares que atraviesas."
+  seoTitle: "Moovit y Loquis: las historias de la ciudad en ruta"
+  seoDescription: "En Navidad, Moovit y Loquis te descubren Roma, Milán, Nápoles, Florencia y Venecia: encuentra tu ruta y escucha las historias de los lugares que cruzas."
   body:
     - "Para las fiestas de Navidad, Moovit y Loquis unen fuerzas para que descubras Roma, Milán, Nápoles, Florencia y Venecia desde una nueva perspectiva. Mientras las luces navideñas pasan al otro lado de la ventanilla, puedes escuchar las historias de las plazas, los monumentos y los barrios que estás atravesando."
     - "Tanto si vas a ver las luces de Navidad de tu ciudad como si has planeado unos días fuera, cada trayecto es una ocasión para descubrir algo del lugar en el que te encuentras."
@@ -18,6 +22,8 @@ es:
 en:
   title: "Moovit gets you there, Loquis tells you the city."
   summary: "This Christmas, Moovit and Loquis invite you to discover Rome, Milan, Naples, Florence and Venice from a new perspective. Find your route with Moovit and listen on Loquis to the stories of the places you pass through."
+  seoTitle: "Moovit and Loquis: city stories along your route"
+  seoDescription: "This Christmas, discover Rome, Milan, Naples, Florence and Venice: find your route with Moovit and hear the stories of the places you pass on Loquis."
   body:
     - "For the Christmas holidays, Moovit and Loquis join forces to help you discover Rome, Milan, Naples, Florence and Venice from a new perspective. As the Christmas lights go by outside the window, you can listen to the stories of the squares, monuments and neighbourhoods you are passing through."
     - "Whether you are off to see the Christmas lights in your own city or have planned a few days away, every journey is a chance to discover something about the place you are in."

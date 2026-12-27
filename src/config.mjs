@@ -4,6 +4,9 @@
 export const SITE_URL = (process.env.SITE_URL || 'https://business.loquis.com').replace(/\/$/, '');
 export const absUrl = (p) => (/^https?:/.test(p) ? p : SITE_URL + p);
 
+// Testo ancora da fornire: "[…]". Le pagine che lo contengono restano fuori dai motori di ricerca.
+export const isPlaceholder = (s) => /^\[[^\]]*\]$/.test((s || '').trim());
+
 export const LANGS = ['it', 'es', 'en'];
 export const DEFAULT_LANG = 'it';
 export const LANG_NAMES = { it: 'Italiano', es: 'Español', en: 'English' };

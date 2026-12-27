@@ -25,7 +25,7 @@ const numIcons = [
 const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp[k]).join(', ')}`;
 ---
 <section class="hero" id="top">
-  <div class="hero-img" aria-hidden="true"><img src="/img/hero-civita.webp" alt="" width="1920" height="1280" fetchpriority="high"></div>
+  <div class="hero-img" aria-hidden="true"><picture><source media="(max-width: 700px)" srcset="/img/hero-civita-1200.webp"><img src="/img/hero-civita.webp" alt="" width="1920" height="1280" fetchpriority="high"></picture></div>
   <div class="hero-shade" aria-hidden="true"></div>
   {heroAudio && (
     <button type="button" class="hero-play" data-audio="hero" data-src={heroAudio} data-name={d.player.names.hero} aria-label={d.hero.listen}>

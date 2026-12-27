@@ -4,13 +4,19 @@ source: "Loquis"
 date: 2026-06-19
 categories: [podcast, turismo]
 summary: "Presentato il canale di podcast geolocalizzati di Loquis promosso dal GAL Terra Barocca che accompagna i visitatori alla scoperta di Ragusa, Modica, Scicli, Ispica e Santa Croce Camerina. Tra i luoghi raccontati anche quelli del celebre commissario Montalbano."
+seoTitle: "Enjoy Barocco: il podcast su Ragusa, Modica e Scicli"
+seoDescription: "Il canale di podcast geolocalizzati del GAL Terra Barocca su Loquis: Ragusa, Modica, Scicli, Ispica, Santa Croce Camerina e i luoghi di Montalbano."
 image: /img/press/enjoy-barocco.webp
 imageAlt: "Copertina del canale Enjoy Barocco: dettaglio di un portale barocco"
 imageSize: [1600, 900]
 es:
   summary: "Presentado el canal de podcasts geolocalizados de Loquis promovido por el GAL Terra Barocca, que acompaña a los visitantes al descubrimiento de Ragusa, Modica, Scicli, Ispica y Santa Croce Camerina. Entre los lugares narrados, también los del célebre comisario Montalbano."
+  seoTitle: "Enjoy Barocco: el podcast de Ragusa, Modica y Scicli"
+  seoDescription: "El canal de podcasts geolocalizados del GAL Terra Barocca en Loquis: Ragusa, Modica, Scicli, Ispica, Santa Croce Camerina y los lugares de Montalbano."
 en:
   summary: "Presentation of the Loquis channel of geolocated podcasts promoted by GAL Terra Barocca, which guides visitors through Ragusa, Modica, Scicli, Ispica and Santa Croce Camerina. The places featured include those of the famous Inspector Montalbano."
+  seoTitle: "Enjoy Barocco: a podcast on Ragusa, Modica and Scicli"
+  seoDescription: "GAL Terra Barocca’s geolocated podcast channel on Loquis: Ragusa, Modica, Scicli, Ispica, Santa Croce Camerina and the Inspector Montalbano locations."
 links:
   - source: "Travel Quotidiano"
     title: "Gal Terra Barocca racconta il territorio del South East Sicily con il podcast"

@@ -1,5 +1,5 @@
 import { LANGS, SITE, url, absUrl } from '../config.mjs';
-import { t, getCases } from '../lib.mjs';
+import { t, getCases, getPress } from '../lib.mjs';
 
 // Sintesi del sito per gli assistenti AI (formato llms.txt).
 export function GET({ site }) {
@@ -27,9 +27,12 @@ export function GET({ site }) {
     ...d.faq.items.flatMap(([q, a]) => [`### ${q}`, a, '']),
     '## Pagine',
     ...LANGS.map((l) => `- [Home (${l})](${abs(url(l, 'home'))})`),
-    `- [Magazine](${abs(url('it', 'magazine'))})`,
-    `- [Rassegna stampa](${abs(url('it', 'press'))})`,
-    ...getCases('it').map((c) => `- [${c.title}](${abs(c.href)}): ${c.summary}`),
+    ...LANGS.map((l) => `- [Magazine (${l})](${abs(url(l, 'magazine'))})`),
+    ...LANGS.map((l) => `- [${t(l).press.label} (${l})](${abs(url(l, 'press'))})`),
+    ...getCases('it').filter((c) => !c.pending).map((c) => `- [${c.title}](${abs(c.href)}): ${c.summary}`),
+    '',
+    '## Progetti e notizie Loquis',
+    ...getPress('it').map((p) => `- [${p.title}](${abs(url('it', 'press', p.slug))}): ${p.summary}`),
   ];
   return new Response(lines.join('\n') + '\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }

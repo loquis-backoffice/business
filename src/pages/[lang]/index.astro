@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Home from '../../components/Home.astro';
-import { LANGS } from '../../config.mjs';
+import { LANGS, url, absUrl } from '../../config.mjs';
 import { t } from '../../lib.mjs';
 
 export function getStaticPaths() {
@@ -9,11 +9,24 @@ export function getStaticPaths() {
 }
 const { lang } = Astro.params;
 const d = t(lang);
+// Le Soluzioni come servizi offerti da Loquis, con lo stesso testo delle schede in pagina.
+const plain = (s) => s.replace(/<[^>]+>/g, '');
+const services = {
+  '@type': 'OfferCatalog', '@id': absUrl(url(lang, 'home')) + '#soluzioni', name: d.sol.label,
+  itemListElement: d.sol.cards.map((c) => ({ '@type': 'Offer', itemOffered: {
+    '@type': 'Service', name: c.name, description: plain(c.body), provider: { '@id': absUrl('/#organization') },
+    audience: { '@type': 'Audience', audienceType: c.aud },
+  } })),
+};
+const page = {
+  '@type': 'WebPage', '@id': absUrl(url(lang, 'home')) + '#webpage', url: absUrl(url(lang, 'home')), name: d.meta.title, description: d.meta.description,
+  inLanguage: lang, isPartOf: { '@id': absUrl('/#website') }, about: { '@id': absUrl('/#organization') }, mainEntity: { '@id': absUrl(url(lang, 'home')) + '#soluzioni' },
+};
 const faq = {
   '@type': 'FAQPage',
   mainEntity: d.faq.items.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
 };
 ---
-<Base lang={lang} title={d.meta.title} description={d.meta.description} jsonld={[faq]}>
+<Base lang={lang} title={d.meta.title} description={d.meta.description} jsonld={[page, services, faq]}>
   <Home lang={lang} />
 </Base>

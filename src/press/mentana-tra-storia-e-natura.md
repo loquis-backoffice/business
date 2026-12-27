@@ -4,13 +4,16 @@ source: "Loquis"
 date: 2026-07-15
 categories: [podcast, turismo]
 summary: "La città si racconta con la voce della storia: nasce su Loquis il viaggio audio tra archeologia, natura e tradizioni."
+seoTitle: "Mentana, tra storia e natura: il podcast"
 image: /img/press/mentana-tra-storia-e-natura.webp
 imageAlt: "Copertina del canale Mentana, tra storia e natura: illustrazione di una torre"
 imageSize: [1600, 900]
 es:
   summary: "La ciudad se cuenta con la voz de la historia: nace en Loquis el viaje en audio entre arqueología, naturaleza y tradiciones."
+  seoTitle: "Mentana, entre historia y naturaleza: el podcast"
 en:
   summary: "The town tells its story through the voice of history: an audio journey through archaeology, nature and traditions is born on Loquis."
+  seoTitle: "Mentana, between history and nature: the podcast"
 links:
   - source: "Mondoreale"
     title: "MENTANA | La città si racconta con la voce della storia: nasce su Loquis il viaggio audio tra archeologia, natura e tradizioni"

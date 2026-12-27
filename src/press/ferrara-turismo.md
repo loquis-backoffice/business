@@ -4,13 +4,16 @@ source: "Loquis"
 date: 2026-06-12
 categories: [podcast, turismo]
 summary: "Il nuovo podcast del Comune di Ferrara per accompagnare i turisti per la città e raccontare tutte le sue anime."
+seoTitle: "Ferrara Turismo: il podcast per visitare la città"
 image: /img/press/ferrara-turismo.webp
 imageAlt: "Copertina del canale Ferrara Turismo: il Castello Estense"
 imageSize: [1600, 900]
 es:
   summary: "El nuevo podcast del Ayuntamiento de Ferrara para acompañar a los turistas por la ciudad y contar todas sus almas."
+  seoTitle: "Ferrara Turismo: el podcast para visitar la ciudad"
 en:
   summary: "The new podcast by the Municipality of Ferrara, guiding tourists around the city and telling the story of all its different sides."
+  seoTitle: "Ferrara Turismo: a podcast to explore the city"
 links:
   - source: "estense.com"
     title: "Ferrara Turismo: su Loquis un viaggio audio tra arte, sapori, natura e storie della città estense"

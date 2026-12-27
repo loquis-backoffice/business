@@ -4,13 +4,16 @@ source: "Loquis"
 date: 2026-06-25
 categories: [podcast, turismo]
 summary: "Mediterranean Hospitality e Loquis portano il racconto della Costa degli Dei nell’esperienza di soggiorno."
+seoTitle: "Mediterranean Hospitality: i podcast in hotel"
 image: /img/press/mediterranean-hospitality.webp
 imageAlt: "Una struttura affacciata sul mare con un grande pino e un giardino"
 imageSize: [685, 482]
 es:
   summary: "Mediterranean Hospitality y Loquis llevan el relato de la Costa degli Dei a la experiencia de la estancia."
+  seoTitle: "Mediterranean Hospitality: los podcasts en el hotel"
 en:
   summary: "Mediterranean Hospitality and Loquis bring the story of the Costa degli Dei into the guest experience."
+  seoTitle: "Mediterranean Hospitality: podcasts for hotel guests"
 links:
   - source: "Mincio&Dintorni"
     title: "Mediterranean Hospitality e Loquis portano il racconto della Costa degli Dei nell’esperienza di soggiorno"

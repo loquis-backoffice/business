@@ -5,22 +5,27 @@ import '../styles/site.css';
 import { LANGS, LANG_NAMES, HREFLANG, SITE, url, absUrl } from '../config.mjs';
 import { t } from '../lib.mjs';
 import { institutions } from '../data/home.mjs';
+import dmSans from '@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2?url';
+import josefin from '@fontsource-variable/josefin-sans/files/josefin-sans-latin-wght-normal.woff2?url';
 import analytics from '../snippets/analytics.html?raw';
 import iubenda from '../snippets/iubenda.html?raw';
 
-const { lang, title, description, alternates, canonical, image = '/img/hero-civita.webp', jsonld = [], light = false } = Astro.props;
+const { lang, title, description, alternates, canonical, image = '/img/og/home.jpg', imageAlt, type = 'website', noindex = false, translated = LANGS, crumbs, jsonld = [], light = false } = Astro.props;
 const d = t(lang);
 const abs = absUrl;
 const self = canonical || Astro.url.pathname.replace(/\/?$/, '/');
 const alts = alternates || Object.fromEntries(LANGS.map((l) => [l, url(l, 'home')]));
 const home = url(lang, 'home');
+const main = url('it', 'home');
 const org = {
-  '@type': 'Organization', '@id': abs('/#organization'), name: 'Loquis', legalName: SITE.legalName, url: abs(home),
-  logo: abs('/img/loquis-logo.svg'), foundingDate: SITE.foundingDate, email: SITE.email, description: d.meta.orgDescription,
+  '@type': 'Organization', '@id': abs('/#organization'), name: 'Loquis', legalName: SITE.legalName, alternateName: SITE.name, url: abs(main),
+  logo: { '@type': 'ImageObject', url: abs('/img/loquis-logo.svg') }, foundingDate: SITE.foundingDate, email: SITE.email, description: d.meta.orgDescription,
   sameAs: [SITE.consumerSite, SITE.social.facebook, SITE.social.instagram, SITE.social.linkedin],
 };
-const site = { '@type': 'WebSite', '@id': abs('/#website'), name: SITE.name, url: abs(home), inLanguage: lang, publisher: { '@id': abs('/#organization') } };
-const graph = JSON.stringify({ '@context': 'https://schema.org', '@graph': [org, site, ...jsonld] });
+const site = { '@type': 'WebSite', '@id': abs('/#website'), name: SITE.name, url: abs(main), inLanguage: LANGS, publisher: { '@id': abs('/#organization') } };
+const breadcrumb = crumbs && { '@type': 'BreadcrumbList', '@id': abs(self) + '#breadcrumb',
+  itemListElement: [['Loquis', home], ...crumbs].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(p) })) };
+const graph = JSON.stringify({ '@context': 'https://schema.org', '@graph': [org, site, ...(breadcrumb ? [breadcrumb] : []), ...jsonld] }).replace(/</g, '\\u003c');
 const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
 ---
 <!doctype html>
@@ -30,18 +35,25 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content={description}>
-{!SITE.indexable && <meta name="robots" content="noindex, nofollow">}
+{!SITE.indexable ? <meta name="robots" content="noindex, nofollow">
+  : noindex ? <meta name="robots" content="noindex, follow"> : <meta name="robots" content="max-image-preview:large">}
 <link rel="canonical" href={abs(self)}>
-{Object.entries(alts).map(([l, p]) => <link rel="alternate" hreflang={HREFLANG[l]} href={abs(p)}>)}
-{alts.it && <link rel="alternate" hreflang="x-default" href={abs(alts.it)}>}
-<meta property="og:type" content="website">
+{Object.entries(alts).filter(([l]) => translated.includes(l)).map(([l, p]) => <link rel="alternate" hreflang={HREFLANG[l]} href={abs(p)}>)}
+{alts.it && translated.includes('it') && <link rel="alternate" hreflang="x-default" href={abs(alts.it)}>}
+<meta property="og:type" content={type}>
 <meta property="og:site_name" content={SITE.name}>
 <meta property="og:locale" content={d.locale}>
+{translated.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={t(l).locale}>)}
 <meta property="og:title" content={title}>
 <meta property="og:description" content={description}>
 <meta property="og:url" content={abs(self)}>
 <meta property="og:image" content={abs(image)}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{imageAlt && <meta property="og:image:alt" content={imageAlt}>}
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href={dmSans} as="font" type="font/woff2" crossorigin>
+<link rel="preload" href={josefin} as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json" set:html={graph}></script>
 {hasSnippet(iubenda) && <Fragment set:html={iubenda} />}
@@ -78,6 +90,8 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
 <footer class="footer">
   <span>{d.footer.trademark}</span>
   <nav aria-label="Footer">
+    <a href={url(lang, 'magazine')}>{d.magazine.label}</a>
+    <a href={url(lang, 'press')}>{d.press.label}</a>
     <a href={url(lang, 'privacy')}>{d.footer.privacy}</a>
     <a href={url(lang, 'cookie')}>{d.footer.cookie}</a>
     <a href={url(lang, 'accessibility')}>{d.footer.accessibility}</a>

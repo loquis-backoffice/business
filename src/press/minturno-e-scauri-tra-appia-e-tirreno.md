@@ -4,13 +4,16 @@ source: "Loquis"
 date: 2026-07-09
 categories: [podcast, turismo]
 summary: "Minturno unisce storia, cultura e natura: su Loquis un viaggio audio tra litorali da bandiera blu, archeologia romana e borghi collinari."
+seoTitle: "Minturno e Scauri: il podcast tra Appia e Tirreno"
 image: /img/press/minturno-e-scauri-tra-appia-e-tirreno.webp
 imageAlt: "Copertina del canale Minturno e Scauri tra Appia e Tirreno: veduta della costa"
 imageSize: [1600, 900]
 es:
   summary: "Minturno une historia, cultura y naturaleza: en Loquis, un viaje en audio entre playas con bandera azul, arqueología romana y pueblos de colina."
+  seoTitle: "Minturno y Scauri: el podcast entre Appia y Tirreno"
 en:
   summary: "Minturno combines history, culture and nature: on Loquis, an audio journey through Blue Flag beaches, Roman archaeology and hilltop villages."
+  seoTitle: "Minturno and Scauri: the podcast by the Appian Way"
 links:
   - source: "Latina Tu"
     title: "MINTURNO, APRE LA PRIMA PIATTAFORMIA DI \"TRAVEL PODCASTING\""

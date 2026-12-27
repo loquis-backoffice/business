@@ -1,8 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import NewsCard from '../../components/NewsCard.astro';
-import { LANGS, ROUTES, SITE, CAT_COLORS, url, absUrl } from '../../config.mjs';
-import { t, getNews, getPress, getCases, formatDate } from '../../lib.mjs';
+import { LANGS, ROUTES, SITE, CAT_COLORS, url, absUrl, isPlaceholder } from '../../config.mjs';
+import { t, getNews, getPress, getCases, formatDate, metaDescription } from '../../lib.mjs';
 
 export function getStaticPaths() {
   const out = [];
@@ -33,28 +33,36 @@ const item = kind === 'pressItem' ? press.find((p) => p.slug === slug) : null;
 const cs = kind === 'case' ? getCases(lang).find((c) => c.slug === slug) : null;
 const cats = Object.keys(CAT_COLORS);
 
-let title = '', description = '', jsonld = [], canonical, image;
+let title = '', description = '', jsonld = [], canonical, image, imageAlt, type, crumbs, noindex = false, translated;
 if (kind === 'magazine') {
+  crumbs = [[d.magazine.label, url(lang, 'magazine')]]; image = '/img/og/magazine.jpg'; imageAlt = d.magazine.imageAlt;
   title = d.magazine.title; description = d.magazine.description;
   jsonld = [{ '@type': 'CollectionPage', name: d.magazine.label, url: abs(url(lang, 'magazine')), inLanguage: lang,
     mainEntity: { '@type': 'ItemList', itemListElement: news.map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: n.internal ? abs(n.href) : n.href, name: n.title })) } }];
 } else if (kind === 'press') {
-  title = d.press.title; description = d.press.description;
+  title = d.press.title; description = d.press.description; crumbs = [[d.press.label, url(lang, 'press')]];
+  jsonld = [{ '@type': 'CollectionPage', name: d.press.label, url: abs(url(lang, 'press')), inLanguage: lang,
+    mainEntity: { '@type': 'ItemList', itemListElement: press.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(url(lang, 'press', p.slug)), name: p.title })) } }];
 } else if (kind === 'pressItem') {
-  title = `${item.title} | ${d.press.label} | Loquis`; description = item.summary; image = item.image;
+  title = `${item.seoTitle || item.title} | Loquis`; description = item.seoDescription || metaDescription(item.summary); type = 'article';
+  if (item.image) { image = `/img/og/${slug}.jpg`; imageAlt = item.lang === 'it' ? item.imageAlt : item.title; }
+  crumbs = [[d.press.label, url(lang, 'press')], [item.title, url(lang, 'press', slug)]];
+  translated = LANGS.filter((l) => getPress(l).find((p) => p.slug === slug).lang === l);
   // Senza traduzione (voci "es:" e "en:" del file) la pagina resta in italiano e rimanda alla versione italiana.
   canonical = url(item.lang, 'press', slug);
   jsonld = [{ '@type': 'NewsArticle', headline: item.title, datePublished: item.date || undefined, description: item.summary, inLanguage: item.lang,
-    image: item.image ? abs(item.image) : undefined, url: abs(canonical), publisher: { '@id': abs('/#organization') }, isBasedOn: item.links?.length ? item.links.map((l) => l.url) : item.sourceUrl || undefined }];
+    image: item.image ? abs(item.image) : undefined, url: abs(canonical), mainEntityOfPage: abs(canonical), author: { '@id': abs('/#organization') }, publisher: { '@id': abs('/#organization') }, isBasedOn: item.links?.length ? item.links.map((l) => l.url) : item.sourceUrl || undefined }];
 } else if (kind === 'case') {
-  title = `${cs.title} | ${d.cases.label} | Loquis`; description = cs.summary; image = cs.image;
-  jsonld = [{ '@type': 'Article', headline: cs.title, description: cs.summary, image: abs(cs.image), inLanguage: lang, url: abs(cs.href),
+  title = `${cs.title}, ${cs.client} | Loquis`; description = metaDescription(cs.summary); type = 'article'; noindex = cs.pending;
+  image = `/img/og/${slug}.jpg`; imageAlt = cs.imageAlt; crumbs = [[cs.title, cs.href]];
+  jsonld = [{ '@type': 'Article', headline: cs.title, description: cs.summary, image: abs(cs.image), inLanguage: lang, url: abs(cs.href), mainEntityOfPage: abs(cs.href),
     author: { '@id': abs('/#organization') }, publisher: { '@id': abs('/#organization') }, about: cs.client }];
 } else {
   title = `${d.legal[kind].title} | Loquis`; description = d.legal[kind].description;
+  crumbs = [[d.legal[kind].title, url(lang, kind)]]; noindex = isPlaceholder(d.legal.pending);
 }
 ---
-<Base lang={lang} title={title} description={description} alternates={alternates} canonical={canonical} image={image} jsonld={jsonld} light>
+<Base lang={lang} title={title} description={description} alternates={alternates} canonical={canonical} image={image} imageAlt={imageAlt} type={type} noindex={noindex} translated={translated} crumbs={crumbs} jsonld={jsonld} light>
   <div class="section">
     {kind === 'magazine' && (<Fragment>
       <a class="caps back" href={home + '#osservatorio'}>← {d.magazine.back}</a>

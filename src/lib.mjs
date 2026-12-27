@@ -3,7 +3,7 @@ import es from './i18n/es.json';
 import en from './i18n/en.json';
 import newsData from './data/news.json';
 import casesData from './data/cases.json';
-import { url, CAT_COLORS } from './config.mjs';
+import { url, CAT_COLORS, isPlaceholder } from './config.mjs';
 
 const DICT = { it, es, en };
 export const t = (lang) => DICT[lang] || it;
@@ -15,8 +15,14 @@ export function getPress(lang = 'it') {
   return Object.entries(pressFiles)
     .map(([file, mod]) => ({ slug: file.split('/').pop().replace(/\.md$/, ''), ...mod.frontmatter, Content: mod.Content }))
     .filter((p) => !p.slug.startsWith('_') && !p.draft)
-    .map((p) => ({ ...p, date: p.date ? new Date(p.date).toISOString().slice(0, 10) : null, ...(lang !== 'it' && p[lang]?.summary ? { ...p[lang], lang } : { lang: 'it' }) }))
+    .map((p) => ({ ...p, date: p.date ? new Date(p.date).toISOString().slice(0, 10) : null, ...(lang !== 'it' && p[lang]?.summary ? { seoTitle: null, seoDescription: null, ...p[lang], lang } : { lang: 'it' }) }))
     .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+}
+
+// Descrizione per i motori di ricerca: circa 160 caratteri, tagliata a fine parola.
+export function metaDescription(text, max = 160) {
+  if (!text || text.length <= max) return text;
+  return text.slice(0, max - 1).replace(/\s+\S*$/, '').replace(/[\s,;:.]+$/, '') + '…';
 }
 
 export function formatDate(iso, lang) {
@@ -48,6 +54,6 @@ export function getCases(lang) {
   return casesData.filter((c) => !c.draft).map((c) => ({
     slug: c.slug, image: c.image, client: c.client, title: c.title[lang] || c.title.it,
     imageAlt: c.imageAlt[lang] || c.imageAlt.it, summary: c.summary[lang] || c.summary.it, body: c.body[lang] || c.body.it,
-    href: url(lang, 'cases', c.slug),
+    href: url(lang, 'cases', c.slug), pending: (c.body[lang] || c.body.it).some(isPlaceholder),
   }));
 }

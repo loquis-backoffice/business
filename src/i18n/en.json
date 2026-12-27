@@ -1,8 +1,8 @@
 {
   "locale": "en_GB",
   "meta": {
-    "title": "Loquis | Geolocated podcasts for destinations, culture and business",
-    "description": "Loquis is the world’s first platform for geolocated podcasts (travel podcasts). We produce, distribute and promote the stories of places for destinations, public bodies, museums and businesses.",
+    "title": "Geolocated podcasts for destinations and museums | Loquis",
+    "description": "The world’s first geolocated podcast platform: we produce, distribute and promote the stories of places for destinations, public bodies, museums and businesses.",
     "orgDescription": "Loquis is the world’s first platform for geolocated podcasts (travel podcasts): it produces, distributes and promotes the stories of places for tourist destinations, public bodies, museums and businesses."
   },
   "nav": { "label": "Main navigation", "home": "Loquis, back to home", "factory": "Factory", "solutions": "Solutions", "projects": "Projects", "observatory": "Observatory", "about": "About us", "contact": "Contact us", "menu": "Open or close the menu", "language": "Language" },
@@ -140,8 +140,8 @@
   "footer": { "trademark": "Loquis is a registered trademark of Georadio SRL", "privacy": "Privacy", "cookie": "Cookies", "accessibility": "Accessibility" },
   "player": { "toggle": "Pause or resume", "next": "Next", "close": "Close", "names": { "hero": "Loquis", "prod": "01 Production", "distr": "02 Distribution", "prom": "03 Promotion", "sol": "04 Solutions", "num": "06 In numbers", "oss": "07 Observatory", "cont": "08 Contact", "estratto": "Excerpt" } },
   "magazine": {
-    "title": "Magazine | News on place marketing and the storytelling of places | Loquis",
-    "description": "The archive of the Loquis Observatory: news, projects and calls for funding on place marketing and the storytelling of places.",
+    "title": "Magazine: place marketing and storytelling | Loquis",
+    "description": "News and projects on how destinations, museums and businesses tell the stories of their places: tourism, culture, podcasts and place marketing.",
     "back": "Back to the Observatory", "label": "Magazine", "side": "archive",
     "h1": "All the<br><span class=\"accent-dark\">news.</span>",
     "intro": "Observatory on place marketing and the storytelling of places.",
@@ -152,8 +152,8 @@
     "emptyTopic": "There is no news on this topic yet."
   },
   "press": {
-    "title": "Press room | Loquis",
-    "description": "Articles, interviews and features about Loquis and its projects.",
+    "title": "Press room: podcasts about places | Loquis",
+    "description": "Articles and news on Loquis podcasts with municipalities, local action groups, museums and destinations, from Ferrara to Ragusa, with links to the press.",
     "label": "Press room", "side": "archive",
     "h1": "Loquis<br><span class=\"accent-dark\">in the press.</span>",
     "intro": "Articles, interviews and features about Loquis and its projects, most recent first.",
@@ -174,5 +174,6 @@
     "accessibility": { "title": "Accessibility statement", "description": "Information on the accessibility of the Loquis Business website." },
     "pending": "[Text to be provided.]"
   },
+  "notFound": { "title": "Page not found", "text": "The address has changed or the page no longer exists.", "home": "Go to the home page" },
   "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 }

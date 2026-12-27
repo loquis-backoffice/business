@@ -7,6 +7,10 @@ date: 2027-01-15
 # Il tema "loquis" è automatico. Altri temi facoltativi: podcast, turismo, cultura.
 categories: []
 summary: "Due o tre righe: di cosa parla la notizia e quale progetto Loquis riguarda."
+# Titolo e descrizione per Google (facoltativi): titolo entro 52 caratteri, " | Loquis" si aggiunge da solo;
+# descrizione entro 160. Senza, si usano titolo e sintesi. Valgono anche dentro "es:" e "en:".
+seoTitle: "Nome del progetto: il podcast su…"
+seoDescription: "Una frase con luogo, committente e argomento."
 
 # Tutto quello che segue è facoltativo: togliere le voci che non servono.
 # Immagine principale (file in public/img/press/), larga almeno 1200 px, meglio 16:9.

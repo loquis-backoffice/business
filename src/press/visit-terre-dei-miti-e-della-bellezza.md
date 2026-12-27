@@ -4,13 +4,19 @@ source: "Loquis"
 date: 2026-04-10
 categories: [podcast, turismo]
 summary: "Con il GAL Peloritani Loquis ha realizzato un podcast dedicato alla valorizzazione e promozione dei territori attraverso un racconto immersivo tra storia, tradizioni e identità locali."
+seoTitle: "Terre dei Miti e della Bellezza: podcast GAL Peloritani"
+seoDescription: "Il podcast realizzato da Loquis con il GAL Peloritani per far conoscere il territorio, tra storia, tradizioni e identità locali."
 image: /img/press/visit-terre-dei-miti-e-della-bellezza.webp
 imageAlt: "Copertina del canale Visit Terre dei Miti e della Bellezza: il teatro antico di Taormina"
 imageSize: [1600, 900]
 es:
   summary: "Con el GAL Peloritani, Loquis ha realizado un podcast dedicado a la puesta en valor y la promoción de los territorios a través de un relato inmersivo entre historia, tradiciones e identidad local."
+  seoTitle: "Terre dei Miti e della Bellezza: podcast GAL Peloritani"
+  seoDescription: "El podcast realizado por Loquis con el GAL Peloritani para dar a conocer el territorio, entre historia, tradiciones e identidad local."
 en:
   summary: "With GAL Peloritani, Loquis has produced a podcast dedicated to showcasing and promoting local areas through an immersive story of history, traditions and local identity."
+  seoTitle: "Terre dei Miti e della Bellezza: GAL Peloritani podcast"
+  seoDescription: "The podcast Loquis produced with GAL Peloritani to showcase the area through its history, traditions and local identity."
 links:
   - source: "Panorama"
     title: "Un viaggio nella Sicilia autentica: 30 tappe in podcast tra borghi e tradizioni"

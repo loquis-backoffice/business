@@ -4,13 +4,16 @@ source: "Loquis"
 date: 2026-06-27
 categories: [podcast, turismo]
 summary: "Mompeo, il borgo dell’accoglienza: su Loquis un viaggio audio tra storia, natura incontaminata e archeologia industriale nella Sabina."
+seoTitle: "Mompeo, il borgo dell’accoglienza: il podcast"
 image: /img/press/mompeo-il-borgo-dell-accoglienza.webp
 imageAlt: "Copertina del canale Mompeo, il borgo dell’accoglienza: veduta aerea del borgo"
 imageSize: [1600, 900]
 es:
   summary: "Mompeo, el pueblo de la acogida: en Loquis, un viaje en audio entre historia, naturaleza virgen y arqueología industrial en la Sabina."
+  seoTitle: "Mompeo, el pueblo de la acogida: el podcast"
 en:
   summary: "Mompeo, the village of hospitality: on Loquis, an audio journey through history, unspoilt nature and industrial archaeology in the Sabina area."
+  seoTitle: "Mompeo, the village of hospitality: the podcast"
 links:
   - source: "Rietinvetrina"
     title: "Mompeo, il borgo dell’accoglienza: su Loquis un viaggio audio tra storia, natura incontaminata e archeologia industriale nella Sabina"
