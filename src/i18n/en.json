@@ -9,10 +9,11 @@
   "hero": {
     "kicker": "Geolocated podcasts for destinations, culture and business",
     "h1": "Every place<br>has a <span class=\"accent\">voice.</span>",
-    "listen": "Listen: every place has a story to tell",
+    "listen": "Listen: The legend of Tavolara Island",
     "tags": ["Production", "Distribution", "Promotion"],
     "scroll": "scroll",
-    "credit": "Civita di Bagnoregio · photo Paris Orlando / Wikimedia Commons"
+    "credit": "Tavolara Island, Sardinia",
+    "alt": "A Loquis author with a backpack on a trail on Tavolara Island, with the sea in the background"
   },
   "about": {
     "h2": "At Loquis<br>we make it<br><span class=\"accent-dark\">heard.</span>",
@@ -139,7 +140,7 @@
   },
   "inst": { "aria": "Institutional support", "label": "Project carried out<br>with the support of" },
   "footer": { "trademark": "Loquis is a registered trademark of Georadio SRL", "privacy": "Privacy", "cookie": "Cookies", "accessibility": "Accessibility" },
-  "player": { "toggle": "Pause or resume", "next": "Next", "close": "Close", "names": { "hero": "Loquis", "prod": "01 Production", "distr": "02 Distribution", "prom": "03 Promotion", "sol": "04 Solutions", "num": "06 In numbers", "oss": "07 Observatory", "cont": "08 Contact", "estratto": "Excerpt" } },
+  "player": { "toggle": "Pause or resume", "next": "Next", "close": "Close", "names": { "hero": "The legend of Tavolara Island", "prod": "01 Production", "distr": "02 Distribution", "prom": "03 Promotion", "sol": "04 Solutions", "num": "06 In numbers", "oss": "07 Observatory", "cont": "08 Contact", "estratto": "Excerpt" } },
   "magazine": {
     "title": "Magazine: place marketing and storytelling | Loquis",
     "description": "News and projects on how destinations, museums and businesses tell the stories of their places: tourism, culture, podcasts and place marketing.",

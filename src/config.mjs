@@ -33,7 +33,7 @@ export const SITE = {
   // Audio per lingua. Le sezioni senza file non mostrano il pulsante di ascolto.
   audio: {
     it: {
-      hero: '/audio/it/hero.mp4', prod: '/audio/it/prod.mp4', distr: '/audio/it/distr.mp4',
+      hero: '/audio/it/leggenda-tavolara.mp3', prod: '/audio/it/prod.mp4', distr: '/audio/it/distr.mp4',
       prom: '/audio/it/prom.mp4', sol: '/audio/it/sol.mp4', num: '/audio/it/num.mp4',
       oss: '/audio/it/oss.mp4', cont: '/audio/it/cont.mp4', estratto: '/audio/it/estratto.mp4',
     },

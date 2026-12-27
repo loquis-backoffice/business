@@ -9,10 +9,11 @@
   "hero": {
     "kicker": "Podcasts geolocalizados para territorios, cultura y empresas",
     "h1": "Cada lugar<br>tiene una <span class=\"accent\">voz.</span>",
-    "listen": "Escucha: cada lugar tiene una historia que contar",
+    "listen": "Escucha: La leyenda de la isla de Tavolara",
     "tags": ["Producción", "Distribución", "Promoción"],
     "scroll": "scroll",
-    "credit": "Civita di Bagnoregio · foto Paris Orlando / Wikimedia Commons"
+    "credit": "Isla de Tavolara, Cerdeña",
+    "alt": "Un autor de Loquis con mochila en un sendero de la isla de Tavolara, con el mar de fondo"
   },
   "about": {
     "h2": "En Loquis<br>la hacemos<br><span class=\"accent-dark\">escuchar.</span>",
@@ -139,7 +140,7 @@
   },
   "inst": { "aria": "Apoyo institucional", "label": "Proyecto realizado<br>con el apoyo de" },
   "footer": { "trademark": "Loquis es una marca registrada de Georadio SRL", "privacy": "Privacidad", "cookie": "Cookies", "accessibility": "Accesibilidad" },
-  "player": { "toggle": "Pausar o reanudar", "next": "Siguiente", "close": "Cerrar", "names": { "hero": "Loquis", "prod": "01 Producción", "distr": "02 Distribución", "prom": "03 Promoción", "sol": "04 Soluciones", "num": "06 En cifras", "oss": "07 Observatorio", "cont": "08 Contacto", "estratto": "Fragmento" } },
+  "player": { "toggle": "Pausar o reanudar", "next": "Siguiente", "close": "Cerrar", "names": { "hero": "La leyenda de la isla de Tavolara", "prod": "01 Producción", "distr": "02 Distribución", "prom": "03 Promoción", "sol": "04 Soluciones", "num": "06 En cifras", "oss": "07 Observatorio", "cont": "08 Contacto", "estratto": "Fragmento" } },
   "magazine": {
     "title": "Magazine: marketing territorial y storytelling | Loquis",
     "description": "Noticias y proyectos sobre cómo destinos, museos y empresas cuentan sus lugares: turismo, cultura, podcasts y marketing territorial.",
