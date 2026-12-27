@@ -11,7 +11,7 @@ import { clients, projects } from '../data/home.mjs';
 
 const { lang } = Astro.props;
 const d = t(lang);
-const news = getNews(lang).slice(0, 9);
+const news = getNews(lang).slice(0, 6);
 const cases = getCases(lang);
 const heroAudio = (SITE.audio[lang] || {}).hero;
 const pad = (n) => String(n).padStart(2, '0');
@@ -54,6 +54,7 @@ const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp
       <p set:html={d.about.p1}></p>
       <p set:html={d.about.p2}></p>
       <p set:html={d.about.p3}></p>
+      <a class="btn btn-line about-link" href={SITE.consumerSite} rel="noopener">{d.about.consumer} ↗</a>
     </div>
     <figure class="about-visual">
       <AboutMap />

@@ -19,6 +19,7 @@
     "p1": "<b>Loquis</b> is the world’s first platform for <b>geolocated podcasts</b> (travel podcasts). Since 2018 we have been gathering the stories of places and bringing them to the people who visit them and to those who dream of visiting.",
     "p2": "We work alongside tourist destinations, public bodies, museums and cultural institutions, and businesses of every kind to tell the stories of their places. We are with them all the way: we <b class=\"p\">produce</b> the content, <b class=\"d\">distribute</b> it where it is needed and <b class=\"r\">make it known</b> to the right audience.",
     "p3": "One partner, from the idea to the listening. <b>Loquis.</b>",
+    "consumer": "Go to loquis.com and listen",
     "altPhone": "The Loquis app on a smartphone"
   },
   "listenSection": "Listen to this section",
@@ -124,7 +125,7 @@
   },
   "contact": {
     "label": "Contact",
-    "h2": "Have a story<br>to make <span class=\"accent\">heard?</span>",
+    "h2": "Which place<br>do you want to<br>make <span class=\"accent\">known?</span>",
     "h3": "Get in touch with the team.",
     "p1": "Tell us about the place, the audience and the goal: the team will help you find the most suitable route.",
     "p2": "Leave your details in the form: the Loquis team will contact you to discuss your request.",
