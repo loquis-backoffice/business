@@ -35,7 +35,7 @@ export function getNews(lang) {
     cta: `${d.obs.readOn} ${n.source.split(' · ')[0]} ↗`,
   }));
   const internal = getPress().map((p) => ({
-    id: 'press-' + p.slug, date: p.date, source: p.source, category: 'stampa', internal: true,
+    id: 'press-' + p.slug, date: p.date, source: p.source, category: 'loquis', internal: true,
     href: url(lang, 'press', p.slug), title: p.title, summary: p.summary, cta: `${d.obs.readPress} →`,
   }));
   return [...external, ...internal]

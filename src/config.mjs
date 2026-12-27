@@ -54,6 +54,7 @@ export function url(lang, key, slug) {
   return `/${lang}/${ROUTES[key][lang]}/${slug ? slug + '/' : ''}`;
 }
 
+// Temi delle notizie, nell'ordine dei filtri del Magazine. "loquis" è assegnato da solo alle uscite stampa.
 export const CAT_COLORS = {
-  dati: '#4957ac', podcast: '#7c3aed', bandi: '#b45309', itinerari: '#0e7490', citta: '#be185d', stampa: '#006d32',
+  podcast: '#7c3aed', turismo: '#0e7490', cultura: '#be185d', loquis: '#006d32',
 };

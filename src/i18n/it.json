@@ -108,7 +108,7 @@
     "readOn": "Leggi su",
     "readPress": "Leggi nella rassegna stampa",
     "featured": "In evidenza",
-    "cat": { "dati": "Dati", "podcast": "Podcast e digitale", "bandi": "Bandi", "itinerari": "Itinerari", "citta": "Città", "stampa": "Loquis in stampa" }
+    "cat": { "podcast": "Podcast", "turismo": "Turismo", "cultura": "Cultura", "loquis": "Loquis" }
   },
   "faq": {
     "label": "Domande frequenti",
@@ -144,10 +144,11 @@
     "description": "L’archivio dell’Osservatorio Loquis: notizie, progetti e bandi su marketing del territorio e storytelling dei luoghi, dal più recente.",
     "back": "Torna all’Osservatorio", "label": "Magazine", "side": "archivio",
     "h1": "Tutte le<br><span class=\"accent-dark\">notizie.</span>",
-    "intro": "L’archivio dell’Osservatorio sul marketing del territorio e lo storytelling dei luoghi, dalla notizia più recente alla meno recente.",
+    "intro": "Osservatorio sul marketing del territorio e lo storytelling dei luoghi.",
     "search": "Cerca nel Magazine", "placeholder": "Titolo, testata, argomento…", "filter": "Filtra per tema", "all": "Tutte",
     "one": "notizia", "many": "notizie",
-    "empty": "Nessuna notizia corrisponde alla ricerca. Prova con un’altra parola o togli il filtro."
+    "empty": "Nessuna notizia corrisponde alla ricerca. Prova con un’altra parola o togli il filtro.",
+    "emptyTopic": "Per ora non ci sono notizie in questo tema."
   },
   "press": {
     "title": "Rassegna stampa | Loquis",

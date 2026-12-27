@@ -108,7 +108,7 @@
     "readOn": "Read on",
     "readPress": "Read in the press room",
     "featured": "Featured",
-    "cat": { "dati": "Data", "podcast": "Podcast and digital", "bandi": "Calls for funding", "itinerari": "Itineraries", "citta": "Cities", "stampa": "Loquis in the press" }
+    "cat": { "podcast": "Podcast", "turismo": "Tourism", "cultura": "Culture", "loquis": "Loquis" }
   },
   "faq": {
     "label": "Frequently asked questions",
@@ -144,10 +144,11 @@
     "description": "The archive of the Loquis Observatory: news, projects and calls for funding on place marketing and the storytelling of places.",
     "back": "Back to the Observatory", "label": "Magazine", "side": "archive",
     "h1": "All the<br><span class=\"accent-dark\">news.</span>",
-    "intro": "The archive of the Observatory on place marketing and the storytelling of places, from the most recent item to the oldest.",
+    "intro": "Observatory on place marketing and the storytelling of places.",
     "search": "Search the Magazine", "placeholder": "Title, publication, topic…", "filter": "Filter by topic", "all": "All",
     "one": "item", "many": "items",
-    "empty": "No news matches your search. Try another word or remove the filter."
+    "empty": "No news matches your search. Try another word or remove the filter.",
+    "emptyTopic": "There is no news on this topic yet."
   },
   "press": {
     "title": "Press room | Loquis",

@@ -1,7 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import NewsCard from '../../components/NewsCard.astro';
-import { LANGS, ROUTES, SITE, url, absUrl } from '../../config.mjs';
+import MagazineArt from '../../components/MagazineArt.astro';
+import { LANGS, ROUTES, SITE, CAT_COLORS, url, absUrl } from '../../config.mjs';
 import { t, getNews, getPress, getCases, formatDate } from '../../lib.mjs';
 
 export function getStaticPaths() {
@@ -31,7 +32,7 @@ const news = kind === 'magazine' ? getNews(lang) : [];
 const press = kind === 'press' || kind === 'pressItem' ? getPress() : [];
 const item = kind === 'pressItem' ? press.find((p) => p.slug === slug) : null;
 const cs = kind === 'case' ? getCases(lang).find((c) => c.slug === slug) : null;
-const cats = kind === 'magazine' ? [...new Set(news.map((n) => n.category))] : [];
+const cats = Object.keys(CAT_COLORS);
 
 let title = '', description = '', jsonld = [], canonical, image;
 if (kind === 'magazine') {
@@ -59,7 +60,11 @@ if (kind === 'magazine') {
     {kind === 'magazine' && (<Fragment>
       <a class="caps back" href={home + '#osservatorio'}>← {d.magazine.back}</a>
       <div class="sec-head" style="margin-top:40px;margin-bottom:32px"><span class="sec-num accent-dark">/ MG</span><span class="sec-name">{d.magazine.label}</span><span class="sec-side caps">{d.magazine.side}</span></div>
-      <div class="page-head"><h1 set:html={d.magazine.h1}></h1><p>{d.magazine.intro}</p></div>
+      <div class="mag-head">
+        <MagazineArt />
+        <h1 set:html={d.magazine.h1}></h1>
+        <p>{d.magazine.intro}</p>
+      </div>
       <div class="tools">
         <label class="field">{d.magazine.search}<input type="search" id="mg-q" placeholder={d.magazine.placeholder}></label>
         <div class="chips" role="group" aria-label={d.magazine.filter}>
@@ -69,7 +74,7 @@ if (kind === 'magazine') {
       </div>
       <p class="count caps" role="status" id="mg-count" data-one={d.magazine.one} data-many={d.magazine.many}>{news.length} {news.length === 1 ? d.magazine.one : d.magazine.many}</p>
       <div id="mg-list">{news.map((n) => <NewsCard n={n} row tag="h2" />)}</div>
-      <p id="mg-empty" hidden style="border-top:1px solid #cdd5c8;padding:40px 0;font-size:17px;color:#3f4a3f">{d.magazine.empty}</p>
+      <p id="mg-empty" hidden data-search={d.magazine.empty} data-topic={d.magazine.emptyTopic} style="border-top:1px solid #cdd5c8;padding:40px 0;font-size:17px;color:#3f4a3f">{d.magazine.empty}</p>
     </Fragment>)}
 
     {kind === 'press' && (<Fragment>
@@ -133,6 +138,7 @@ if (kind === 'magazine') {
             r.hidden = !ok; if (ok) n++;
           });
           count.textContent = n + ' ' + (n === 1 ? count.dataset.one : count.dataset.many);
+          empty.textContent = (words.length ? empty.dataset.search : empty.dataset.topic) || '';
           empty.hidden = n > 0;
         };
         q.addEventListener('input', apply);

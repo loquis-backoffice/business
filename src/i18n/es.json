@@ -108,7 +108,7 @@
     "readOn": "Leer en",
     "readPress": "Leer en la sala de prensa",
     "featured": "Destacado",
-    "cat": { "dati": "Datos", "podcast": "Podcast y digital", "bandi": "Convocatorias", "itinerari": "Itinerarios", "citta": "Ciudades", "stampa": "Loquis en la prensa" }
+    "cat": { "podcast": "Podcast", "turismo": "Turismo", "cultura": "Cultura", "loquis": "Loquis" }
   },
   "faq": {
     "label": "Preguntas frecuentes",
@@ -144,10 +144,11 @@
     "description": "El archivo del Observatorio Loquis: noticias, proyectos y convocatorias sobre marketing territorial y storytelling de los lugares.",
     "back": "Volver al Observatorio", "label": "Magazine", "side": "archivo",
     "h1": "Todas las<br><span class=\"accent-dark\">noticias.</span>",
-    "intro": "El archivo del Observatorio sobre marketing territorial y storytelling de los lugares, de la noticia más reciente a la más antigua.",
+    "intro": "Observatorio sobre marketing territorial y storytelling de los lugares.",
     "search": "Buscar en el Magazine", "placeholder": "Título, medio, tema…", "filter": "Filtrar por tema", "all": "Todas",
     "one": "noticia", "many": "noticias",
-    "empty": "Ninguna noticia coincide con la búsqueda. Prueba con otra palabra o quita el filtro."
+    "empty": "Ninguna noticia coincide con la búsqueda. Prueba con otra palabra o quita el filtro.",
+    "emptyTopic": "Por ahora no hay noticias sobre este tema."
   },
   "press": {
     "title": "Sala de prensa | Loquis",
