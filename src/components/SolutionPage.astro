@@ -1,6 +1,7 @@
 ---
 import Comp from './Comp.astro';
 import Cost from './Cost.astro';
+import PriceBreakdown from './PriceBreakdown.astro';
 import PromoEnd from './PromoEnd.astro';
 import SecHead from './SecHead.astro';
 import SolutionContact from './SolutionContact.astro';
@@ -77,15 +78,18 @@ const num = () => String(++n).padStart(2, '0');
       <article class="price">
         <h3>{c.name}</h3>
         {i === 0 && s.promo && (
-          <div data-promo={s.promoUntil}>
+          <div class="price-top" data-promo={s.promoUntil}>
             <p class="price-tag caps">{s.promo.until}</p>
             <p class="price-n">{s.promo.price} <small>{s.promo.instead} <s>{s.promo.old}</s></small></p>
             <p class="price-note">{s.promo.note}</p>
+            {c.breakdown && <PriceBreakdown b={c.breakdown} promo />}
+            <p class="price-save">{s.promo.save}</p>
           </div>
         )}
-        <div hidden={i === 0 && !!s.promo}>
+        <div class="price-top" hidden={i === 0 && !!s.promo}>
           <p class="price-n">{c.price}</p>
           <p class="price-note">{c.note}</p>
+          {c.breakdown && <PriceBreakdown b={c.breakdown} />}
         </div>
         {c.highlight && <p class="price-hl"><b>{c.highlight[0]}</b> {c.highlight[1]}</p>}
         <ul>{c.list.map((x) => <li>{x}</li>)}</ul>

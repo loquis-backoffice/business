@@ -91,7 +91,7 @@
       "who": "Wineries, workshops, restaurants, hotels, company museums, producers",
       "where": "Genius Loquis channel, podcast platforms, QR on your premises, your website",
       "cost": "€1,190 + VAT, production and first year",
-      "promo": { "until": "Offer until 31 December 2026", "cost": "€490 + VAT instead of €1,190, until 31 December 2026", "price": "€490", "old": "€1,190", "instead": "instead of", "note": "+ VAT, production and first year of publishing included" },
+      "promo": { "until": "Offer until 31 December 2026", "cost": "€490 + VAT instead of €1,190, until 31 December 2026", "price": "€490", "old": "€1,190", "instead": "instead of", "note": "+ VAT, production and first year of publishing included", "save": "You save €700 in the first year and €100 on every renewal." },
       "what": { "h2": "An episode all about you.", "items": [
         ["Nothing to write", "We start from a conversation: who you are, how the business began, what ties it to its area."],
         ["A crafted podcast", "Editing, music and sound design turn the interview into a polished story."],
@@ -109,10 +109,12 @@
         ["hotel", "Hotels and resorts", "Guests discover the story of the property before they arrive, and listen again in their room."]
       ] },
       "price": { "h2": "One package, two options.", "cards": [
-        { "name": "Base package", "price": "€1,190", "note": "+ VAT, production and first year of publishing included", "list": ["Interview with a journalist", "Editing, music and sound design", "Publishing on Loquis, Spotify, Apple Podcasts and Amazon Music", "Website widget and dynamic QR code", "Proximity notifications and audio spots on Loquis", "Promotional materials"], "cta": "contact" },
+        { "name": "Base package", "price": "€1,190", "note": "+ VAT: €600 one-off production and €590 yearly publishing",
+          "breakdown": {"caption": "How the price is made up, excluding VAT", "cols": ["List price", "Offer"], "rows": [["Production, one-off", "€600", "included"], ["Publishing, first year", "€590", "included"], ["First-year total", "€1,190", "€490"], ["Renewal, every year", "€590", "€490"]]},
+          "list": ["Interview with a journalist", "Editing, music and sound design", "Publishing on Loquis, Spotify, Apple Podcasts and Amazon Music", "Website widget and dynamic QR code", "Proximity notifications and audio spots on Loquis", "Promotional materials"], "cta": "contact" },
         { "name": "Multilingual option", "price": "€400", "note": "+ VAT, one-off", "list": ["Translation and narration in four languages", "Voices created with artificial intelligence"] },
         { "name": "Advertising option", "price": "€500", "note": "+ VAT, one-off", "highlight": ["3,000", "guaranteed listens"], "list": ["Social media advertising and proximity audio", "Guarantee on total listens, under the terms of the service"] }
-      ], "after": "Taking both options gives a €100 discount on the total, excluding VAT. The first period lasts 12 months; the service then renews every 12 months at €490 + VAT, unless cancelled at least 30 days before." },
+      ], "after": "Taking both options gives a €100 discount on the total, excluding VAT. The first period lasts 12 months; the service then renews every 12 months, unless cancelled at least 30 days before." },
       "faq": [
         ["Do I have to prepare a script?", "No. Your story is enough: the journalist leads the interview and we take care of the rest. Photos or documents, if you have them, can help."],
         ["Where can people listen to the podcast?", "On the Genius Loquis channel, on the Loquis map, on Spotify, Apple Podcasts and Amazon Music, on your website through the widget and on your premises through the QR code."],

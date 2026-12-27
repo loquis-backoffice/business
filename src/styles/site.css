@@ -277,6 +277,15 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .sx-links { display: flex; justify-content: space-between; gap: 16px; }
 .light .sx-buy { position: relative; color: var(--green-d); font-weight: 600; }
+.price-top { width: 100%; }
+.price-parts { width: 100%; margin-top: 18px; border-collapse: collapse; font-size: 15px; }
+.price-parts caption { text-align: left; color: var(--muted); font-size: 14px; padding-bottom: 6px; }
+.price-parts :is(th, td) { border-top: 1px solid var(--line); padding: 8px 0 8px 10px; text-align: right; font-weight: 400; white-space: nowrap; }
+.price-parts :is(th, td):first-child { text-align: left; padding-left: 0; white-space: normal; }
+.price-parts thead :is(th, td) { border-top: 0; color: var(--muted); font-size: 13px; }
+.price-parts tbody tr:nth-child(3) > * { font-weight: 700; }
+.price-parts tr > :nth-child(3) { color: var(--orange); }
+.price-save { margin-top: 12px; color: var(--orange); font-weight: 600; font-size: 16px; }
 .price-hl { width: 100%; background: var(--orange); color: var(--ink); padding: 12px 16px; margin-top: 8px; font-size: 18px; font-weight: 600; line-height: 1.1; }
 .price-hl b { display: block; font-family: var(--display); font-size: 44px; line-height: 1; }
 .sp-buynow .btn { margin-top: 12px; }

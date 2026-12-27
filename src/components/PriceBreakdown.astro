@@ -1,0 +1,10 @@
+---
+// Composizione del prezzo: listino e, finché dura, promozione a confronto (vedi PromoEnd.astro).
+const { b, promo } = Astro.props;
+const cols = promo ? 2 : 1;
+---
+<table class="price-parts">
+  <caption>{b.caption}</caption>
+  <thead><tr><td></td>{b.cols.slice(0, cols).map((c) => <th scope="col">{c}</th>)}</tr></thead>
+  <tbody>{b.rows.map(([h, ...cells]) => <tr><th scope="row">{h}</th>{cells.slice(0, cols).map((c) => <td>{c}</td>)}</tr>)}</tbody>
+</table>

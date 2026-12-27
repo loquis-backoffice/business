@@ -91,7 +91,7 @@
       "who": "Cantine, botteghe, ristoranti, hotel, musei d’impresa, produttori",
       "where": "Canale Genius Loquis, piattaforme podcast, QR in sede, il tuo sito",
       "cost": "1.190 € + IVA, produzione e primo anno",
-      "promo": { "until": "Promo fino al 31/12/2026", "cost": "490 € + IVA invece di 1.190 €, fino al 31/12/2026", "price": "490 €", "old": "1.190 €", "instead": "invece di", "note": "+ IVA, produzione e primo anno di pubblicazione compresi" },
+      "promo": { "until": "Promo fino al 31/12/2026", "cost": "490 € + IVA invece di 1.190 €, fino al 31/12/2026", "price": "490 €", "old": "1.190 €", "instead": "invece di", "note": "+ IVA, produzione e primo anno di pubblicazione compresi", "save": "Risparmi 700 € il primo anno e 100 € a ogni rinnovo." },
       "what": { "h2": "Un episodio che parla di te.", "items": [
         ["Non devi scrivere nulla", "Partiamo da una conversazione: chi sei, come è nata l’attività, che cosa la lega al suo territorio."],
         ["Un podcast d’autore", "Montaggio, musica e sound design trasformano l’intervista in un racconto curato."],
@@ -109,10 +109,12 @@
         ["hotel", "Hotel e resort", "Gli ospiti scoprono la storia della struttura già prima di arrivare, e la riascoltano in camera."]
       ] },
       "price": { "h2": "Un pacchetto, due opzioni.", "cards": [
-        { "name": "Pacchetto base", "price": "1.190 €", "note": "+ IVA, produzione e primo anno di pubblicazione compresi", "list": ["Intervista con un giornalista", "Montaggio, musica e sound design", "Pubblicazione su Loquis, Spotify, Apple Podcasts e Amazon Music", "Widget per il sito e QR code dinamico", "Notifiche e spot audio di prossimità su Loquis", "Materiali promozionali"], "cta": "contact" },
+        { "name": "Pacchetto base", "price": "1.190 €", "note": "+ IVA: 600 € di produzione una tantum e 590 € di pubblicazione annuale",
+          "breakdown": {"caption": "Come si compone il prezzo, IVA esclusa", "cols": ["Listino", "Promo"], "rows": [["Produzione, una tantum", "600 €", "compresa"], ["Pubblicazione, primo anno", "590 €", "compresa"], ["Totale primo anno", "1.190 €", "490 €"], ["Rinnovo, ogni anno", "590 €", "490 €"]]},
+          "list": ["Intervista con un giornalista", "Montaggio, musica e sound design", "Pubblicazione su Loquis, Spotify, Apple Podcasts e Amazon Music", "Widget per il sito e QR code dinamico", "Notifiche e spot audio di prossimità su Loquis", "Materiali promozionali"], "cta": "contact" },
         { "name": "Opzione multilingua", "price": "400 €", "note": "+ IVA, una tantum", "list": ["Traduzione e narrazione in quattro lingue", "Voci realizzate con intelligenza artificiale"] },
         { "name": "Opzione advertising", "price": "500 €", "note": "+ IVA, una tantum", "highlight": ["3.000", "ascolti garantiti"], "list": ["Pubblicità sui social e audio di prossimità", "Garanzia sugli ascolti complessivi, secondo le condizioni del servizio"] }
-      ], "after": "Con entrambe le opzioni lo sconto è di 100 € sul totale, IVA esclusa. Il primo periodo dura 12 mesi; poi il servizio si rinnova ogni 12 mesi a 490 € + IVA, salvo disdetta almeno 30 giorni prima." },
+      ], "after": "Con entrambe le opzioni lo sconto è di 100 € sul totale, IVA esclusa. Il primo periodo dura 12 mesi; poi il servizio si rinnova ogni 12 mesi, salvo disdetta almeno 30 giorni prima." },
       "faq": [
         ["Devo preparare un testo?", "No. Basta la tua storia: il giornalista guida l’intervista e noi pensiamo al resto. Se hai foto o documenti, possono essere utili."],
         ["Dove si ascolta il podcast?", "Sul canale Genius Loquis, nella mappa di Loquis, su Spotify, Apple Podcasts e Amazon Music, sul tuo sito con il widget e nella tua sede con il QR."],
