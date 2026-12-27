@@ -109,10 +109,10 @@
         ["hotel", "Hotels and resorts", "Guests discover the story of the property before they arrive, and listen again in their room."]
       ] },
       "price": { "h2": "One package, two options.", "cards": [
-        { "name": "Base package", "price": "€1,190", "note": "+ VAT: €600 one-off production and €590 yearly publishing", "list": ["Interview with a journalist", "Editing, music and sound design", "Publishing on Loquis, Spotify, Apple Podcasts and Amazon Music", "Website widget and dynamic QR code", "Proximity notifications and audio spots on Loquis", "Promotional materials"], "cta": "contact" },
+        { "name": "Base package", "price": "€1,190", "note": "+ VAT, production and first year of publishing included", "list": ["Interview with a journalist", "Editing, music and sound design", "Publishing on Loquis, Spotify, Apple Podcasts and Amazon Music", "Website widget and dynamic QR code", "Proximity notifications and audio spots on Loquis", "Promotional materials"], "cta": "contact" },
         { "name": "Multilingual option", "price": "€400", "note": "+ VAT, one-off", "list": ["Translation and narration in four languages", "Voices created with artificial intelligence"] },
         { "name": "Advertising option", "price": "€500", "note": "+ VAT, one-off", "highlight": ["3,000", "guaranteed listens"], "list": ["Social media advertising and proximity audio", "Guarantee on total listens, under the terms of the service"] }
-      ], "after": "Taking both options gives a €100 discount on the total, excluding VAT. The first period lasts 14 months, two of them for production; the service then renews every 12 months unless cancelled at least 30 days before. The renewal price is communicated in advance." },
+      ], "after": "Taking both options gives a €100 discount on the total, excluding VAT. The first period lasts 12 months; the service then renews every 12 months at €490 + VAT, unless cancelled at least 30 days before." },
       "faq": [
         ["Do I have to prepare a script?", "No. Your story is enough: the journalist leads the interview and we take care of the rest. Photos or documents, if you have them, can help."],
         ["Where can people listen to the podcast?", "On the Genius Loquis channel, on the Loquis map, on Spotify, Apple Podcasts and Amazon Music, on your website through the widget and on your premises through the QR code."],
@@ -238,7 +238,7 @@
       "lead": "The Loquis catalogue is ready to use: audio content tied to places, to add to your website or your app. Your users listen without leaving your service.",
       "who": "Travel portals, tour operators, hotels, travel agencies, publishers, mobility",
       "where": "On your website, in your app, from a QR code in the hotel",
-      "cost": "On quotation. Hotel package from €80 a month",
+      "cost": "Hotel package from €80 a month. Custom solutions on quotation",
       "what": { "h2": "Ready content, tailored integration.", "items": [
         ["A catalogue by place", "We select the stories according to the areas and languages you need."],
         ["The technology that suits you", "A widget to paste into a page, API and SDK for an app, or a white-label version with your brand."],
@@ -256,13 +256,14 @@
         ["hotel", "Hotels and resorts", "A QR code at reception opens the stories of the area: guests explore on their own."],
         ["mobilita", "Mobility and airlines", "Travel time becomes time to discover the destination."]
       ] },
-      "price": { "h2": "Choose how to integrate.", "cards": [
+      "price": { "h2": "A package for hotels, or a custom solution.", "cards": [
         { "name": "Hotel package", "price": "From €80 a month", "note": "For hotels, resorts and B&Bs", "list": ["Map and local stories already available on Loquis", "Access through a QR code on the premises or a link", "Before activation we check the coverage of your area"], "cta": "contact" },
-        { "name": "Widget", "price": "On quotation", "note": "For websites", "list": ["A player to paste into your pages", "The simplest way to start"], "cta": "contact" },
-        { "name": "API and SDK", "price": "On quotation", "note": "For apps and platforms", "list": ["Content and location inside your own experience", "Integration by your developers, with our support"], "cta": "contact" },
-        { "name": "White label", "price": "On quotation", "note": "With your brand", "list": ["The Loquis experience with your identity", "Features and content defined together"], "cta": "contact" }
+        { "name": "Widget", "price": "On quotation", "note": "Custom, for websites", "list": ["A player to paste into your pages", "The simplest way to start"], "cta": "contact" },
+        { "name": "API and SDK", "price": "On quotation", "note": "Custom, for apps and platforms", "list": ["Content and location inside your own experience", "Integration by your developers, with our support"], "cta": "contact" },
+        { "name": "White label", "price": "On quotation", "note": "Custom, with your brand", "list": ["The Loquis experience with your identity", "Features and content defined together"], "cta": "contact" }
       ] },
       "faq": [
+        ["My hotel has specific needs: can I have a custom solution?", "Yes. Besides the package from €80 a month, we prepare custom solutions on request, for example for a group with several properties."],
         ["Which integration is right for me?", "For a website a widget is usually enough. For an app or a platform, API and SDK are used. We check it with you on your specific case."],
         ["How do I know if the catalogue covers my destinations?", "Send us the list of places and languages: we compare it with the available content before making a proposal."],
         ["Can I have content produced for me?", "Yes. If stories for a destination are missing, Loquis Factory can produce them, with a separate quotation."],

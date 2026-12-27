@@ -109,10 +109,10 @@
         ["hotel", "Hoteles y resorts", "Los huéspedes descubren la historia del establecimiento antes de llegar y la vuelven a escuchar en la habitación."]
       ] },
       "price": { "h2": "Un paquete, dos opciones.", "cards": [
-        { "name": "Paquete base", "price": "1.190 €", "note": "+ IVA: 600 € de producción, pago único, y 590 € de publicación anual", "list": ["Entrevista con un periodista", "Montaje, música y diseño sonoro", "Publicación en Loquis, Spotify, Apple Podcasts y Amazon Music", "Widget para la web y código QR dinámico", "Notificaciones y cuñas de audio de proximidad en Loquis", "Materiales promocionales"], "cta": "contact" },
+        { "name": "Paquete base", "price": "1.190 €", "note": "+ IVA, con la producción y el primer año de publicación incluidos", "list": ["Entrevista con un periodista", "Montaje, música y diseño sonoro", "Publicación en Loquis, Spotify, Apple Podcasts y Amazon Music", "Widget para la web y código QR dinámico", "Notificaciones y cuñas de audio de proximidad en Loquis", "Materiales promocionales"], "cta": "contact" },
         { "name": "Opción multilingüe", "price": "400 €", "note": "+ IVA, pago único", "list": ["Traducción y narración en cuatro idiomas", "Voces realizadas con inteligencia artificial"] },
         { "name": "Opción advertising", "price": "500 €", "note": "+ IVA, pago único", "highlight": ["3.000", "escuchas garantizadas"], "list": ["Publicidad en redes sociales y audio de proximidad", "Garantía sobre el total de escuchas, según las condiciones del servicio"] }
-      ], "after": "Con las dos opciones hay un descuento de 100 € sobre el total, IVA no incluido. El primer periodo dura 14 meses, dos de ellos para la producción; después el servicio se renueva cada 12 meses, salvo cancelación al menos 30 días antes. El precio de la renovación se comunica con antelación." },
+      ], "after": "Con las dos opciones hay un descuento de 100 € sobre el total, IVA no incluido. El primer periodo dura 12 meses; después el servicio se renueva cada 12 meses por 490 € + IVA, salvo cancelación al menos 30 días antes." },
       "faq": [
         ["¿Tengo que preparar un texto?", "No. Basta con tu historia: el periodista guía la entrevista y nosotros nos ocupamos del resto. Si tienes fotos o documentos, pueden ser útiles."],
         ["¿Dónde se escucha el podcast?", "En el canal Genius Loquis, en el mapa de Loquis, en Spotify, Apple Podcasts y Amazon Music, en tu web con el widget y en tu local con el QR."],
@@ -238,7 +238,7 @@
       "lead": "El catálogo de Loquis ya está listo: contenidos de audio vinculados a los lugares, para integrar en tu web o en tu app. Tus usuarios los escuchan sin salir de tu servicio.",
       "who": "Portales turísticos, turoperadores, hoteles, agencias de viajes, editores, movilidad",
       "where": "En tu web, en tu app, desde un QR en el hotel",
-      "cost": "Con presupuesto. Paquete hotel desde 80 € al mes",
+      "cost": "Paquete hotel desde 80 € al mes. Soluciones a medida con presupuesto",
       "what": { "h2": "Contenidos listos, integración a medida.", "items": [
         ["Un catálogo por lugares", "Seleccionamos las historias según los territorios y los idiomas que necesitas."],
         ["La tecnología adecuada para ti", "Un widget para pegar en una página, API y SDK para una app, o una versión de marca blanca con tu logotipo."],
@@ -256,13 +256,14 @@
         ["hotel", "Hoteles y resorts", "Un QR en recepción abre los relatos de los alrededores: los huéspedes exploran por su cuenta."],
         ["mobilita", "Movilidad y aerolíneas", "El tiempo de viaje se convierte en tiempo para descubrir el destino."]
       ] },
-      "price": { "h2": "Elige cómo integrar.", "cards": [
+      "price": { "h2": "Un paquete para hoteles o una solución a medida.", "cards": [
         { "name": "Paquete hotel", "price": "Desde 80 € al mes", "note": "Para hoteles, resorts y B&B", "list": ["Mapa y relatos de los alrededores ya disponibles en Loquis", "Acceso con QR en el establecimiento o con enlace", "Antes de activarlo comprobamos la cobertura de tu zona"], "cta": "contact" },
-        { "name": "Widget", "price": "Con presupuesto", "note": "Para webs", "list": ["Un reproductor para pegar en las páginas", "La forma más sencilla de empezar"], "cta": "contact" },
-        { "name": "API y SDK", "price": "Con presupuesto", "note": "Para apps y plataformas", "list": ["Contenidos y ubicación dentro de tu experiencia", "Integración a cargo de tus desarrolladores, con nuestro apoyo"], "cta": "contact" },
-        { "name": "Marca blanca", "price": "Con presupuesto", "note": "Con tu marca", "list": ["La experiencia Loquis con tu identidad", "Funciones y contenidos definidos juntos"], "cta": "contact" }
+        { "name": "Widget", "price": "Con presupuesto", "note": "A medida, para webs", "list": ["Un reproductor para pegar en las páginas", "La forma más sencilla de empezar"], "cta": "contact" },
+        { "name": "API y SDK", "price": "Con presupuesto", "note": "A medida, para apps y plataformas", "list": ["Contenidos y ubicación dentro de tu experiencia", "Integración a cargo de tus desarrolladores, con nuestro apoyo"], "cta": "contact" },
+        { "name": "Marca blanca", "price": "Con presupuesto", "note": "A medida, con tu marca", "list": ["La experiencia Loquis con tu identidad", "Funciones y contenidos definidos juntos"], "cta": "contact" }
       ] },
       "faq": [
+        ["Mi hotel tiene necesidades especiales: ¿puedo tener una solución a medida?", "Sí. Además del paquete desde 80 € al mes, preparamos a petición soluciones personalizadas, por ejemplo para un grupo con varios establecimientos."],
         ["¿Qué integración me conviene?", "Para una web suele bastar un widget. Para una app o una plataforma se usan API y SDK. Lo comprobamos juntos en tu caso."],
         ["¿Cómo sé si el catálogo cubre mis destinos?", "Envíanos la lista de lugares e idiomas: la comparamos con los contenidos disponibles antes de hacerte una propuesta."],
         ["¿Puedo tener contenidos producidos a medida?", "Sí. Si faltan historias para un destino, puede producirlas Loquis Factory, con un presupuesto aparte."],
