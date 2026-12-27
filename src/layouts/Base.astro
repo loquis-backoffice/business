@@ -55,7 +55,7 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
     <a href={home + '#produzione'}>{d.nav.factory}</a>
     <a href={home + '#soluzioni'}>{d.nav.solutions}</a>
     <a href={home + '#progetti'}>{d.nav.projects}</a>
-    <a href={home + '#osservatorio'}>{d.nav.observatory}</a>
+    <a href={url(lang, 'magazine')}>{d.nav.observatory}</a>
     <a href={home + '#chi-siamo'}>{d.nav.about}</a>
   </div>
   <div class="nav-side">
