@@ -70,6 +70,7 @@ export function getSolutions(lang) {
   const texts = tSol(lang);
   return SOLUTIONS.map((s) => ({
     ...s, ...texts.items[s.id], href: url(lang, 'solutions', solutionSlug(s.id, lang)),
+    promo: s.promoUntil && Date.now() <= Date.parse(s.promoUntil) ? texts.items[s.id].promo : null,
     projects: s.projects.map((k) => getSolutionProject(k, lang)),
   }));
 }

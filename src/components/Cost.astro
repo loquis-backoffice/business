@@ -1,0 +1,5 @@
+---
+// Costo di una soluzione: in promozione mostra il prezzo ridotto e tiene pronto il listino (vedi PromoEnd.astro).
+const { s } = Astro.props;
+---
+{s.promo ? <Fragment><span data-promo={s.promoUntil}>{s.promo.cost}</span><span hidden>{s.cost}</span></Fragment> : s.cost}

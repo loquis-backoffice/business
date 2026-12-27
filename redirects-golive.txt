@@ -1,11 +1,15 @@
 # Reindirizzamenti da attivare al passaggio su business.loquis.com.
 # Copiare questo file in public/_redirects (Netlify, Cloudflare Pages).
 # Copre tutti gli indirizzi della mappa del sito attuale letta il 27 dicembre 2026: ricontrollarla prima del passaggio.
-# Le pagine delle soluzioni conservano gli indirizzi del sito attuale: non serve reindirizzarle.
+# Le pagine delle soluzioni conservano gli indirizzi del sito attuale: non serve reindirizzarle,
+# tranne Branded Channel che ora si chiama Mappe Sonore.
 # I casi studio senza pagina propria portano alla sezione della home: se si creano le pagine
 # dedicate, aggiornare qui la destinazione.
 # Su Netlify la prima regola ("/") richiede "301!" perché esiste già una pagina di rinvio.
 /                                                                           /it/                                                                        301
+/en/solutions/branded-channel/                                              /en/solutions/sound-maps/                                                   301
+/es/soluciones/branded-channel/                                             /es/soluciones/mapas-sonoros/                                               301
+/it/soluzioni/branded-channel/                                              /it/soluzioni/mappe-sonore/                                                 301
 /en/about/                                                                  /en/#chi-siamo                                                              301
 /en/accessibility-statement/                                                /en/accessibility/                                                          301
 /en/agency/                                                                 /en/#promozione                                                             301

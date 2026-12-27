@@ -1,5 +1,7 @@
 ---
 import Comp from './Comp.astro';
+import Cost from './Cost.astro';
+import PromoEnd from './PromoEnd.astro';
 import SecHead from './SecHead.astro';
 import SolutionContact from './SolutionContact.astro';
 import { url } from '../config.mjs';
@@ -31,7 +33,7 @@ const num = () => String(++n).padStart(2, '0');
   <div><dt class="caps">{u.who}</dt><dd>{s.who}</dd></div>
   <div><dt class="caps">{u.includes}</dt><dd><Comp lang={lang} comp={s.comp} /></dd></div>
   <div><dt class="caps">{u.where}</dt><dd>{s.where}</dd></div>
-  <div><dt class="caps">{u.cost}</dt><dd>{s.cost}</dd></div>
+  <div><dt class="caps">{u.cost}</dt><dd><Cost s={s} /></dd></div>
 </dl>
 
 <section class="section light" id="in-pratica">
@@ -71,11 +73,20 @@ const num = () => String(++n).padStart(2, '0');
   <SecHead num={num()} name={u.tabCost} color="var(--green)" lang={lang} />
   <h2 class="h-sec sp-h2">{s.price.h2}</h2>
   <div class="prices">
-    {s.price.cards.map((c) => (
+    {s.price.cards.map((c, i) => (
       <article class="price">
         <h3>{c.name}</h3>
-        <p class="price-n">{c.price}</p>
-        <p class="price-note">{c.note}</p>
+        {i === 0 && s.promo && (
+          <div data-promo={s.promoUntil}>
+            <p class="price-tag caps">{s.promo.until}</p>
+            <p class="price-n">{s.promo.price} <small>{s.promo.instead} <s>{s.promo.old}</s></small></p>
+            <p class="price-note">{s.promo.note}</p>
+          </div>
+        )}
+        <div hidden={i === 0 && !!s.promo}>
+          <p class="price-n">{c.price}</p>
+          <p class="price-note">{c.note}</p>
+        </div>
         <ul>{c.list.map((x) => <li>{x}</li>)}</ul>
         {c.cta === 'contact' && <a class="btn" href="#modulo">{u.talk} ↗</a>}
         {c.cta === 'studio' && <a class="btn btn-ghost" href={STUDIO_URL} rel="noopener">{c.ctaLabel} ↗</a>}
@@ -131,3 +142,4 @@ const num = () => String(++n).padStart(2, '0');
 </section>
 
 <SolutionContact lang={lang} topic={s.name} num={num()} />
+<PromoEnd />

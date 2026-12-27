@@ -1,5 +1,7 @@
 ---
 import Comp from './Comp.astro';
+import Cost from './Cost.astro';
+import PromoEnd from './PromoEnd.astro';
 import SecHead from './SecHead.astro';
 import SolutionContact from './SolutionContact.astro';
 import { url } from '../config.mjs';
@@ -25,7 +27,7 @@ const list = getSolutions(lang);
           <h3>{s.goal}</h3>
           <p>{s.promise}</p>
           <span class="sx-who">{s.who}</span>
-          <span class="sx-cost">{s.cost}</span>
+          <span class="sx-cost"><Cost s={s} /></span>
           <span class="caps sx-more">{u.discover} {s.name} →</span>
         </span>
       </a>
@@ -42,7 +44,7 @@ const list = getSolutions(lang);
     <table class="table compare">
       <thead><tr><th scope="col">{x.colName}</th><th scope="col">{u.who}</th><th scope="col">{u.includes}</th><th scope="col">{u.where}</th><th scope="col">{u.cost}</th></tr></thead>
       <tbody>{list.map((s) => (
-        <tr><th scope="row"><a href={s.href}>{s.name}</a></th><td data-l={u.who}>{s.who}</td><td data-l={u.includes}><Comp lang={lang} comp={s.comp} compact /></td><td data-l={u.where}>{s.where}</td><td data-l={u.cost}>{s.cost}</td></tr>
+        <tr><th scope="row"><a href={s.href}>{s.name}</a></th><td data-l={u.who}>{s.who}</td><td data-l={u.includes}><Comp lang={lang} comp={s.comp} compact /></td><td data-l={u.where}>{s.where}</td><td data-l={u.cost}><Cost s={s} /></td></tr>
       ))}</tbody>
     </table>
   </div>
@@ -62,3 +64,4 @@ const list = getSolutions(lang);
 </section>
 
 <SolutionContact lang={lang} num="04" h2={x.helpH2} p={x.helpP} />
+<PromoEnd />

@@ -1,10 +1,12 @@
 // Pagine delle Soluzioni: dati che non dipendono dalla lingua. I testi sono in src/i18n/solutions/.
 // comp: 1 = componente compresa, 2 = a richiesta (p produzione, d distribuzione, r promozione).
 // sharp: l'immagine di testata resta intera a sinistra (senza dissolvenza sul cartello).
+// promoUntil: fino a quando vale il prezzo in promozione (voce "promo" dei testi). Dopo torna da solo il listino.
 // L'ordine è quello delle schede; "slug" conserva gli indirizzi del sito business.loquis.com precedente.
 export const SOLUTIONS = [
-  { id: 'branded-channel', comp: { p: 1, d: 1, r: 1 }, image: 'destinazioni', projects: ['cratere', 'barocco', 'fasano', 'autogrill'] },
-  { id: 'genius-loquis', comp: { p: 1, d: 1, r: 2 }, image: 'pmi', projects: ['pepe', 'plage', 'rosemary', 'prisco'], square: true },
+  { id: 'mappe-sonore', comp: { p: 1, d: 1, r: 1 }, image: 'destinazioni', projects: ['cratere', 'barocco', 'fasano', 'autogrill'],
+    slug: { it: 'mappe-sonore', es: 'mapas-sonoros', en: 'sound-maps' } },
+  { id: 'genius-loquis', comp: { p: 1, d: 1, r: 2 }, image: 'pmi', promoUntil: '2026-12-31T23:59:59+01:00', projects: ['pepe', 'plage', 'rosemary', 'prisco'], square: true },
   { id: 'podcast-tour', comp: { p: 1, d: 1 }, image: 'musei', projects: ['gnamc', 'mhg', 'montemartini'] },
   { id: 'segnaletica-interattiva', comp: { p: 2, d: 1, r: 1 }, image: 'segnaletica', sharp: true, projects: [], partnerUrl: 'https://www.apogeosrl.com/loquis/',
     slug: { it: 'segnaletica-interattiva', es: 'senalizacion-interactiva', en: 'interactive-signage' } },

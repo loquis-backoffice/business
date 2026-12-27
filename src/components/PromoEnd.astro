@@ -1,0 +1,8 @@
+---
+// Scaduta la promozione, sostituisce il prezzo ridotto con il listino (l'elemento che segue) anche se il sito non è stato ripubblicato.
+---
+<script is:inline>
+  document.querySelectorAll('[data-promo]').forEach(function (e) {
+    if (Date.now() > Date.parse(e.dataset.promo)) { e.nextElementSibling.hidden = false; e.remove(); }
+  });
+</script>

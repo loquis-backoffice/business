@@ -67,7 +67,7 @@
     "comp": { "p": "production", "d": "distribution", "r": "promotion" },
     "all": "Compare the solutions",
     "cards": [
-      { "id": "branded-channel", "aud": "Public bodies, destinations, brands", "name": "Branded Channel", "c": "pdr", "body": "We <b class=\"p\">produce</b> the stories of your area or your brand, <b class=\"d\">publish</b> them on your Loquis channel and <b class=\"r\">promote</b> them with a launch plan." },
+      { "id": "mappe-sonore", "aud": "Public bodies, destinations, brands", "name": "Sound Maps", "c": "pdr", "body": "We <b class=\"p\">produce</b> the stories of your area or your brand, <b class=\"d\">publish</b> them on your Loquis channel and <b class=\"r\">promote</b> them with a launch plan." },
       { "id": "genius-loquis", "aud": "Tourism and culture SMEs", "name": "Genius Loquis", "c": "pd", "body": "We <b class=\"p\">produce</b> the podcast of your business and <b class=\"d\">bring it</b> to your customers with QR codes and proximity notifications." },
       { "id": "segnaletica-interattiva", "aud": "Destinations and trails", "name": "Interactive signage", "c": "dr", "body": "We <b class=\"d\">design</b> QR signs and totems along routes and trails and <b class=\"r\">make them known</b> to people visiting the area." },
       { "id": "local-advertising", "aud": "Local businesses", "name": "Local Advertising", "c": "pr", "body": "We <b class=\"p\">record</b> your audio message and <b class=\"r\">deliver it</b> to people passing near your business, with GPS and notifications." },

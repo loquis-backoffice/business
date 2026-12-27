@@ -30,16 +30,16 @@
     "helpP": "Raccontaci il luogo, il pubblico e l’obiettivo. Ti indichiamo noi la soluzione da cui partire, o come combinarne più di una."
   },
   "items": {
-    "branded-channel": {
-      "name": "Branded Channel", "goal": "Raccontare un territorio o un brand",
-      "title": "Branded Channel: il podcast del tuo territorio | Loquis",
+    "mappe-sonore": {
+      "name": "Mappe Sonore", "goal": "Raccontare un territorio o un brand",
+      "title": "Mappe Sonore: il podcast del tuo territorio | Loquis",
       "description": "Un canale podcast geolocalizzato per destinazioni, enti e brand: produzione, pubblicazione su Loquis, Spotify e Apple Podcasts, piano di promozione.",
       "promise": "Il canale podcast del tuo territorio, sulla mappa.",
-      "lead": "Raccogliamo le storie dei tuoi luoghi in un canale con il tuo nome. Ogni episodio è legato a un punto della mappa: si ascolta sul posto o da casa.",
+      "lead": "Raccogliamo le storie dei tuoi luoghi in una mappa da ascoltare. Ogni episodio è legato a un punto della mappa: si ascolta sul posto o da casa.",
       "who": "Comuni, destinazioni, cammini, parchi, brand con luoghi da raccontare",
       "where": "Loquis, piattaforme podcast, siti dei partner, QR sul territorio",
       "cost": "Su preventivo, anche su MePA. Fai da te da 0 €",
-      "what": { "h2": "Una mappa sonora con il tuo nome.", "items": [
+      "what": { "h2": "Un canale con il tuo nome.", "items": [
         ["Un’identità riconoscibile", "Nome, copertina e linea editoriale sono i tuoi. Tutte le storie stanno in un solo spazio, facile da trovare e da condividere."],
         ["Ogni storia al suo posto", "Un borgo, una tappa, una piazza: ogni episodio è legato al luogo che racconta e si attiva quando chi ascolta è vicino."],
         ["Un canale che cresce", "Si può partire con pochi episodi e aggiungere nel tempo luoghi, temi e lingue."]
@@ -85,12 +85,13 @@
     "genius-loquis": {
       "name": "Genius Loquis", "goal": "Raccontare la tua attività",
       "title": "Genius Loquis: il podcast della tua impresa | Loquis",
-      "description": "La storia della tua attività in un podcast d’autore: intervista, montaggio e pubblicazione su Loquis, Spotify, Apple Podcasts e Amazon Music. 1.190 € + IVA.",
+      "description": "La storia della tua attività in un podcast d’autore: intervista, montaggio e pubblicazione su Loquis, Spotify, Apple Podcasts e Amazon Music.",
       "promise": "La storia della tua impresa, con la tua voce.",
       "lead": "Un giornalista ti intervista, noi montiamo il racconto con musica e suoni e lo pubblichiamo. I clienti lo ascoltano da un QR nel tuo locale, sul tuo sito o sulle app di podcast.",
       "who": "Cantine, botteghe, ristoranti, hotel, musei d’impresa, produttori",
       "where": "Canale Genius Loquis, piattaforme podcast, QR in sede, il tuo sito",
       "cost": "1.190 € + IVA, produzione e primo anno",
+      "promo": { "until": "Promo fino al 31/12/2026", "cost": "490 € + IVA invece di 1.190 €, fino al 31/12/2026", "price": "490 €", "old": "1.190 €", "instead": "invece di", "note": "+ IVA, produzione e primo anno di pubblicazione compresi" },
       "what": { "h2": "Un episodio che parla di te.", "items": [
         ["Non devi scrivere nulla", "Partiamo da una conversazione: chi sei, come è nata l’attività, che cosa la lega al suo territorio."],
         ["Un podcast d’autore", "Montaggio, musica e sound design trasformano l’intervista in un racconto curato."],
@@ -116,7 +117,7 @@
         ["Devo preparare un testo?", "No. Basta la tua storia: il giornalista guida l’intervista e noi pensiamo al resto. Se hai foto o documenti, possono essere utili."],
         ["Dove si ascolta il podcast?", "Sul canale Genius Loquis, nella mappa di Loquis, su Spotify, Apple Podcasts e Amazon Music, sul tuo sito con il widget e nella tua sede con il QR."],
         ["Che cosa significa ascolti garantiti?", "La garanzia riguarda solo l’opzione campagna: 3.000 ascolti complessivi, secondo le condizioni del servizio."],
-        ["E se ho più sedi o più storie?", "Se le storie da raccontare sono molte, il formato giusto è un Branded Channel: un canale tutto tuo, con più episodi."]
+        ["E se ho più sedi o più storie?", "Se le storie da raccontare sono molte, la soluzione giusta è Mappe Sonore: un canale tutto tuo, con più episodi."]
       ],
       "next": { "local-advertising": "Per invitare all’ascolto chi passa vicino alla tua attività.", "podcast-tour": "Per offrire ai tuoi ospiti anche una guida dei dintorni." }
     },
@@ -155,7 +156,7 @@
         ["Il tour si può ampliare?", "Sì. Tappe, lingue e percorsi tematici si possono aggiungere nel tempo, per esempio in occasione di una mostra."],
         ["Che cosa serve per iniziare?", "Il luogo, il tipo di visitatori e i punti in cui vuoi proporre l’ascolto. Da lì prepariamo la proposta."]
       ],
-      "next": { "segnaletica-interattiva": "Per segnalare le tappe con cartelli e QR.", "branded-channel": "Per raccogliere più percorsi in un canale con il tuo nome." }
+      "next": { "segnaletica-interattiva": "Per segnalare le tappe con cartelli e QR.", "mappe-sonore": "Per raccogliere più percorsi in un canale con il tuo nome." }
     },
     "segnaletica-interattiva": {
       "name": "Segnaletica interattiva", "goal": "Dare voce a cartelli e percorsi",
@@ -192,7 +193,7 @@
         ["La posa dei cartelli è compresa?", "Dipende dal progetto: lo chiariamo nella proposta, insieme a materiali, IVA e tempi."]
       ],
       "partner": "Scopri la segnaletica di Apogeo con Loquis",
-      "next": { "branded-channel": "Per produrre le storie e riunirle in un canale del territorio.", "podcast-tour": "Per trasformare le tappe in una visita guidata." }
+      "next": { "mappe-sonore": "Per produrre le storie e riunirle in un canale del territorio.", "podcast-tour": "Per trasformare le tappe in una visita guidata." }
     },
     "local-advertising": {
       "name": "Local Advertising", "goal": "Farti notare da chi passa vicino",
@@ -228,7 +229,7 @@
         ["Serve avere già un podcast?", "Non è indispensabile, ma aiuta: il messaggio può invitare ad ascoltare la tua storia o a venire a trovarti."],
         ["Quali dati ricevo?", "Prima dell’avvio concordiamo che cosa misurare, a partire dagli ascolti."]
       ],
-      "next": { "genius-loquis": "Per avere una storia completa da far ascoltare dopo l’invito.", "branded-channel": "Per promuovere un intero canale del territorio." }
+      "next": { "genius-loquis": "Per avere una storia completa da far ascoltare dopo l’invito.", "mappe-sonore": "Per promuovere un intero canale del territorio." }
     },
     "licensing": {
       "name": "Licensing", "goal": "Portare le storie nel tuo servizio",
@@ -266,7 +267,7 @@
         ["Posso avere contenuti prodotti apposta?", "Sì. Se mancano storie per una destinazione, può produrle Loquis Factory, con un preventivo a parte."],
         ["È previsto supporto tecnico?", "Sì. Il livello di assistenza si definisce nell’accordo, in base al tipo di integrazione."]
       ],
-      "next": { "branded-channel": "Per avere, oltre al catalogo, un canale tutto tuo.", "podcast-tour": "Per offrire ai clienti una guida pronta per la destinazione." }
+      "next": { "mappe-sonore": "Per avere, oltre al catalogo, un canale tutto tuo.", "podcast-tour": "Per offrire ai clienti una guida pronta per la destinazione." }
     }
   },
   "projects": {
