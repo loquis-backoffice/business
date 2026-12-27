@@ -303,7 +303,7 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .footer a { color: var(--dim); }
 
 /* Barra audio */
-.bar { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 50; display: none; align-items: center; gap: 16px; padding: 10px 12px 10px 18px; background: rgba(15, 18, 20, 0.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid var(--line); color: var(--text); font-size: 14px; width: min(92vw, 460px); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+.bar { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 50; display: none; align-items: center; gap: 16px; padding: 10px 12px 10px 18px; background: rgba(15, 18, 20, 0.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid var(--line); color: var(--text); font-size: 14px; width: min(92vw, 600px); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
 .bar.is-on { display: flex; }
 .bar .info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
 .bar .top { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; color: var(--dim); }
@@ -315,3 +315,4 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .bar .tg { width: 34px; height: 34px; min-height: 0; border-radius: 50%; background: var(--green); display: inline-flex; align-items: center; justify-content: center; }
 .bar .tg svg { width: 13px; height: 13px; fill: var(--ink); }
 .bar .x { font-size: 18px; padding: 0 8px; }
+@media (max-width: 560px) { .bar { flex-wrap: wrap; justify-content: flex-end; gap: 4px 16px; } .bar .info { flex: 1 1 100%; } }
