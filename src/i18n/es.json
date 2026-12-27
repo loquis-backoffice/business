@@ -157,7 +157,11 @@
     "h1": "Loquis<br><span class=\"accent-dark\">en la prensa.</span>",
     "intro": "Artículos, entrevistas y reportajes que hablan de Loquis y de sus proyectos, del más reciente al más antiguo.",
     "empty": "Las apariciones en prensa se publicarán aquí.",
-    "source": "Leer en el medio", "back": "Volver a la sala de prensa", "read": "Leer"
+    "source": "Leer en el medio", "back": "Volver a la sala de prensa",
+    "links": "Han hablado de ello",
+    "readArticle": "Leer el artículo",
+    "listen": "Escucha el canal en Loquis",
+    "read": "Leer"
   },
   "cases": {
     "title": "Casos de estudio | Loquis", "description": "Los proyectos realizados por Loquis para entidades, destinos y empresas.",

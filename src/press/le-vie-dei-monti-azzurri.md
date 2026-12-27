@@ -1,0 +1,73 @@
+---
+title: "Le vie dei Monti Azzurri"
+source: "Loquis"
+date: 2026-05-04
+categories: [podcast, turismo]
+summary: "Il progetto nasce nell’ambito delle strategie di valorizzazione territoriale promosse dall’Unione Montana dei Monti Azzurri, con l’obiettivo di promuovere il patrimonio culturale, paesaggistico e identitario delle Marche interne."
+image: /img/press/le-vie-dei-monti-azzurri.webp
+imageAlt: "Copertina del canale Le vie dei Monti Azzurri: profili di monti, un cavallo e una bicicletta"
+imageSize: [1600, 900]
+es:
+  summary: "El proyecto nace en el marco de las estrategias de puesta en valor territorial promovidas por la Unione Montana dei Monti Azzurri, con el objetivo de promover el patrimonio cultural, paisajístico e identitario del interior de Las Marcas."
+en:
+  summary: "The project is part of the local development strategies promoted by the Unione Montana dei Monti Azzurri, and aims to promote the cultural, landscape and identity heritage of inland Marche."
+links:
+  - source: "Agenzia ANSA"
+    title: "Nasce 'Le Vie dei Monti Azzurri', podcast per raccontare le Marche interne"
+    url: "https://www.ansa.it/marche/notizie/2026/05/04/nasce-le-vie-dei-monti-azzurri-podcast-per-raccontare-le-marche-interne_864b5e25-549d-444e-9ae1-3d71ff2fb725.html"
+    image: /img/press/le-vie-dei-monti-azzurri-01.webp
+  - source: "CentroPagina"
+    title: "Ripe San Ginesio, nasce “Le Vie dei Monti Azzurri”: le Marche interne si raccontano con un podcast"
+    url: "https://www.centropagina.it/macerata/ripe-san-ginesio-vie-monti-azzurri-marche-podcast/"
+    text: "Presentato il nuovo canale podcast Le Vie dei Monti Azzurri, ideato e commissionato dall’Unione Montana dei Monti…"
+    image: /img/press/le-vie-dei-monti-azzurri-02.webp
+  - source: "Agenfood"
+    title: "Nasce “Le Vie dei Monti Azzurri”: le Marche interne si raccontano su Loquis"
+    url: "https://www.agenfood.it/turismo/nasce-le-vie-dei-monti-azzurri-le-marche-interne-si-raccontano-su-loquis/"
+    text: "(Agen Food) - Ripe San Ginesio (Mc), 04 mag. – È stato presentato sabato mattina presso la Pinacoteca di Ripe San Ginesio il nuovo canale podcast Le Vie…"
+    image: /img/press/le-vie-dei-monti-azzurri-03.webp
+  - source: "MEGAMODO"
+    title: "Nasce Le Vie dei Monti Azzurri: il nuovo podcast per scoprire il territorio marchigiano"
+    url: "https://www.megamodo.com/le-vie-dei-monti-azzurri-nuovo-podcast-scoprire-territorio-marche/"
+    text: "Le Vie dei Monti Azzurri è il nuovo podcast realizzato per promuovere il territorio dell'Unione Montana dei Monti Azzurri attraverso itinerari narrativi."
+    image: /img/press/le-vie-dei-monti-azzurri-04.webp
+  - source: "Travelnostop"
+    title: "'Le Vie dei Monti Azzurri': il podcast che racconta l’entroterra"
+    url: "https://travelnostop.com/marche/turismo/le-vie-dei-monti-azzurri-il-podcast-che-racconta-lentroterra_675221"
+    text: "Un viaggio tra borghi, paesaggi e identità locali prende forma attraverso il linguaggio del digitale. È stato presentato presso la Pinacoteca di Ripe San Ginesio il canale podcast ‘Le Vie dei Monti Azzurri’, ideato e…"
+    image: /img/press/le-vie-dei-monti-azzurri-05.webp
+  - source: "Mincio&Dintorni"
+    title: "Nasce LE VIE DEI MONTI AZZURRI: le Marche interne si raccontano su Loquis con un podcast ideato e commissionato dall’Unione Montana dei Monti Azzurri"
+    url: "https://mincioedintorni.com/2026/05/04/nasce-le-vie-dei-monti-azzurri-le-marche-interne-si-raccontano-su-loquis-con-un-podcast-ideato-e-commissionato-dallunione-montana-dei-monti-azzurri/"
+    text: "Presentato a Ripe San Ginesio il nuovo canale ideato e commissionato dall’Unione Montana dei Monti Azzurri e realizzato in collaborazione con Loquis: un viaggio audio tra borghi, paesaggi e…"
+    image: /img/press/le-vie-dei-monti-azzurri-06.webp
+  - source: "PicchioNews"
+    title: "Ripe San Ginesio, i Monti Azzurri diventano podcast: presentato il nuovo canale su Loquis"
+    url: "https://picchionews.it/attualita/ripe-san-ginesio-i-monti-azzurri-diventano-podcast-presentato-il-nuovo-canale-su-loquis"
+    text: "Presentato alla Pinacoteca di Ripe San Ginesio il nuovo canale podcast “Le Vie dei Monti Azzurri”, promosso dall’Unione Montana dei Monti…"
+    image: /img/press/le-vie-dei-monti-azzurri-07.webp
+  - source: "bestarblog.blogspot.com"
+    title: "TRAVEL: Nasce Le Vie dei Monti Azzurri: le Marche interne si raccontano in podcast su Loquis"
+    url: "https://bestarblog.blogspot.com/2026/05/travel-nasce-le-vie-dei-monti-azzurri.html"
+    image: /img/press/le-vie-dei-monti-azzurri-08.webp
+  - source: "Youtvrs"
+    title: "Nasce 'Le Vie dei Monti Azzurri', un podcast per raccontare l'entroterra marchigiano"
+    url: "https://youtvrs.it/nasce-le-vie-dei-monti-azzurri-un-podcast-per-raccontare-lentroterra-marchigiano/"
+    text: "Nasce Le vie dei Monti Azzurri: un viaggio tra borghi e paesaggi delle Marche, con itinerari narrativi tra Monti Sibillini e Val di…"
+    image: /img/press/le-vie-dei-monti-azzurri-09.webp
+  - source: "Leggo"
+    title: "Weekend nei Monti Azzurri tra cammini, ciclovie, arte e sapori: gli itinerari (raccontati) delle Marche"
+    url: "https://www.leggo.it/si_viaggiare/08_maggio_2026_weekend_marche_itinerari_loquis_monti_azzurri_dove_andare-9512960.html"
+    text: "Il verde brillante della natura, il contrasto con l'azzurro vivace del cielo, le pennellate dai colori caldi dei piccoli borghi in mattoncini disseminati sul territorio. Il tutto immerso…"
+    image: /img/press/le-vie-dei-monti-azzurri-10.webp
+  - source: "Cronache Turistiche"
+    title: "Marche dove il tempo rallenta: viaggio nelle Vie dei Monti Azzurri"
+    url: "https://www.cronacheturistiche.it/2026/05/08/marche-dove-il-tempo-rallenta-viaggio-nelle-vie-dei-monti-azzurri/"
+    text: "Tra colline marchigiane, piccoli borghi e racconti in cuffia, il nuovo progetto podcast su Loquis trasforma il viaggio in un’esperienza immersiva fatta di incontri, memoria e tradizioni. Si deve andare piano quando ci si inizia…"
+    image: /img/press/le-vie-dei-monti-azzurri-11.webp
+  - source: "AGENDA VIAGGI"
+    title: "Itinerario: due giorni sui Monti Azzurri"
+    url: "https://www.agendaviaggi.com/itinerario-due-giorni-sui-monti-azzurri/"
+    text: "Tra borghi e paesaggi dei Monti Azzurri, questo itinerario di due giorni svela un’entroterra autentico, da vivere anche attraverso…"
+    image: /img/press/le-vie-dei-monti-azzurri-12.webp
+---

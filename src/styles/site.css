@@ -238,6 +238,30 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .prose h1 { font-size: clamp(36px, 5vw, 64px); line-height: 1; }
 .prose h2 { font-size: 30px; margin-top: 16px; }
 .prose img { width: 100%; }
+/* Pagina di una notizia Loquis */
+.press-item { max-width: 1280px; }
+.press-links ul { list-style: none; margin: 20px 0 0; padding: 0; }
+.press-top, .press-head, .press-body { display: flex; flex-direction: column; gap: 18px; }
+.press-body:empty { display: none; }
+@media (min-width: 1000px) {
+  .press-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); grid-template-rows: auto 1fr; gap: 18px 56px; }
+  .press-cover { grid-area: 1 / 2 / 3 / 3; }
+  .press-links ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; }
+}
+.press-cover { display: block; border: 1px solid #cdd5c8; }
+.press-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+.press-gallery img { display: block; aspect-ratio: 4 / 3; object-fit: cover; }
+.press-links a { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 12px 24px; align-items: start; border-top: 1px solid #cdd5c8; padding: 20px 0; text-decoration: none; color: var(--ink); }
+.press-links a:not(:has(img)) { grid-template-columns: minmax(0, 1fr); }
+.press-links a:not(:has(img)) .press-link-txt { grid-column: 1; }
+.press-links a:hover strong { color: var(--green-d); }
+.press-links img { display: block; aspect-ratio: 3 / 2; object-fit: cover; }
+.press-link-txt { grid-column: 2; display: flex; flex-direction: column; gap: 6px; min-width: 0; overflow-wrap: anywhere; }
+.press-links .caps { font-size: 12px; color: #5b665b; }
+.press-links strong { font-family: var(--display); font-weight: 600; font-size: 22px; line-height: 1.2; }
+.press-links .ex { font-size: 15px; color: #3f4a3f; }
+.press-links .more { font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--green-d); }
+@media (max-width: 560px) { .press-links a:has(img) { grid-template-columns: 104px minmax(0, 1fr); gap: 12px 16px; } .press-links strong { font-size: 19px; } .press-links .ex { display: none; } }
 
 /* FAQ */
 .faq details { border-top: 1px solid var(--line); padding: 20px 0; }

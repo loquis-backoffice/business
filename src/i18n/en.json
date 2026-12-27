@@ -157,7 +157,11 @@
     "h1": "Loquis<br><span class=\"accent-dark\">in the press.</span>",
     "intro": "Articles, interviews and features about Loquis and its projects, most recent first.",
     "empty": "Press coverage will be published here.",
-    "source": "Read at the source", "back": "Back to the press room", "read": "Read"
+    "source": "Read at the source", "back": "Back to the press room",
+    "links": "In the press",
+    "readArticle": "Read the article",
+    "listen": "Listen to the channel on Loquis",
+    "read": "Read"
   },
   "cases": {
     "title": "Case studies | Loquis", "description": "Projects delivered by Loquis for public bodies, destinations and businesses.",

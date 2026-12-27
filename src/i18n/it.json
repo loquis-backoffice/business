@@ -157,7 +157,11 @@
     "h1": "Loquis<br><span class=\"accent-dark\">in stampa.</span>",
     "intro": "Articoli, interviste e servizi che parlano di Loquis e dei suoi progetti, dal più recente.",
     "empty": "Le uscite stampa saranno pubblicate qui.",
-    "source": "Leggi sulla testata", "back": "Torna alla rassegna stampa", "read": "Leggi"
+    "source": "Leggi sulla testata", "back": "Torna alla rassegna stampa",
+    "links": "Ne hanno parlato",
+    "readArticle": "Leggi l’articolo",
+    "listen": "Ascolta il canale su Loquis",
+    "read": "Leggi"
   },
   "cases": {
     "title": "Casi studio | Loquis", "description": "I progetti realizzati da Loquis per enti, destinazioni e imprese.",

@@ -29,7 +29,7 @@ const abs = absUrl;
 const home = url(lang, 'home');
 
 const news = kind === 'magazine' ? getNews(lang) : [];
-const press = kind === 'press' || kind === 'pressItem' ? getPress() : [];
+const press = kind === 'press' || kind === 'pressItem' ? getPress(lang) : [];
 const item = kind === 'pressItem' ? press.find((p) => p.slug === slug) : null;
 const cs = kind === 'case' ? getCases(lang).find((c) => c.slug === slug) : null;
 const cats = Object.keys(CAT_COLORS);
@@ -42,11 +42,11 @@ if (kind === 'magazine') {
 } else if (kind === 'press') {
   title = d.press.title; description = d.press.description;
 } else if (kind === 'pressItem') {
-  title = `${item.title} | ${d.press.label} | Loquis`; description = item.summary;
-  // Le uscite stampa sono scritte in italiano: le versioni nelle altre lingue rimandano a quella italiana.
-  canonical = url('it', 'press', slug);
-  jsonld = [{ '@type': 'NewsArticle', headline: item.title, datePublished: item.date, description: item.summary, inLanguage: 'it',
-    url: abs(canonical), publisher: { '@id': abs('/#organization') }, isBasedOn: item.sourceUrl || undefined }];
+  title = `${item.title} | ${d.press.label} | Loquis`; description = item.summary; image = item.image;
+  // Senza traduzione (voci "es:" e "en:" del file) la pagina resta in italiano e rimanda alla versione italiana.
+  canonical = url(item.lang, 'press', slug);
+  jsonld = [{ '@type': 'NewsArticle', headline: item.title, datePublished: item.date || undefined, description: item.summary, inLanguage: item.lang,
+    image: item.image ? abs(item.image) : undefined, url: abs(canonical), publisher: { '@id': abs('/#organization') }, isBasedOn: item.links?.length ? item.links.map((l) => l.url) : item.sourceUrl || undefined }];
 } else if (kind === 'case') {
   title = `${cs.title} | ${d.cases.label} | Loquis`; description = cs.summary; image = cs.image;
   jsonld = [{ '@type': 'Article', headline: cs.title, description: cs.summary, image: abs(cs.image), inLanguage: lang, url: abs(cs.href),
@@ -84,7 +84,7 @@ if (kind === 'magazine') {
       {press.length === 0 && <p style="border-top:1px solid #cdd5c8;padding:40px 0;font-size:17px;color:#3f4a3f">{d.press.empty}</p>}
       {press.map((p) => (
         <a class="news-row" href={url(lang, 'press', p.slug)} style="--c:#006d32">
-          <span class="meta"><b><time datetime={p.date}>{formatDate(p.date, lang)}</time></b><span>{p.source}</span></span>
+          <span class="meta">{p.date && <b><time datetime={p.date}>{formatDate(p.date, lang)}</time></b>}<span>{p.source}</span></span>
           <span class="txt"><h2>{p.title}</h2><p>{p.summary}</p><span class="more">{d.press.read} →</span></span>
         </a>
       ))}
@@ -92,12 +92,30 @@ if (kind === 'magazine') {
 
     {kind === 'pressItem' && (<Fragment>
       <a class="caps back" href={url(lang, 'press')}>← {d.press.back}</a>
-      <article class="prose" style="margin-top:40px" lang="it">
-        <p class="caps kicker">{item.source} · <time datetime={item.date}>{formatDate(item.date, lang)}</time></p>
-        <h1>{item.title}</h1>
-        <p style="font-size:20px;color:#3f4a3f">{item.summary}</p>
-        <item.Content />
-        {item.sourceUrl && <p><a class="btn btn-line" href={item.sourceUrl} rel="noopener">{d.press.source} ↗</a></p>}
+      <article class="prose press-item" style="margin-top:40px" lang={item.lang}>
+        <div class="press-top">
+          <div class="press-head">
+            <p class="caps kicker">{item.source}{item.date && <Fragment> · <time datetime={item.date}>{formatDate(item.date, lang)}</time></Fragment>}</p>
+            <h1>{item.title}</h1>
+            <p style="font-size:20px;color:#3f4a3f">{item.summary}</p>
+          </div>
+          {item.image && <img class="press-cover" src={item.image} alt={item.lang === 'it' ? item.imageAlt || '' : item.title} width={item.imageSize?.[0]} height={item.imageSize?.[1]}>}
+          <div class="press-body">
+            {item.body ? item.body.map((p) => <p>{p}</p>) : <item.Content />}
+            {item.channelUrl && <p><a class="btn" href={item.channelUrl} rel="noopener">{d.press.listen} ↗</a></p>}
+            {item.sourceUrl && <p><a class="btn btn-line" href={item.sourceUrl} rel="noopener">{d.press.source} ↗</a></p>}
+          </div>
+        </div>
+        {item.gallery?.length > 0 && <div class="press-gallery">{item.gallery.map((g) => <img src={g.src} alt={g.alt || ''} loading="lazy">)}</div>}
+        {item.links?.length > 0 && (<section class="press-links" lang={lang}>
+          <h2>{d.press.links}</h2>
+          <ul>{item.links.map((l) => (
+            <li><a href={l.url} rel="noopener">
+              {l.image && <img src={l.image} alt="" width="480" height="320" loading="lazy">}
+              <span class="press-link-txt"><span class="caps">{l.source}</span><strong lang="it">{l.title}</strong>{l.text && <span class="ex" lang="it">{l.text}</span>}<span class="more">{d.press.readArticle} ↗</span></span>
+            </a></li>
+          ))}</ul>
+        </section>)}
       </article>
     </Fragment>)}
 
