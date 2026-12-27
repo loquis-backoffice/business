@@ -148,6 +148,7 @@
     "search": "Buscar en el Magazine", "placeholder": "Título, medio, tema…", "filter": "Filtrar por tema", "all": "Todas",
     "one": "noticia", "many": "noticias",
     "empty": "Ninguna noticia coincide con la búsqueda. Prueba con otra palabra o quita el filtro.",
+    "imageAlt": "Sala luminosa con una pared de pantallas que muestran pueblos, un mapa de Italia y gráficos sobre turismo; por el ventanal se ven colinas y un pueblo.",
     "emptyTopic": "Por ahora no hay noticias sobre este tema."
   },
   "press": {

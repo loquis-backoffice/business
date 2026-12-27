@@ -148,6 +148,7 @@
     "search": "Search the Magazine", "placeholder": "Title, publication, topic…", "filter": "Filter by topic", "all": "All",
     "one": "item", "many": "items",
     "empty": "No news matches your search. Try another word or remove the filter.",
+    "imageAlt": "Bright room with a wall of screens showing hill towns, a map of Italy and tourism charts; through the window, hills and a village.",
     "emptyTopic": "There is no news on this topic yet."
   },
   "press": {

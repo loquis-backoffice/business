@@ -221,17 +221,16 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .page-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px; }
 .page-head h1 { font-size: clamp(44px, 7vw, 104px); line-height: 0.92; letter-spacing: -0.02em; }
 .page-head p { color: #3f4a3f; font-size: 17px; max-width: 440px; }
-/* Testata del Magazine: l'illustrazione compare solo da 700 px in su */
+/* Testata del Magazine: l'immagine compare solo da 700 px in su */
 .mag-head { margin-bottom: 40px; }
 .mag-head h1 { font-size: clamp(44px, 7vw, 104px); line-height: 0.92; letter-spacing: -0.02em; }
 .mag-head p { color: #3f4a3f; font-size: 19px; line-height: 1.45; max-width: 400px; margin-top: 24px; }
-.mag-map, .mag-art { display: none; }
+.mag-img { display: none; }
 @media (min-width: 700px) {
-  .mag-head { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center; min-height: clamp(340px, 36vw, 540px); margin: -8px calc(-1 * var(--pad)) 40px; padding: 40px var(--pad); }
+  .mag-head { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center; min-height: clamp(300px, 37.5vw, 600px); margin: -8px calc(-1 * var(--pad)) 40px; padding: 40px var(--pad); }
   .mag-head h1, .mag-head p { position: relative; z-index: 1; }
   .mag-head p { max-width: clamp(250px, 29vw, 400px); }
-  .mag-map { display: block; position: absolute; inset: 0; width: 100%; height: 100%; -webkit-mask-image: linear-gradient(to right, transparent 12%, #000 55%); mask-image: linear-gradient(to right, transparent 12%, #000 55%); }
-  .mag-art { display: block; position: absolute; top: 0; right: 0; height: 100%; width: 62%; }
+  .mag-img { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 0 40%; }
 }
 .back { color: #3f4a3f !important; text-decoration: none; }
 .prose { max-width: 760px; font-size: 18px; display: flex; flex-direction: column; gap: 18px; }

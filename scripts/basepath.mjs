@@ -16,6 +16,7 @@ if (base) {
       s = readFileSync(file, 'utf8');
       out = s
         .replace(/\b(href|src|data-src|poster|action)="\/(?!\/)/g, `$1="${base}/`)
+        .replace(/\bsrcset="([^"]*)"/g, (_, v) => `srcset="${v.replace(/(^|,\s+)\/(?!\/)/g, `$1${base}/`)}"`)
         .replace(/(content="\d+;\s*url=)\/(?!\/)/gi, `$1${base}/`)
         .replace(/url\(\/(?!\/)/g, `url(${base}/`);
     } else if (file.endsWith('.css')) {

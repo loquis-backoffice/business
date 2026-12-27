@@ -148,6 +148,7 @@
     "search": "Cerca nel Magazine", "placeholder": "Titolo, testata, argomento…", "filter": "Filtra per tema", "all": "Tutte",
     "one": "notizia", "many": "notizie",
     "empty": "Nessuna notizia corrisponde alla ricerca. Prova con un’altra parola o togli il filtro.",
+    "imageAlt": "Sala luminosa con una parete di schermi che mostrano borghi, una mappa dell’Italia e grafici sul turismo; dalla vetrata si vedono colline e un borgo.",
     "emptyTopic": "Per ora non ci sono notizie in questo tema."
   },
   "press": {

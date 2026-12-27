@@ -1,7 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
 import NewsCard from '../../components/NewsCard.astro';
-import MagazineArt from '../../components/MagazineArt.astro';
 import { LANGS, ROUTES, SITE, CAT_COLORS, url, absUrl } from '../../config.mjs';
 import { t, getNews, getPress, getCases, formatDate } from '../../lib.mjs';
 
@@ -61,7 +60,11 @@ if (kind === 'magazine') {
       <a class="caps back" href={home + '#osservatorio'}>← {d.magazine.back}</a>
       <div class="sec-head" style="margin-top:40px;margin-bottom:32px"><span class="sec-num accent-dark">/ MG</span><span class="sec-name">{d.magazine.label}</span><span class="sec-side caps">{d.magazine.side}</span></div>
       <div class="mag-head">
-        <MagazineArt />
+        <picture>
+          {/* Sotto i 700 px l'immagine non si vede: il segnaposto vuoto evita di scaricarla. */}
+          <source media="(max-width: 699px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+          <img class="mag-img" src="/img/magazine-osservatorio.webp" srcset="/img/magazine-osservatorio-1200.webp 1200w, /img/magazine-osservatorio.webp 2048w" sizes="100vw" alt={d.magazine.imageAlt} width="2048" height="768" fetchpriority="high">
+        </picture>
         <h1 set:html={d.magazine.h1}></h1>
         <p>{d.magazine.intro}</p>
       </div>
