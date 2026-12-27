@@ -10,11 +10,12 @@ export const t = (lang) => DICT[lang] || it;
 
 // Uscite stampa: file Markdown in src/press (quelli che iniziano con "_" sono ignorati).
 const pressFiles = import.meta.glob('./press/*.md', { eager: true });
-export function getPress() {
+// Titolo, sintesi e testo tradotti stanno nelle voci facoltative "es:" e "en:" del file.
+export function getPress(lang = 'it') {
   return Object.entries(pressFiles)
     .map(([file, mod]) => ({ slug: file.split('/').pop().replace(/\.md$/, ''), ...mod.frontmatter, Content: mod.Content }))
     .filter((p) => !p.slug.startsWith('_') && !p.draft)
-    .map((p) => ({ ...p, date: p.date ? new Date(p.date).toISOString().slice(0, 10) : null }))
+    .map((p) => ({ ...p, date: p.date ? new Date(p.date).toISOString().slice(0, 10) : null, ...(lang !== 'it' && p[lang]?.summary ? { ...p[lang], lang } : { lang: 'it' }) }))
     .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 }
 
@@ -34,7 +35,7 @@ export function getNews(lang) {
     href: n.url, title: n.title[lang] || n.title.it, summary: n.summary[lang] || n.summary.it,
     cta: `${d.obs.readOn} ${n.source.split(' · ')[0]} ↗`,
   }));
-  const internal = getPress().map((p) => ({
+  const internal = getPress(lang).map((p) => ({
     id: 'press-' + p.slug, date: p.date, source: p.source, categories: ['loquis', ...(p.categories || [])], internal: true,
     href: url(lang, 'press', p.slug), title: p.title, summary: p.summary, cta: `${d.obs.readPress} →`,
   }));

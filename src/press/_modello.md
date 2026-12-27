@@ -1,13 +1,42 @@
 ---
-# Modello di uscita stampa. I file che iniziano con "_" non vengono pubblicati.
-# Copiare questo file con un nome tipo 2027-01-15-nome-testata.md e compilare.
-title: "Titolo dell’articolo o del servizio"
-source: "Nome della testata"
+# Modello di notizia Loquis. I file che iniziano con "_" non vengono pubblicati.
+# Copiare questo file: il nome diventa l'indirizzo della pagina (es. terre-di-fasano.md).
+title: "Titolo della notizia"
+source: "Loquis"
 date: 2027-01-15
-sourceUrl: "https://…"
 # Il tema "loquis" è automatico. Altri temi facoltativi: podcast, turismo, cultura.
 categories: []
-summary: "Due o tre righe: di cosa parla l’uscita e quale progetto Loquis cita."
+summary: "Due o tre righe: di cosa parla la notizia e quale progetto Loquis riguarda."
+
+# Tutto quello che segue è facoltativo: togliere le voci che non servono.
+# Immagine principale (file in public/img/press/), larga almeno 1200 px, meglio 16:9.
+image: /img/press/nome-immagine.webp
+imageAlt: "Descrizione dell’immagine"
+imageSize: [1600, 900]
+# Altre immagini, mostrate in galleria sotto il testo.
+gallery:
+  - src: /img/press/altra-immagine.webp
+    alt: "Descrizione"
+# Pulsante "Ascolta il canale su Loquis".
+channelUrl: "https://…"
+# Se la notizia è un solo articolo di una testata: mettere il nome in "source" e il link qui.
+sourceUrl: "https://…"
+# Articoli che parlano della notizia. "text" e "image" (480 x 320 px) sono facoltativi.
+links:
+  - source: "Nome della testata"
+    title: "Titolo dell’articolo"
+    url: "https://…"
+    text: "Estratto breve"
+    image: /img/press/miniatura.webp
+# Traduzioni. Senza queste voci le pagine in spagnolo e inglese mostrano il testo italiano.
+es:
+  title: "…"
+  summary: "…"
+  body: ["Primer párrafo", "Segundo párrafo"]
+en:
+  title: "…"
+  summary: "…"
+  body: ["First paragraph", "Second paragraph"]
 ---
 
-Testo della pagina: sintesi dell’articolo, citazioni brevi, contesto del progetto.
+Testo della pagina in italiano (facoltativo).

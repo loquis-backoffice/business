@@ -1,0 +1,84 @@
+---
+title: "Visit Terre dei Miti e della Bellezza"
+source: "Loquis"
+date: 2026-04-10
+categories: [podcast, turismo]
+summary: "Con il GAL Peloritani Loquis ha realizzato un podcast dedicato alla valorizzazione e promozione dei territori attraverso un racconto immersivo tra storia, tradizioni e identità locali."
+image: /img/press/visit-terre-dei-miti-e-della-bellezza.webp
+imageAlt: "Copertina del canale Visit Terre dei Miti e della Bellezza: il teatro antico di Taormina"
+imageSize: [1600, 900]
+es:
+  summary: "Con el GAL Peloritani, Loquis ha realizado un podcast dedicado a la puesta en valor y la promoción de los territorios a través de un relato inmersivo entre historia, tradiciones e identidad local."
+en:
+  summary: "With GAL Peloritani, Loquis has produced a podcast dedicated to showcasing and promoting local areas through an immersive story of history, traditions and local identity."
+links:
+  - source: "Panorama"
+    title: "Un viaggio nella Sicilia autentica: 30 tappe in podcast tra borghi e tradizioni"
+    url: "https://www.panorama.it/tempo-libero/viaggi/un-viaggio-nella-sicilia-autentica-30-tappe-in-podcast-tra-borghi-e-tradizioni"
+    text: "Il Gal Taormina Peloritani, insieme a Loquis, ha presentato Visit Terre dei Miti e della Bellezza, un progetto dedicato alla promozione dei territori meno noti attraverso un racconto immersivo tra storia, paesaggi e identità…"
+    image: /img/press/visit-terre-dei-miti-e-della-01.webp
+  - source: "La Stampa"
+    title: "Taormina e dintorni, i tesori delle Terre dei miti e della bellezza da vedere e ascoltare"
+    url: "https://www.lastampa.it/viaggi/italia/2026/04/17/news/taormina_sicilia_cosa_vedere-15584275/"
+    text: "Questi sono solo alcuni dei 29 comuni e borghi del Gal Taormina Peloritani che oggi più che mai invita il turista ad allontanarsi e uscire dallo…"
+    image: /img/press/visit-terre-dei-miti-e-della-02.webp
+  - source: "Facebook"
+    title: "Presentata l'app Loquis: \"Non una semplice audio guida\". Le interviste"
+    url: "https://www.facebook.com/Tele90.canale98/videos/territorio-presentata-lapp-loquis-non-una-semplice-audio-guida-le-interviste/1425067102257120/"
+    image: /img/press/visit-terre-dei-miti-e-della-03.webp
+  - source: "Cronaca Oggi Quotidiano"
+    title: "Nasce “Visit Terre dei Miti e della Bellezza”: il territorio del GAL Taormina Peloritani si racconta in podcast su Loquis"
+    url: "https://cronacaoggiquotidiano.it/blog-detail/post/604840/nasce-visit-terre-dei-miti-e-della-bellezza-il-territorio-del-gal-taormina-peloritani-si-racconta-in-podcast-su-loquis"
+    text: "Presentato al Palazzo dei Congressi di Taormina il nuovo canale promosso dal GAL Taormina Peloritani in collaborazione con Loquis."
+    image: /img/press/visit-terre-dei-miti-e-della-04.webp
+  - source: "Il Cittadino di Messina"
+    title: "Palazzo dei Congressi di Taormina: il territorio del GAL Taormina Peloritani si racconta in podcast su Loquis"
+    url: "https://www.ilcittadinodimessina.it/cultura/palazzo-dei-congressi-di-taormina-il-territorio-del-gal-taormina-peloritani-si-racconta-in-podcast-su-loquis/"
+    text: "Presentato al Palazzo dei Giurati di Taormina il nuovo canale promosso dal GAL Taormina Peloritani in collaborazione con Loquis: 30 episodi dedicati ai 29…"
+    image: /img/press/visit-terre-dei-miti-e-della-05.webp
+  - source: "Mincio&Dintorni"
+    title: "Nasce VISIT TERRA DEI MITI E DELLA BELLEZZA: il territorio del GAL Taormina Peloritani si racconta in podcast su Loquis"
+    url: "https://mincioedintorni.com/2026/04/10/nasce-visit-terra-dei-miti-e-della-bellezza-il-territorio-del-gal-taormina-peloritani-si-racconta-in-podcast-su-loquis/"
+    text: "Presentato al Palazzo dei Giurati di Taormina il nuovo canale promosso dal GAL Taormina Peloritani in collaborazione con Loquis: 30 episodi dedicati ai 29 comuni del comprensorio tra costa ionica…"
+    image: /img/press/visit-terre-dei-miti-e-della-06.webp
+  - source: "Cronache Turistiche"
+    title: "Nasce “Visit Terre dei Miti e della Bellezza”: il territorio del GAL Taormina Peloritani si racconta in podcast su Loquis"
+    url: "https://www.cronacheturistiche.it/2026/04/10/nasce-visit-terre-dei-miti-e-della-bellezza-il-territorio-del-gal-taormina-peloritani-si-racconta-in-podcast-su-loquis/"
+    text: "È stato presentato questa mattina al Palazzo dei Giurati di Taormina il nuovo canale podcast Visit Terre dei Miti e della Bellezza, promosso dal GAL Taormina Peloritani e realizzato in collaborazione con Loquis, la prima piattaforma…"
+    image: /img/press/visit-terre-dei-miti-e-della-07.webp
+  - source: "Agenfood"
+    title: "Visit Terre dei Miti e della Bellezza: il territorio del GAL Taormina Peloritani si racconta in podcast"
+    url: "https://www.agenfood.it/turismo/visit-terre-dei-miti-e-della-bellezza-il-territorio-del-gal-taormina-peloritani-si-racconta-in-podcast/"
+    text: "(Agen Food) - Taormina, 11 apr. – È stato presentato ieri mattina al Palazzo dei Giurati di Taormina il nuovo canale podcast Visit Terre dei Miti e della…"
+    image: /img/press/visit-terre-dei-miti-e-della-08.webp
+  - source: "SUDGUSTO"
+    title: "“Visit Terre dei Miti e della Bellezza”: il territorio del GAL Taormina Peloritani si racconta in podcast"
+    url: "https://www.sudgusto.it/blog-detail/post/604836/visit-terre-dei-miti-e-della-bellezza-il-territorio-del-gal-taormina-peloritani-si-racconta-in-podcast"
+    text: "Trenta episodi per valorizzare 29 comuni tra costa ionica e borghi dei Peloritani. Il progetto presentato a Taormina in collaborazione con…"
+    image: /img/press/visit-terre-dei-miti-e-della-09.webp
+  - source: "BlogSicilia"
+    title: "Nasce Visit Terre dei Miti e della Bellezza: il territorio del GAL Taormina Peloritani si racconta in podcast su Loquis"
+    url: "https://www.blogsicilia.it/comunicati-stampa/nasce-visit-terre-dei-miti-e-della-bellezza-il-territorio-del-gal-taormina-peloritani-si-racconta-in-podcast-su-loquis/1247254/"
+    text: "È stato presentato al Palazzo dei Giurati di Taormina il nuovo canale podcast Visit Terre dei Miti e della Bellezza, promosso dal GAL Taormina Peloritani e realizzato in collaborazione con…"
+    image: /img/press/visit-terre-dei-miti-e-della-10.webp
+  - source: "The Lunch Girls"
+    title: "SICILIA - IL TERRITORIO DEL GAL TAORMINA SI RACCONTA IN PODCAST SU LOQUIS"
+    url: "http://www.thelunchgirls.it/2026/04/sicilia-il-territorio-del-gal-taormina.html"
+    text: "The Lunch Girls: the romane food trotters. Il blog delle ragazze romane a pranzo: scopri i migliori posti dove mangiare."
+    image: /img/press/visit-terre-dei-miti-e-della-11.webp
+  - source: "Travelnostop"
+    title: "Il territorio del GAL Taormina Peloritani si racconta in podcast"
+    url: "https://travelnostop.com/sicilia/territori/il-territorio-del-gal-taormina-peloritani-si-racconta-in-podcast_672900"
+    text: "30 episodi dedicati ai 29 comuni del comprensorio tra costa ionica e borghi dei Peloritani: ecco il nuovo canale podcast Visit Terre dei Miti e della Bellezza, promosso dal GAL Taormina Peloritani e realizzato in collaborazione con…"
+    image: /img/press/visit-terre-dei-miti-e-della-12.webp
+  - source: "Sikily News"
+    title: "SikilyNews.it - \"Visit Terre dei Miti e della Bellezza”: il territorio del Gal si racconta in un podcast"
+    url: "https://www.sikilynews.it/attualita/visit-terre-dei-miti-e-della-bellezza-il-territorio-del-gal-si-racconta-in-un-podcast/21500"
+    text: "Nuovo canale in collaborazione con Loquis: 30 episodi dedicati ai 29 comuni"
+    image: /img/press/visit-terre-dei-miti-e-della-13.webp
+  - source: "Media Key"
+    title: "Nasce “Visit Terre dei Miti e della Bellezza”: il territorio del GAL Taormina Peloritani si racconta in podcast su Loquis"
+    url: "https://mediakey.it/news/nasce-visit-terre-dei-miti-e-della-bellezza-il-territorio-del-gal-taormina-peloritani-si-racconta-in-podcast-su-loquis/"
+    text: "Presentato al Palazzo dei Giurati di Taormina il nuovo canale promosso dal GAL Taormina Peloritani in collaborazione con Loquis: 30 episodi dedicati ai 29 comuni del comprensorio tra costa ionica e borghi dei Peloritani È stato…"
+    image: /img/press/visit-terre-dei-miti-e-della-14.webp
+---
