@@ -1,0 +1,22 @@
+---
+// Tre segnaposto sonori attorno al telefono della sezione "Chi siamo", con i colori di
+// produzione, distribuzione e promozione. Il riquadro è centrato sul telefono e alto quanto lui.
+const pins = [
+  { x: 142, y: 316, color: 'var(--green-d)', path: 'M142 316 C168 334 190 322 210 330' },
+  { x: 460, y: 238, color: 'var(--blue-d)', path: 'M460 238 C440 256 415 244 390 256' },
+  { x: 152, y: 132, color: 'var(--orange-d)', path: 'M152 132 C166 154 188 146 210 160' },
+];
+const waves = [[-14, 7], [-7, 15], [0, 10], [7, 17], [14, 7]];
+---
+<svg class="about-pins" viewBox="0 0 600 460" aria-hidden="true" focusable="false">
+  {pins.map((p) => <path d={p.path} fill="none" stroke="#0f1214" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.5 8" />)}
+  {pins.map((p) => (
+    <g transform={`translate(${p.x} ${p.y}) scale(0.58)`}>
+      <ellipse cx="0" cy="2" rx="17" ry="6" fill="#0f1214" opacity="0.18" />
+      <path fill={p.color} stroke="#f6fbf2" stroke-width="4" d="M0 0 C-9 -20 -38 -34 -38 -64 A38 38 0 1 1 38 -64 C38 -34 9 -20 0 0Z" />
+      <g stroke="#f6fbf2" stroke-width="4.5" stroke-linecap="round">
+        {waves.map(([x, h]) => <line x1={x} x2={x} y1={-64 - h} y2={-64 + h} />)}
+      </g>
+    </g>
+  ))}
+</svg>

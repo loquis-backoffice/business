@@ -1,6 +1,8 @@
 ---
 import Play from './Play.astro';
 import SecHead from './SecHead.astro';
+import AboutMap from './AboutMap.astro';
+import AboutPins from './AboutPins.astro';
 import NewsCard from './NewsCard.astro';
 import ContactForm from './ContactForm.astro';
 import { SITE, url } from '../config.mjs';
@@ -53,10 +55,11 @@ const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp
       <p set:html={d.about.p2}></p>
       <p set:html={d.about.p3}></p>
     </div>
-    <figure>
-      <div class="devices">
-        <img src="/img/loquis-desktop.png" alt={d.about.altDesktop} width="743" height="432" loading="lazy">
-        <img src="/img/loquis-app.png" alt={d.about.altPhone} width="300" height="465" loading="lazy">
+    <figure class="about-visual">
+      <AboutMap />
+      <div class="about-phone">
+        <AboutPins />
+        <img src="/img/loquis-app.png" alt={d.about.altPhone} width="291" height="460" loading="lazy">
       </div>
     </figure>
   </div>
