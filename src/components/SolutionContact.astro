@@ -3,7 +3,7 @@ import ContactForm from './ContactForm.astro';
 import SecHead from './SecHead.astro';
 import { SITE } from '../config.mjs';
 import { t, tSol } from '../lib.mjs';
-const { lang, topic, h2, p, num } = Astro.props;
+const { lang, topic, h2, p, num, buyUrl } = Astro.props;
 const c = t(lang).contact;
 const u = tSol(lang).ui;
 ---
@@ -14,6 +14,7 @@ const u = tSol(lang).ui;
       <h2 class="h-sec">{h2 || u.contactH2}</h2>
       <p class="lead">{p || c.p1}</p>
       <p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+      {buyUrl && <p class="sp-buynow">{u.buyP}<br><a class="btn" href={buyUrl} rel="noopener">{u.buyNow} ↗</a></p>}
     </div>
     <div class="form-wrap"><ContactForm lang={lang} topic={topic} /></div>
   </div>

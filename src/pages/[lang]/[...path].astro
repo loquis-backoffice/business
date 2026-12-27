@@ -82,7 +82,7 @@ if (kind === 'magazine') {
   crumbs = [[d.legal[kind].title, url(lang, kind)]]; noindex = isPlaceholder(d.legal.pending);
 }
 ---
-<Base lang={lang} title={title} description={description} alternates={alternates} canonical={canonical} image={image} imageAlt={imageAlt} type={type} noindex={noindex} translated={translated} crumbs={crumbs} jsonld={jsonld} light={!isSol} ctaHref={isSol ? '#modulo' : undefined}>
+<Base lang={lang} title={title} description={description} alternates={alternates} canonical={canonical} image={image} imageAlt={imageAlt} type={type} noindex={noindex} translated={translated} crumbs={crumbs} jsonld={jsonld} light={!isSol} ctaHref={sol?.buyUrl || (isSol ? '#modulo' : undefined)} ctaLabel={sol?.buyUrl && tSol(lang).ui.buy}>
   {kind === 'solutions' && <SolutionsIndex lang={lang} />}
   {kind === 'solution' && <SolutionPage lang={lang} s={sol} />}
   {!isSol && <div class="section">

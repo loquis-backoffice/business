@@ -20,17 +20,17 @@ const list = getSolutions(lang);
   <h2 class="h-sec sp-h2" style="margin-top:24px">{x.cardsH2}</h2>
   <div class="sx-grid">
     {list.map((s) => (
-      <a class="sx-card" href={s.href}>
+      <article class="sx-card">
         <img src={`/img/solutions/${s.image}-720.webp`} alt="" width="720" height="540" loading="lazy">
-        <span class="sx-body">
-          <span class="caps kicker">{s.name}</span>
-          <h3>{s.goal}</h3>
+        <div class="sx-body">
+          <h3><a href={s.href}>{s.name}</a></h3>
+          <p class="sx-goal">{s.goal}</p>
           <p>{s.promise}</p>
           <span class="sx-who">{s.who}</span>
           <span class="sx-cost"><Cost s={s} /></span>
-          <span class="caps sx-more">{u.discover} {s.name} →</span>
-        </span>
-      </a>
+          <span class="sx-links"><span class="caps sx-more" aria-hidden="true">{u.discover} →</span>{s.buyUrl && <a class="caps sx-buy" href={s.buyUrl} rel="noopener">{u.buy}<span class="sr-only"> {s.name}</span> ↗</a>}</span>
+        </div>
+      </article>
     ))}
   </div>
   <p class="sp-note">{u.usesNote}</p>

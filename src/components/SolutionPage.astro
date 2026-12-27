@@ -22,7 +22,7 @@ const num = () => String(++n).padStart(2, '0');
     <h1>{s.name}</h1>
     <p class="sp-promise">{s.promise}</p>
     <p class="lead">{s.lead}</p>
-    <div class="sp-cta"><a class="btn" href="#modulo">{u.talk} ↗</a><a class="caps sp-how" href="#come-funziona">{u.how} ↓</a></div>
+    <div class="sp-cta">{s.buyUrl ? <a class="btn" href={s.buyUrl} rel="noopener">{u.buyNow} ↗</a> : <a class="btn" href="#modulo">{u.talk} ↗</a>}<a class="caps sp-how" href="#come-funziona">{u.how} ↓</a></div>
   </div>
   <figure class:list={['sp-img', s.sharp && 'is-sharp']}>
     <img src={img(s.image)} srcset={`${img(s.image + '-720')} 720w, ${img(s.image)} 1440w`} sizes="(max-width: 899px) 100vw, 58vw" alt="" width="1440" height="1080" fetchpriority="high">
@@ -62,7 +62,7 @@ const num = () => String(++n).padStart(2, '0');
   <h2 class="h-sec sp-h2">{s.uses.h2}</h2>
   <ul class="uses">
     {s.uses.items.map(([im, h, p]) => (
-      <li><img src={img(im + '-720')} alt="" width="720" height="540" loading="lazy"><h3>{h}</h3><p>{p}</p></li>
+      <li><img src={img(im + '-720')} alt="" width="720" height="540" loading="lazy"><h3>{h}</h3><p>{p}</p>{s.buyUrl && <p><a class="sp-buy" href={s.buyUrl} rel="noopener">{u.buyNow} ↗</a></p>}</li>
     ))}
   </ul>
   <p class="sp-note">{u.usesNote}{credits.map((c) => ` ${u.photo}: ${c}.`)}</p>
@@ -87,8 +87,10 @@ const num = () => String(++n).padStart(2, '0');
           <p class="price-n">{c.price}</p>
           <p class="price-note">{c.note}</p>
         </div>
+        {c.highlight && <p class="price-hl"><b>{c.highlight[0]}</b> {c.highlight[1]}</p>}
         <ul>{c.list.map((x) => <li>{x}</li>)}</ul>
-        {c.cta === 'contact' && <a class="btn" href="#modulo">{u.talk} ↗</a>}
+        {s.buyUrl && <a class="btn" href={s.buyUrl} rel="noopener">{u.buy}<span class="sr-only"> {c.name}</span> ↗</a>}
+        {!s.buyUrl && c.cta === 'contact' && <a class="btn" href="#modulo">{u.talk} ↗</a>}
         {c.cta === 'studio' && <a class="btn btn-ghost" href={STUDIO_URL} rel="noopener">{c.ctaLabel} ↗</a>}
       </article>
     ))}
@@ -141,5 +143,5 @@ const num = () => String(++n).padStart(2, '0');
   </div>
 </section>
 
-<SolutionContact lang={lang} topic={s.name} num={num()} />
+<SolutionContact lang={lang} topic={s.name} num={num()} buyUrl={s.buyUrl} />
 <PromoEnd />
