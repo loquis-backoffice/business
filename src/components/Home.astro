@@ -25,18 +25,20 @@ const numIcons = [
 const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp[k]).join(', ')}`;
 ---
 <section class="hero" id="top">
-  <div class="hero-img" aria-hidden="true"><picture><source media="(max-width: 700px)" srcset="/img/hero-civita-1200.webp"><img src="/img/hero-civita.webp" alt="" width="1920" height="1280" fetchpriority="high"></picture></div>
+  <div class="hero-img"><picture><source media="(max-width: 900px)" srcset="/img/hero-tavolara-1000.webp" width="1000" height="724"><img src="/img/hero-tavolara.webp" alt={d.hero.alt} width="2172" height="724" fetchpriority="high"></picture></div>
   <div class="hero-shade" aria-hidden="true"></div>
-  {heroAudio && (
-    <button type="button" class="hero-play" data-audio="hero" data-src={heroAudio} data-name={d.player.names.hero} aria-label={d.hero.listen}>
-      <span class="pulse"></span><span class="pulse"></span>
-      <span class="core">
-        <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
-        <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg>
-      </span>
-    </button>
-  )}
-  <div class="hero-credit">{d.hero.credit}</div>
+  <div class="hero-pod">
+    <p lang="it"><strong>{d.hero.podcast[0]}</strong><span>{d.hero.podcast[1]}</span></p>
+    {heroAudio && (
+      <button type="button" class="hero-play" data-audio="hero" data-src={heroAudio} data-name={d.player.names.hero} aria-label={d.hero.listen}>
+        <span class="pulse"></span><span class="pulse"></span>
+        <span class="core">
+          <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+          <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg>
+        </span>
+      </button>
+    )}
+  </div>
   <div class="hero-body">
     <p class="hero-kicker caps">{d.hero.kicker}</p>
     <h1 set:html={d.hero.h1}></h1>
@@ -44,6 +46,7 @@ const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp
       <span><span style="color:var(--green)">{d.hero.tags[0]}</span> · <span style="color:var(--blue)">{d.hero.tags[1]}</span> · <span style="color:var(--orange)">{d.hero.tags[2]}</span></span>
       <span>{d.hero.scroll} ↓</span>
     </div>
+    <p class="hero-credit" set:html={d.hero.credit}></p>
   </div>
 </section>
 

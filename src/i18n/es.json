@@ -9,10 +9,12 @@
   "hero": {
     "kicker": "Podcasts geolocalizados para territorios, cultura y empresas",
     "h1": "Cada lugar<br>tiene una <span class=\"accent\">voz.</span>",
-    "listen": "Escucha: cada lugar tiene una historia que contar",
+    "listen": "Escucha: In viaggio con Fresi - La leggenda di Tavolara",
     "tags": ["Producción", "Distribución", "Promoción"],
     "scroll": "scroll",
-    "credit": "Civita di Bagnoregio · foto Paris Orlando / Wikimedia Commons"
+    "podcast": ["In viaggio con Fresi", "La leggenda di Tavolara"],
+    "credit": "Fotomontaje realizado con IA a partir de dos fotos de Wikimedia Commons: el paisaje de Roberto Mura (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA 3.0</a>) y el retrato de Francyskus (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>).",
+    "alt": "Fotomontaje: Stefano Fresi con mochila en un sendero de la isla de Tavolara, con el mar de fondo"
   },
   "about": {
     "h2": "En Loquis<br>la hacemos<br><span class=\"accent-dark\">escuchar.</span>",
@@ -140,7 +142,7 @@
   },
   "inst": { "aria": "Apoyo institucional", "label": "Proyecto realizado<br>con el apoyo de" },
   "footer": { "trademark": "Loquis es una marca registrada de Georadio SRL", "privacy": "Privacidad", "cookie": "Cookies", "accessibility": "Accesibilidad" },
-  "player": { "toggle": "Pausar o reanudar", "next": "Siguiente", "close": "Cerrar", "names": { "hero": "Loquis", "prod": "01 Producción", "distr": "02 Distribución", "prom": "03 Promoción", "sol": "04 Soluciones", "num": "06 En cifras", "oss": "07 Observatorio", "cont": "08 Contacto", "estratto": "Fragmento" } },
+  "player": { "toggle": "Pausar o reanudar", "next": "Siguiente", "close": "Cerrar", "names": { "hero": "In viaggio con Fresi - La leggenda di Tavolara", "prod": "01 Producción", "distr": "02 Distribución", "prom": "03 Promoción", "sol": "04 Soluciones", "num": "06 En cifras", "oss": "07 Observatorio", "cont": "08 Contacto", "estratto": "Fragmento" } },
   "magazine": {
     "title": "Magazine: marketing territorial y storytelling | Loquis",
     "description": "Noticias y proyectos sobre cómo destinos, museos y empresas cuentan sus lugares: turismo, cultura, podcasts y marketing territorial.",
