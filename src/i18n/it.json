@@ -9,11 +9,12 @@
   "hero": {
     "kicker": "Podcast geolocalizzati per territori, cultura e imprese",
     "h1": "Ogni luogo<br>ha una <span class=\"accent\">voce.</span>",
-    "listen": "Ascolta: La leggenda dell’Isola di Tavolara",
+    "listen": "Ascolta: In viaggio con Fresi - La leggenda di Tavolara",
     "tags": ["Produzione", "Distribuzione", "Promozione"],
     "scroll": "scroll",
-    "credit": "Isola di Tavolara, Sardegna",
-    "alt": "Un autore di Loquis con lo zaino in spalla su un sentiero dell’Isola di Tavolara, con il mare alle spalle"
+    "podcast": ["In viaggio con Fresi", "La leggenda di Tavolara"],
+    "credit": "Fotomontaggio realizzato con IA a partire da due foto di Wikimedia Commons: il panorama di Roberto Mura (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA 3.0</a>) e il ritratto di Francyskus (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>).",
+    "alt": "Fotomontaggio: Stefano Fresi con lo zaino in spalla su un sentiero dell’Isola di Tavolara, con il mare alle spalle"
   },
   "about": {
     "h2": "Noi di Loquis<br>la facciamo<br><span class=\"accent-dark\">ascoltare.</span>",
@@ -140,7 +141,7 @@
   },
   "inst": { "aria": "Sostegno istituzionale", "label": "Progetto realizzato<br>con il sostegno di" },
   "footer": { "trademark": "Loquis è un marchio registrato di Georadio SRL", "privacy": "Privacy", "cookie": "Cookie", "accessibility": "Accessibilità" },
-  "player": { "toggle": "Pausa o riprendi", "next": "Successiva", "close": "Chiudi", "names": { "hero": "La leggenda dell’Isola di Tavolara", "prod": "01 Produzione", "distr": "02 Distribuzione", "prom": "03 Promozione", "sol": "04 Soluzioni", "num": "06 In numeri", "oss": "07 Osservatorio", "cont": "08 Contatti", "estratto": "Estratto" } },
+  "player": { "toggle": "Pausa o riprendi", "next": "Successiva", "close": "Chiudi", "names": { "hero": "In viaggio con Fresi - La leggenda di Tavolara", "prod": "01 Produzione", "distr": "02 Distribuzione", "prom": "03 Promozione", "sol": "04 Soluzioni", "num": "06 In numeri", "oss": "07 Osservatorio", "cont": "08 Contatti", "estratto": "Estratto" } },
   "magazine": {
     "title": "Magazine: marketing del territorio e storytelling | Loquis",
     "description": "Notizie e progetti su come destinazioni, musei e imprese raccontano i propri luoghi: turismo, cultura, podcast e marketing del territorio.",
