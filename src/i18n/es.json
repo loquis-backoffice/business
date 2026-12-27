@@ -15,10 +15,11 @@
     "credit": "Civita di Bagnoregio · foto Paris Orlando / Wikimedia Commons"
   },
   "about": {
-    "h2": "Nosotros<br>la hacemos<br><span class=\"accent-dark\">escuchar.</span>",
+    "h2": "En Loquis<br>la hacemos<br><span class=\"accent-dark\">escuchar.</span>",
     "p1": "<b>Loquis</b> es la primera plataforma del mundo de <b>podcasts geolocalizados</b> (travel podcast). Desde 2018 recogemos las historias de los lugares y las hacemos escuchar a quienes los visitan y a quienes sueñan con visitarlos.",
     "p2": "Acompañamos a destinos turísticos, entidades públicas, museos e instituciones culturales y empresas de todo tipo para contar las historias de sus lugares. Estamos a su lado en todo el recorrido: <b class=\"p\">producimos</b> los contenidos, los <b class=\"d\">distribuimos</b> donde hacen falta y los <b class=\"r\">damos a conocer</b> al público adecuado.",
     "p3": "Un solo socio, de la idea a la escucha. <b>Loquis.</b>",
+    "consumer": "Ve a loquis.com y escucha",
     "altPhone": "La app Loquis en el móvil"
   },
   "listenSection": "Escucha la sección",
@@ -124,7 +125,7 @@
   },
   "contact": {
     "label": "Contacto",
-    "h2": "¿Tienes una historia<br>que hacer <span class=\"accent\">escuchar?</span>",
+    "h2": "¿A qué lugar<br>quieres dar <span class=\"accent\">voz?</span>",
     "h3": "Ponte en contacto con el equipo.",
     "p1": "Cuéntanos lugar, público y objetivo: el equipo te ayudará a encontrar el recorrido más adecuado.",
     "p2": "Deja tus datos en el formulario: el equipo de Loquis se pondrá en contacto contigo para profundizar en tu solicitud.",
