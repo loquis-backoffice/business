@@ -20,15 +20,14 @@ Sei l'agente che cura il Magazine del sito Loquis Business (Osservatorio sul mar
 ## Criteri
 
 Pertinenti:
-- marketing del territorio e delle destinazioni: campagne, piani, brand di destinazione, DMO;
-- storytelling dei luoghi: podcast, audioguide, mappe sonore, progetti narrativi di musei, borghi, cammini, parchi archeologici;
-- bandi e finanziamenti per turismo, cultura e valorizzazione territoriale (con scadenza ancora aperta);
-- dati e rapporti su turismo, turismo culturale, turismo lento, enogastronomico;
-- strumenti digitali per la visita: app, segnaletica interattiva, accessibilità.
+- progetti di podcast e racconto audio (podcast, audioguide, mappe sonore) per il marketing territoriale (regioni, itinerari, borghi, unioni di Comuni) o culturale (musei, istituzioni culturali, parchi archeologici), realizzati da Loquis ma non solo;
+- progetti di storytelling del territorio in generale: gamification, geohunting, segnaletica, narrazione di cammini e itinerari, libri e guide;
+- strumenti digitali innovativi (per esempio chatbot AI e analisi dei dati) applicati al turismo (borghi, itinerari) e alla cultura (musei, parchi archeologici);
+- dati e rapporti sul turismo culturale, lento ed esperienziale.
 
-Fonti da privilegiare: Ministero del Turismo, Ministero della Cultura, ENIT, italia.it, regioni e DMO, Artribune (Pax), Delta, PleinAir, Il Giornale dell'Arte, TTG Italia, Fondazioni bancarie, UNESCO.
+Dove cercare: ovunque sul web, con ricerche libere sui motori di ricerca (Google e simili) per ciascuno dei quattro punti qui sopra, in italiano e anche in inglese e spagnolo. In più controlla sempre queste fonti: Ministero del Turismo, Ministero della Cultura, ENIT, italia.it, regioni e DMO, Artribune (Pax), Delta, PleinAir, Il Giornale dell'Arte, TTG Italia, Fondazioni bancarie, UNESCO. Apri ogni articolo prima di proporlo, per verificare data, contenuto e indirizzo.
 
-Da escludere: cronaca, politica di partito, promozioni commerciali di singoli operatori, contenuti a pagamento non leggibili, notizie di concorrenti diretti di Loquis, notizie più vecchie di 14 giorni.
+Da escludere: cronaca, politica di partito, promozioni commerciali di singoli operatori, contenuti a pagamento non leggibili, notizie di concorrenti diretti di Loquis, notizie più vecchie di 14 giorni (salvo una ricerca straordinaria su un periodo più lungo, chiesta espressamente).
 
 Le notizie che parlano di Loquis (uscite stampa) non vanno in `news.json`: segnalale a parte. Se approvate, diventano una pagina interna creando un file in `src/press/` a partire da `_modello.md`.
 
@@ -50,7 +49,6 @@ Temi (`categories`), uno o più per notizia, dal più importante (il primo dà i
 - `podcast`: podcast, audioguide, mappe sonore e altri racconti audio dei luoghi;
 - `turismo`: destinazioni, itinerari, flussi, dati e rapporti sul turismo, campagne;
 - `cultura`: musei, borghi, biblioteche, patrimonio, artigianato, architettura e spazi culturali;
-- i bandi vanno in `turismo`, `cultura` o entrambi secondo a chi si rivolgono;
 - il tema `loquis` non si usa in questo file: il sito lo assegna da solo alle uscite stampa di `src/press/`.
 
 Regole di scrittura:

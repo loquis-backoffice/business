@@ -1,5 +1,455 @@
 [
   {
+    "id": "2026-12-21-visit-emilia-chatbot",
+    "date": "2026-12-21", "source": "Travelnostop", "categories": ["turismo", "cultura"],
+    "url": "https://travelnostop.com/emilia-romagna/territori/visit-emilia-lancia-mappa-street-art-e-assistente-virtuale_708896",
+    "title": {
+      "it": "Visit Emilia: un chatbot in 200 lingue e una mappa della street art",
+      "es": "Visit Emilia: un chatbot en 200 idiomas y un mapa del arte urbano",
+      "en": "Visit Emilia: a chatbot in 200 languages and a street art map"
+    },
+    "summary": {
+      "it": "L’assistente virtuale risponde in oltre 200 lingue partendo da più di 15.000 schede dei portali ufficiali. La mappa raccoglie 66 opere tra Piacenza, Parma e Reggio Emilia.",
+      "es": "El asistente virtual responde en más de 200 idiomas a partir de más de 15.000 fichas de los portales oficiales. El mapa reúne 66 obras entre Piacenza, Parma y Reggio Emilia.",
+      "en": "The virtual assistant answers in over 200 languages, drawing on more than 15,000 entries from official portals. The map gathers 66 works across Piacenza, Parma and Reggio Emilia."
+    }
+  },
+  {
+    "id": "2026-12-19-varesotto-50-storie",
+    "date": "2026-12-19", "source": "VareseNews", "categories": ["podcast", "cultura"],
+    "url": "https://www.varesenews.it/2026/12/50-storie-un-territorio-a-meta-viaggio-venticinque-voci-mille-ricordi-e-un-grande-amore-per-il-varesotto/2770438/",
+    "title": {
+      "it": "Varesotto, cinquanta voci raccontano il territorio in podcast",
+      "es": "Varesotto: cincuenta voces cuentan el territorio en un podcast",
+      "en": "Varesotto: fifty voices tell the story of the area in a podcast"
+    },
+    "summary": {
+      "it": "Il progetto di VareseNews e Radio Materia con il Centro Beccaria è a metà percorso: le prime 23 interviste contano oltre 80mila letture e 27mila ascolti. Si prosegue fino al 15 febbraio.",
+      "es": "El proyecto de VareseNews y Radio Materia con el Centro Beccaria llega a la mitad: las primeras 23 entrevistas suman más de 80.000 lecturas y 27.000 escuchas. Sigue hasta el 15 de febrero.",
+      "en": "The project by VareseNews and Radio Materia with Centro Beccaria is halfway through: the first 23 interviews total over 80,000 reads and 27,000 listens. It runs until 15 February."
+    }
+  },
+  {
+    "id": "2026-12-18-lazio-blue-route",
+    "date": "2026-12-18", "source": "Travelnostop", "categories": ["turismo"],
+    "url": "https://travelnostop.com/lazio/territori/lazio-blue-route-ecco-la-guida-del-litorale_707508",
+    "title": {
+      "it": "Lazio Blue Route: una guida per camminare lungo 200 km di costa",
+      "es": "Lazio Blue Route: una guía para recorrer a pie 200 km de costa",
+      "en": "Lazio Blue Route: a guide to walking 200 km of coastline"
+    },
+    "summary": {
+      "it": "Dieci tappe a piedi da Montalto di Castro a Roma, sei Comuni coinvolti, una nuova guida e una piattaforma web che segnala anche i punti per immersioni e snorkeling.",
+      "es": "Diez etapas a pie de Montalto di Castro a Roma, seis municipios implicados, una nueva guía y una plataforma web que señala también los puntos para bucear y hacer snorkel.",
+      "en": "Ten stages on foot from Montalto di Castro to Rome, six municipalities involved, a new guide and a web platform that also marks diving and snorkelling spots."
+    }
+  },
+  {
+    "id": "2026-12-17-minicifre-cultura",
+    "date": "2026-12-17", "source": "Artribune", "categories": ["cultura"],
+    "url": "https://www.artribune.com/professioni-e-professionisti/politica-e-pubblica-amministrazione/2026/12/rapporto-minicifre-2026-attivita-culturale-italia/",
+    "title": {
+      "it": "Minicifre 2026: i giovani guidano i consumi culturali in Italia",
+      "es": "Minicifre 2026: los jóvenes lideran el consumo cultural en Italia",
+      "en": "Minicifre 2026: young people drive cultural participation in Italy"
+    },
+    "summary": {
+      "it": "Nel 2025 quasi il 36% degli italiani dai 6 anni in su ha visitato musei o mostre, contro il 33% del 2023. Tra i 6 e i 24 anni la quota supera la metà.",
+      "es": "En 2025 casi el 36 % de los italianos de 6 años o más visitó museos o exposiciones, frente al 33 % de 2023. Entre los 6 y los 24 años la cuota supera la mitad.",
+      "en": "In 2025 almost 36% of Italians aged 6 and over visited museums or exhibitions, up from 33% in 2023. Among those aged 6 to 24 the share is over half."
+    }
+  },
+  {
+    "id": "2026-12-03-gandino-podcast",
+    "date": "2026-12-03", "source": "MyValley", "categories": ["podcast", "cultura"],
+    "url": "https://myvalley.it/2026/12/la-storia-di-gandino-diventa-un-podcast-percorsi-multimediali-nelle-dimore-storiche/",
+    "title": {
+      "it": "Gandino, le dimore storiche del borgo si raccontano in podcast",
+      "es": "Gandino: las casas históricas del pueblo se cuentan en podcast",
+      "en": "Gandino: the village’s historic houses tell their story in a podcast"
+    },
+    "summary": {
+      "it": "I pannelli lungo il percorso hanno QR code per ascoltare i podcast sul posto; il sito è in otto lingue. Promuove il Comune, con Regione Lombardia e il supporto del Politecnico di Milano.",
+      "es": "Los paneles del recorrido llevan códigos QR para escuchar los podcasts en el lugar; la web está en ocho idiomas. Promueve el Ayuntamiento, con la Región de Lombardía y el Politécnico de Milán.",
+      "en": "Panels along the route carry QR codes for listening to the podcasts on site; the website is in eight languages. Promoted by the municipality with the Lombardy Region and Politecnico di Milano."
+    }
+  },
+  {
+    "id": "2026-12-03-emilia-romagna-portale",
+    "date": "2026-12-03", "source": "Il Resto del Carlino", "categories": ["turismo"],
+    "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/lintelligenza-artificiale-al-servizio-del-389dc361",
+    "title": {
+      "it": "Emilia-Romagna, online il nuovo portale turistico con l’intelligenza artificiale",
+      "es": "Emilia-Romaña estrena un portal turístico con inteligencia artificial",
+      "en": "Emilia-Romagna launches a new tourism portal with artificial intelligence"
+    },
+    "summary": {
+      "it": "Il portale riunisce 10 siti regionali e 21 redazioni locali e permette di prenotare oltre cento esperienze. Parte in italiano, inglese e tedesco; seguiranno altre tre lingue.",
+      "es": "El portal reúne 10 webs regionales y 21 redacciones locales y permite reservar más de cien experiencias. Arranca en italiano, inglés y alemán; seguirán otros tres idiomas.",
+      "en": "The portal brings together 10 regional websites and 21 local editorial teams, with over a hundred bookable experiences. It starts in Italian, English and German; three more languages will follow."
+    }
+  },
+  {
+    "id": "2026-11-30-cammino-borghi-riflessi",
+    "date": "2026-11-30", "source": "Outdoor Magazine", "categories": ["turismo"],
+    "url": "https://outdoormagazine.it/2026/11/30/inaugurato-il-cammino-dei-borghi-riflessi-101-km-a-piedi-intorno-al-lago-diseo/",
+    "title": {
+      "it": "Lago d’Iseo, inaugurato il Cammino dei Borghi Riflessi",
+      "es": "Lago de Iseo: inaugurado el Cammino dei Borghi Riflessi",
+      "en": "Lake Iseo: the Cammino dei Borghi Riflessi opens"
+    },
+    "summary": {
+      "it": "Un anello di 101 km in sei tappe collega la sponda bergamasca e quella bresciana del Sebino, con partenza da Iseo e 3.418 metri di dislivello positivo.",
+      "es": "Un anillo de 101 km en seis etapas une las orillas bergamasca y bresciana del lago, con salida desde Iseo y 3.418 metros de desnivel positivo.",
+      "en": "A 101 km loop in six stages links the Bergamo and Brescia shores of the lake, starting from Iseo, with 3,418 metres of total ascent."
+    }
+  },
+  {
+    "id": "2026-11-30-cammino-storico-sant-agostino",
+    "date": "2026-11-30", "source": "Outdoor Magazine", "categories": ["turismo", "cultura"],
+    "url": "https://outdoormagazine.it/2026/11/30/nasce-il-cammino-storico-di-santagostino-in-lombardia-sara-inaugurato-con-un-pellegrinaggio-collettivo/",
+    "title": {
+      "it": "In Lombardia nasce il Cammino Storico di Sant’Agostino",
+      "es": "Nace en Lombardía el Camino Histórico de San Agustín",
+      "en": "A new Historic Way of Saint Augustine opens in Lombardy"
+    },
+    "summary": {
+      "it": "Novanta chilometri da Cassago Brianza a Pavia, passando per Monza e Milano, sui luoghi legati al santo. Inaugurazione con un pellegrinaggio collettivo dal 5 all’8 dicembre.",
+      "es": "Noventa kilómetros de Cassago Brianza a Pavía, por Monza y Milán, tras los lugares vinculados al santo. Inauguración con una peregrinación colectiva del 5 al 8 de diciembre.",
+      "en": "Ninety kilometres from Cassago Brianza to Pavia, via Monza and Milan, through places linked to the saint. It opens with a group pilgrimage from 5 to 8 December."
+    }
+  },
+  {
+    "id": "2026-11-28-fossacava-gemello-digitale",
+    "date": "2026-11-28", "source": "La Voce Apuana", "categories": ["cultura"],
+    "url": "https://www.voceapuana.com/2026/11/28/una-cava-romana-in-4d-ecco-il-gemello-digitale-di-fossacava/114818",
+    "title": {
+      "it": "Carrara, la cava romana di Fossacava ha un gemello digitale",
+      "es": "Carrara: la cantera romana de Fossacava ya tiene un gemelo digital",
+      "en": "Carrara: the Roman quarry of Fossacava gets a digital twin"
+    },
+    "summary": {
+      "it": "Il modello ad altissima risoluzione serve sia al pubblico sia agli studiosi, mentre i sensori controllano lo stato della cava. Rientra nel progetto europeo VIS.GEMS tra Italia e Francia.",
+      "es": "El modelo de altísima resolución sirve tanto al público como a los estudiosos, y unos sensores vigilan el estado de la cantera. Forma parte del proyecto europeo VIS.GEMS entre Italia y Francia.",
+      "en": "The very high resolution model serves both the public and scholars, while sensors monitor the quarry’s condition. It is part of the European VIS.GEMS project between Italy and France."
+    }
+  },
+  {
+    "id": "2026-11-27-catania-buonastrada",
+    "date": "2026-11-27", "source": "Taormina Web", "categories": ["turismo", "cultura"],
+    "url": "https://taorminaweb.it/2026/11/27/catania-la-citta-si-presenta-ai-turisti-con-buonastrada/",
+    "title": {
+      "it": "Catania, targhe interattive e itinerari con il progetto BuonaStrada",
+      "es": "Catania: placas interactivas e itinerarios con el proyecto BuonaStrada",
+      "en": "Catania: interactive plaques and itineraries with the BuonaStrada project"
+    },
+    "summary": {
+      "it": "La nuova segnaletica turistica prevede 16 targhe interattive sui monumenti, 16 pannelli con la mappa e 26 installazioni sugli itinerari, più tre esperienze virtuali su Sant’Agata.",
+      "es": "La nueva señalización turística prevé 16 placas interactivas en monumentos, 16 paneles con el mapa y 26 instalaciones sobre los itinerarios, además de tres experiencias virtuales sobre Santa Águeda.",
+      "en": "The new tourist signage includes 16 interactive plaques at monuments, 16 map panels and 26 itinerary installations, plus three virtual reality experiences on Saint Agatha."
+    }
+  },
+  {
+    "id": "2026-11-25-toscana-ai-ready",
+    "date": "2026-11-25", "source": "Grosseto Notizie", "categories": ["turismo"],
+    "url": "https://www.grossetonotizie.com/2026/11/25/toscana-ai-ready-lintelligenza-artificiale-entra-nelle-strategie-di-promozione-turistica/",
+    "title": {
+      "it": "Toscana AI Ready: l’intelligenza artificiale nella promozione turistica",
+      "es": "Toscana AI Ready: la inteligencia artificial en la promoción turística",
+      "en": "Toscana AI Ready: artificial intelligence in tourism promotion"
+    },
+    "summary": {
+      "it": "La Maremma Nord è uno dei quattro ambiti toscani scelti per il progetto pilota. A Follonica circa 90 tra operatori e associazioni hanno lavorato a un piano per la presenza digitale del territorio.",
+      "es": "La Maremma Norte es una de las cuatro zonas toscanas elegidas para el proyecto piloto. En Follonica unas 90 personas del sector trabajaron en un plan para la presencia digital del territorio.",
+      "en": "Northern Maremma is one of four Tuscan areas chosen for the pilot project. In Follonica around 90 operators and associations worked on a plan for the area’s digital presence."
+    }
+  },
+  {
+    "id": "2026-11-23-fiumicino-parallelo-41",
+    "date": "2026-11-23", "source": "Canale Dieci", "categories": ["podcast", "cultura"],
+    "url": "https://canaledieci.it/2026/11/23/parallelo-41-un-videopodcast-riporta-alla-luce-le-storie-e-le-radici-di-fiumicino/",
+    "title": {
+      "it": "Parallelo 41, un videopodcast sulle storie e le radici di Fiumicino",
+      "es": "Parallelo 41: un videopodcast sobre las historias y raíces de Fiumicino",
+      "en": "Parallelo 41: a video podcast on the stories and roots of Fiumicino"
+    },
+    "summary": {
+      "it": "Persone e comunità raccontano la città dalle origini dell’autonomia comunale a oggi, da Isola Sacra a Maccarese. Le prime puntate sono attese da gennaio 2027.",
+      "es": "Personas y comunidades cuentan la ciudad desde los orígenes de su autonomía municipal hasta hoy, de Isola Sacra a Maccarese. Los primeros episodios se esperan desde enero de 2027.",
+      "en": "People and communities tell the town’s story from the origins of its municipal autonomy to today, from Isola Sacra to Maccarese. The first episodes are due from January 2027."
+    }
+  },
+  {
+    "id": "2026-11-13-cabina-regia-cammini",
+    "date": "2026-11-13", "source": "Askanews", "categories": ["turismo"],
+    "url": "https://askanews.it/2026/11/13/turismo-mitur-insediata-cabina-regia-per-i-cammini-ditalia/",
+    "title": {
+      "it": "Cammini d’Italia, al via la cabina di regia nazionale",
+      "es": "Caminos de Italia: arranca el órgano nacional de coordinación",
+      "en": "Italy’s walking routes get a national steering body"
+    },
+    "summary": {
+      "it": "Insediata al Ministero del Turismo, coordina Regioni e gestori dei percorsi. Il catalogo dei cammini religiosi conta 127 itinerari per circa 33mila km; 20 milioni di euro vanno a 38 progetti.",
+      "es": "Constituido en el Ministerio de Turismo, coordina a las regiones y a los gestores. El catálogo de caminos religiosos suma 127 itinerarios y unos 33.000 km; 20 millones de euros van a 38 proyectos.",
+      "en": "Set up at the Ministry of Tourism, it coordinates regions and route managers. The catalogue of religious routes lists 127 itineraries over some 33,000 km; €20 million goes to 38 projects."
+    }
+  },
+  {
+    "id": "2026-11-11-etc-viaggi-autunno-inverno",
+    "date": "2026-11-11", "source": "Euronews", "categories": ["turismo", "cultura"],
+    "url": "https://www.euronews.com/2026/11/11/76-of-europeans-are-planning-an-autumn-or-winter-trip-heres-where-they-are-going",
+    "title": {
+      "it": "Il 76% degli europei prevede un viaggio tra autunno e inverno",
+      "es": "El 76 % de los europeos prevé un viaje entre otoño e invierno",
+      "en": "76% of Europeans plan a trip this autumn or winter"
+    },
+    "summary": {
+      "it": "Secondo la European Travel Commission la quota sale del 3% sull’anno scorso. Cultura e patrimonio motivano il 18% dei viaggi, le città il 19%; un soggiorno culturale dura spesso 4-6 notti.",
+      "es": "Según la European Travel Commission, la cuota sube un 3 % en un año. Cultura y patrimonio motivan el 18 % de los viajes y las ciudades el 19 %; la estancia cultural suele durar 4-6 noches.",
+      "en": "The European Travel Commission reports a 3% rise on last year. Culture and heritage motivate 18% of trips and city breaks 19%; cultural stays often last four to six nights."
+    }
+  },
+  {
+    "id": "2026-11-11-parco-letterario-alvaro",
+    "date": "2026-11-11", "source": "StrettoWeb", "categories": ["cultura", "turismo"],
+    "url": "https://www.strettoweb.com/2026/11/calabria-nasce-il-parco-letterario-corrado-alvaro-nel-cuore-dellaspromonte-sei-itinerari-e-6000-visitatori-lanno/2175910/",
+    "title": {
+      "it": "Aspromonte, nasce il Parco Letterario Corrado Alvaro",
+      "es": "Aspromonte: nace el Parque Literario Corrado Alvaro",
+      "en": "Aspromonte: the Corrado Alvaro Literary Park is born"
+    },
+    "summary": {
+      "it": "Sei itinerari tematici nei luoghi dello scrittore calabrese, a 70 anni dalla morte. A regime sono previsti almeno 6.000 visitatori l’anno; la rete nazionale conta 33 parchi letterari.",
+      "es": "Seis itinerarios temáticos por los lugares del escritor calabrés, a 70 años de su muerte. A pleno rendimiento se prevén al menos 6.000 visitantes al año; la red nacional suma 33 parques literarios.",
+      "en": "Six themed routes through the Calabrian writer’s places, 70 years after his death. At least 6,000 visitors a year are expected once fully running; the national network has 33 literary parks."
+    }
+  },
+  {
+    "id": "2026-11-09-montesacro-sonoro",
+    "date": "2026-11-09", "source": "Mondoreale", "categories": ["podcast", "cultura"],
+    "url": "https://www.mondoreale.it/2026/11/roma-montesacro-sonoro-podcast-mappa-digitale-e-passeggiata-per-raccontare-lidentita-del-quartiere/",
+    "title": {
+      "it": "Montesacro Sonoro: podcast e mappa sonora per raccontare un quartiere",
+      "es": "Montesacro Sonoro: podcast y mapa sonoro para contar un barrio de Roma",
+      "en": "Montesacro Sonoro: a podcast and sound map tell the story of a Rome district"
+    },
+    "summary": {
+      "it": "Cinque episodi, una mappa digitale gratuita con quattro percorsi geolocalizzati, anche sulle tracce di Rino Gaetano, e una passeggiata sonora nel III Municipio di Roma.",
+      "es": "Cinco episodios, un mapa digital gratuito con cuatro recorridos geolocalizados, también tras los pasos de Rino Gaetano, y un paseo sonoro en el Municipio III de Roma.",
+      "en": "Five episodes, a free digital map with four geolocated routes, including one in the footsteps of Rino Gaetano, and a sound walk in Rome’s third district."
+    }
+  },
+  {
+    "id": "2026-11-07-ostia-antica-app",
+    "date": "2026-11-07", "source": "Fiumicino Online", "categories": ["cultura"],
+    "url": "https://www.fiumicino-online.it/articoli/attualita/parco-archeologico-ostia-antica-dal-10-novembre-app-e-percorsi-immersivi",
+    "title": {
+      "it": "Ostia antica, una app gratuita e quattro percorsi in realtà virtuale",
+      "es": "Ostia antica: una app gratuita y cuatro recorridos en realidad virtual",
+      "en": "Ostia antica: a free app and four virtual reality tours"
+    },
+    "summary": {
+      "it": "Dal 10 novembre l’app del Parco archeologico offre testi in 11 lingue e ricostruzioni dei monumenti. Con il biglietto plus si usano i visori, anche nei Porti Imperiali di Fiumicino.",
+      "es": "Desde el 10 de noviembre la app del Parque Arqueológico ofrece textos en 11 idiomas y reconstrucciones de los monumentos. Con la entrada plus se usan visores, también en los Puertos Imperiales.",
+      "en": "From 10 November the Archaeological Park’s app offers texts in 11 languages and reconstructions of the monuments. The plus ticket adds headsets, also at the Imperial Ports of Fiumicino."
+    }
+  },
+  {
+    "id": "2026-11-05-stagionalita-musei",
+    "date": "2026-11-05", "source": "exibart", "categories": ["cultura", "turismo"],
+    "url": "https://www.exibart.com/musei/quando-si-visitano-i-musei-il-report-sulla-stagionalita-dei-flussi-culturali-in-italia/",
+    "title": {
+      "it": "Quando si visitano i musei: maggio batte agosto",
+      "es": "Cuándo se visitan los museos: mayo gana a agosto",
+      "en": "When people visit museums: May beats August"
+    },
+    "summary": {
+      "it": "L’Osservatorio Fondazione Delphos ha analizzato 25,6 milioni di ingressi in 226 luoghi della cultura: agosto vale il 13,8% degli arrivi turistici ma solo il 7,7% delle visite.",
+      "es": "El Observatorio Fondazione Delphos analizó 25,6 millones de entradas en 226 lugares de cultura: agosto supone el 13,8 % de las llegadas turísticas, pero solo el 7,7 % de las visitas.",
+      "en": "The Fondazione Delphos observatory analysed 25.6 million admissions at 226 cultural sites: August accounts for 13.8% of tourist arrivals but only 7.7% of visits."
+    }
+  },
+  {
+    "id": "2026-11-04-lanuvio-custodi-della-storia",
+    "date": "2026-11-04", "source": "Dalla Platea", "categories": ["cultura", "turismo"],
+    "url": "https://www.dallaplatea.it/2026/11/04/lanuvio-diventa-unescape-room-a-cielo-aperto-enigmi-e-realta-aumentata-con-custodi-della-storia/",
+    "title": {
+      "it": "Lanuvio diventa un’escape room a cielo aperto",
+      "es": "Lanuvio se convierte en un escape room al aire libre",
+      "en": "Lanuvio becomes an open-air escape room"
+    },
+    "summary": {
+      "it": "Il gioco «Custodi della Storia» porta i visitatori in cinque luoghi del borgo tra enigmi, scavi virtuali e realtà aumentata. Lo ha sviluppato Larp Studio con il contributo della Regione Lazio.",
+      "es": "El juego «Custodi della Storia» lleva a los visitantes por cinco lugares del pueblo entre enigmas, excavaciones virtuales y realidad aumentada. Lo creó Larp Studio con apoyo de la Región del Lacio.",
+      "en": "The game “Custodi della Storia” takes visitors to five places in the village with riddles, virtual digs and augmented reality. Larp Studio developed it with support from the Lazio Region."
+    }
+  },
+  {
+    "id": "2026-10-29-abruzzo-cicloturismo",
+    "date": "2026-10-29", "source": "Il Nuovo", "categories": ["turismo"],
+    "url": "https://ilnuovoonline.it/2026/10/29/abruzzo-turismo-in-crescita-e-operatori-che-puntano-sulla-bici-il-white-paper-di-bikeitalia/",
+    "title": {
+      "it": "Abruzzo, il turismo cresce e gli operatori puntano sulla bici",
+      "es": "Abruzo: el turismo crece y los operadores apuestan por la bici",
+      "en": "Abruzzo: tourism grows and operators bet on cycling"
+    },
+    "summary": {
+      "it": "Il white paper di Bikeitalia segnala 8,8 milioni di presenze nel 2025 (+23%) e oltre 1.500 km di percorsi mappati nelle aree interne. Due nuovi tratti per la Via Verde dei Trabocchi.",
+      "es": "El informe de Bikeitalia señala 8,8 millones de pernoctaciones en 2025 (+23 %) y más de 1.500 km de rutas cartografiadas en el interior. Dos nuevos tramos para la Via Verde dei Trabocchi.",
+      "en": "Bikeitalia’s white paper reports 8.8 million overnight stays in 2025 (+23%) and over 1,500 km of mapped inland routes. The Via Verde dei Trabocchi has two new sections."
+    }
+  },
+  {
+    "id": "2026-10-26-istat-visite-musei",
+    "date": "2026-10-26", "source": "ANSA", "categories": ["cultura"],
+    "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/10/26/istat-in-italia-crescono-visite-ai-musei-ma-soprattutto-ai-grandi-poli_ad639d87-1ef3-48b1-b78e-90e07cddbfec.html",
+    "title": {
+      "it": "Istat: crescono le visite ai musei, soprattutto nei grandi poli",
+      "es": "Istat: crecen las visitas a los museos, sobre todo a los grandes",
+      "en": "Istat: museum visits are growing, especially at the major sites"
+    },
+    "summary": {
+      "it": "I visitatori aumentano del 30,5% sul 2022 e dell’8,4% sul 2019. La spesa dei Comuni per la cultura va dai 6,4 euro a testa della Campania ai 65,3 della Provincia di Bolzano.",
+      "es": "Los visitantes aumentan un 30,5 % respecto a 2022 y un 8,4 % respecto a 2019. El gasto municipal en cultura va de 6,4 euros por habitante en Campania a 65,3 en la provincia de Bolzano.",
+      "en": "Visitor numbers are up 30.5% on 2022 and 8.4% on 2019. Municipal spending on culture ranges from €6.4 per person in Campania to €65.3 in the Province of Bolzano."
+    }
+  },
+  {
+    "id": "2026-10-21-val-di-fiastra-totem-ai",
+    "date": "2026-10-21", "source": "Cronache Maceratesi", "categories": ["turismo", "cultura"],
+    "url": "https://www.cronachemaceratesi.it/2026/10/21/tre-totem-nella-val-di-fiastra-per-promuovere-i-borghi-attraverso-avatar-e-ai/2117874/",
+    "title": {
+      "it": "Val di Fiastra, avatar e intelligenza artificiale per scoprire tre borghi",
+      "es": "Val di Fiastra: avatares e inteligencia artificial para descubrir tres pueblos",
+      "en": "Val di Fiastra: avatars and AI to discover three villages"
+    },
+    "summary": {
+      "it": "Tre totem a Loro Piceno, Sant’Angelo in Pontano e Ripe San Ginesio propongono sei itinerari, ristoranti e ospitalità. Hanno aderito circa 200 attività locali.",
+      "es": "Tres tótems en Loro Piceno, Sant’Angelo in Pontano y Ripe San Ginesio proponen seis itinerarios, restaurantes y alojamiento. Se han sumado unas 200 empresas locales.",
+      "en": "Three totems in Loro Piceno, Sant’Angelo in Pontano and Ripe San Ginesio suggest six itineraries, restaurants and places to stay. Around 200 local businesses have joined."
+    }
+  },
+  {
+    "id": "2026-10-20-ecf-cicloturismo-europa",
+    "date": "2026-10-20", "source": "EuroVelo", "categories": ["turismo"],
+    "url": "https://pro.eurovelo.com/news/2026-10-20_new-ecf-report-shows-large-impact-of-cycling-tourism-and-leisure-cycling-in-four-european-countries",
+    "title": {
+      "it": "Quanto vale il cicloturismo: il rapporto ECF su quattro Paesi europei",
+      "es": "Cuánto vale el cicloturismo: el informe de la ECF sobre cuatro países",
+      "en": "What cycling tourism is worth: the ECF report on four European countries"
+    },
+    "summary": {
+      "it": "In Germania cicloturisti ed escursionisti generano 18 miliardi di euro l’anno; in Francia il valore è cresciuto del 121% in dieci anni. La spesa media va da 53 a 105 euro al giorno.",
+      "es": "En Alemania cicloturistas y excursionistas generan 18.000 millones de euros al año; en Francia el valor creció un 121 % en diez años. El gasto medio va de 53 a 105 euros al día.",
+      "en": "In Germany cycling tourists and day trippers generate €18 billion a year; in France the value has grown 121% in ten years. Average spending ranges from €53 to €105 a day."
+    }
+  },
+  {
+    "id": "2026-10-18-musei-videogiochi",
+    "date": "2026-10-18", "source": "Il Sole 24 Ore", "categories": ["cultura"],
+    "url": "https://en.ilsole24ore.com/art/museums-and-video-games-how-to-turn-experimentation-into-a-market-AJJBNAnB",
+    "title": {
+      "it": "Musei e videogiochi: come trasformare gli esperimenti in un mercato",
+      "es": "Museos y videojuegos: cómo convertir los experimentos en un mercado",
+      "en": "Museums and video games: turning experiments into a market"
+    },
+    "summary": {
+      "it": "Uno studio del 2023 su 500 musei italiani ha contato 80 iniziative di gioco in 63 istituzioni. Tra i casi recenti, il Museo Galileo in Fortnite e i progetti del Ministero della Cultura.",
+      "es": "Un estudio de 2023 sobre 500 museos italianos contó 80 iniciativas de juego en 63 instituciones. Entre los casos recientes, el Museo Galileo en Fortnite y los proyectos del Ministerio de Cultura.",
+      "en": "A 2023 study of 500 Italian museums counted 80 gaming initiatives at 63 institutions. Recent cases include Museo Galileo in Fortnite and projects by the Ministry of Culture."
+    }
+  },
+  {
+    "id": "2026-10-16-travel-innovation-politecnico",
+    "date": "2026-10-16", "source": "Mixer Planet", "categories": ["turismo"],
+    "url": "https://www.mixerplanet.com/il-turismo-2026-secondo-losservatorio-travel-inovation-cresce-il-mercato-cambiano-i-viaggiatori",
+    "title": {
+      "it": "Politecnico di Milano: il 44% dei viaggiatori italiani usa l’AI",
+      "es": "Politécnico de Milán: el 44 % de los viajeros italianos usa la IA",
+      "en": "Politecnico di Milano: 44% of Italian travellers use AI"
+    },
+    "summary": {
+      "it": "La quota cresce di 11 punti in un anno; la media dei 15 Paesi europei studiati è del 42%. Quasi un viaggiatore su due (49%) tiene conto dell’affollamento delle destinazioni.",
+      "es": "La cuota sube 11 puntos en un año; la media de los 15 países europeos estudiados es del 42 %. Casi uno de cada dos viajeros (49 %) tiene en cuenta la masificación de los destinos.",
+      "en": "The share is up 11 points in a year; the average across the 15 European countries surveyed is 42%. Almost one traveller in two (49%) takes crowding at destinations into account."
+    }
+  },
+  {
+    "id": "2026-10-15-museo-polironiano-assistente",
+    "date": "2026-10-15", "source": "Mi-Lorenteggio", "categories": ["cultura"],
+    "url": "https://www.mi-lorenteggio.com/2026/10/15/mantova-un-assistente-virtuale-per-i-visitatori-del-museo-polironiano-da-regione-oltre-52-000-euro-a-sostegno-del-progetto/",
+    "title": {
+      "it": "San Benedetto Po, un assistente virtuale per il Museo Polironiano",
+      "es": "San Benedetto Po: un asistente virtual para el Museo Polironiano",
+      "en": "San Benedetto Po: a virtual assistant for the Museo Polironiano"
+    },
+    "summary": {
+      "it": "Un assistente AI multilingue accompagnerà i visitatori, con QR code nelle sale e nessuna app da scaricare. La Regione Lombardia sostiene il progetto con 52.045 euro.",
+      "es": "Un asistente de IA multilingüe acompañará a los visitantes, con códigos QR en las salas y sin descargar ninguna app. La Región de Lombardía apoya el proyecto con 52.045 euros.",
+      "en": "A multilingual AI assistant will guide visitors, with QR codes in the rooms and no app to download. The Lombardy Region is supporting the project with €52,045."
+    }
+  },
+  {
+    "id": "2026-10-13-velia-videogioco-elea",
+    "date": "2026-10-13", "source": "Le Muse News", "categories": ["cultura"],
+    "url": "https://www.lemusenews.it/a-velia-la-storia-diventa-un-videogioco-presentato-elea-citta-da-fondare/",
+    "title": {
+      "it": "Velia, la fondazione di Elea diventa un videogioco",
+      "es": "Velia: la fundación de Elea se convierte en un videojuego",
+      "en": "Velia: the founding of Elea becomes a video game"
+    },
+    "summary": {
+      "it": "In «Elea. Città da fondare» i giocatori rappresentano cinque gruppi sociali e in cinque turni decidono case, difese e governo della città. Lo producono i Parchi di Paestum e Velia.",
+      "es": "En «Elea. Città da fondare» los jugadores representan a cinco grupos sociales y en cinco turnos deciden casas, defensas y gobierno. Lo producen los Parques de Paestum y Velia.",
+      "en": "In “Elea. Città da fondare” players represent five social groups and decide the city’s homes, defences and government over five rounds. Produced by the Parks of Paestum and Velia."
+    }
+  },
+  {
+    "id": "2026-10-09-cammino-del-verismo",
+    "date": "2026-10-09", "source": "Zerouno TV", "categories": ["cultura", "turismo"],
+    "url": "https://www.zerounotv.it/cammino-del-verismo-inaugurato-il-percorso-sulle-tracce-di-verga-e-capuana-sei-comuni-uniti-tra-cultura-e-sviluppo/",
+    "title": {
+      "it": "Cammino del Verismo: 110 km sulle tracce di Verga e Capuana",
+      "es": "Cammino del Verismo: 110 km tras los pasos de Verga y Capuana",
+      "en": "Cammino del Verismo: 110 km in the footsteps of Verga and Capuana"
+    },
+    "summary": {
+      "it": "Il percorso unisce sei Comuni siciliani tra il Calatino e l’area iblea, da Vizzini a Buccheri. Nasce nell’ambito del Parco Letterario dedicato ai due scrittori.",
+      "es": "El recorrido une seis municipios sicilianos entre el Calatino y la zona iblea, de Vizzini a Buccheri. Nace en el marco del Parque Literario dedicado a los dos escritores.",
+      "en": "The route links six Sicilian municipalities between the Calatino and Hyblaean areas, from Vizzini to Buccheri. It is part of the Literary Park dedicated to the two writers."
+    }
+  },
+  {
+    "id": "2026-10-02-appennino-emilia-romagna",
+    "date": "2026-10-02", "source": "Parma 2000", "categories": ["turismo"],
+    "url": "https://www.parma2000.it/2026/10/02/turismo-boom-dellappennino-arrivi-in-crescita-del-61-e-pernottamenti-del-71/",
+    "title": {
+      "it": "Emilia-Romagna, l’Appennino cresce più della Riviera",
+      "es": "Emilia-Romaña: los Apeninos crecen más que la Riviera",
+      "en": "Emilia-Romagna: the Apennines outgrow the Riviera"
+    },
+    "summary": {
+      "it": "Nei primi otto mesi del 2026 l’Appennino segna +6,1% di arrivi e +7,1% di presenze, contro +1,8% e +2,6% della Riviera. In regione le presenze sono 35,5 milioni.",
+      "es": "En los primeros ocho meses de 2026 los Apeninos suben un 6,1 % en llegadas y un 7,1 % en pernoctaciones, frente al 1,8 % y 2,6 % de la Riviera. La región suma 35,5 millones de pernoctaciones.",
+      "en": "In the first eight months of 2026 the Apennines saw arrivals up 6.1% and overnight stays up 7.1%, against 1.8% and 2.6% on the Riviera. The region totals 35.5 million overnight stays."
+    }
+  },
+  {
+    "id": "2026-09-30-fila-a-nanna",
+    "date": "2026-09-30", "source": "Il Giorno", "categories": ["podcast", "cultura"],
+    "url": "https://www.ilgiorno.it/cosa-fare/podcast-bambini-musei-fyfvjp47",
+    "title": {
+      "it": "Fila a Nanna: otto nuove fiabe in podcast per scoprire i musei lombardi",
+      "es": "Fila a Nanna: ocho nuevos cuentos en podcast sobre los museos lombardos",
+      "en": "Fila a Nanna: eight new podcast tales about Lombardy’s museums"
+    },
+    "summary": {
+      "it": "Il podcast gratuito di Abbonamento Musei dedica ogni episodio a un’istituzione culturale e lo accompagna con visite teatralizzate. La raccolta conta già 58 episodi.",
+      "es": "El podcast gratuito de Abbonamento Musei dedica cada episodio a una institución cultural y lo acompaña con visitas teatralizadas. La colección suma ya 58 episodios.",
+      "en": "Abbonamento Musei’s free podcast devotes each episode to a cultural institution, paired with theatrical tours. The collection already has 58 episodes."
+    }
+  },
+  {
     "id": "2026-12-20-natale-2026-occupazione",
     "date": "2026-12-20", "source": "Ministero del Turismo", "categories": ["turismo"],
     "url": "https://www.ministeroturismo.gov.it/vacanze-di-natale-turismo-in-crescita-aumentano-le-prenotazioni-e-volano-le-ricerche-verso-litalia/",
