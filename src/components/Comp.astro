@@ -1,0 +1,12 @@
+---
+// Componenti di una soluzione: pallino pieno = compresa, solo bordo = a richiesta, grigio = non compresa.
+import { tSol } from '../lib.mjs';
+const { lang, comp, compact = false } = Astro.props;
+const u = tSol(lang).ui;
+const state = (k) => (comp[k] === 1 ? 'included' : comp[k] === 2 ? 'optional' : 'excluded');
+---
+<ul class:list={['comp', compact && 'comp-compact']}>
+  {['p', 'd', 'r'].filter((k) => !compact || comp[k]).map((k) => (
+    <li class={`comp-${k} is-${state(k)}`}><i aria-hidden="true"></i><span>{u.comp[k]}{state(k) !== 'included' && <small> {u[state(k)]}</small>}{state(k) === 'included' && !compact && <span class="sr">, {u.included}</span>}</span></li>
+  ))}
+</ul>

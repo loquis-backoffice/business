@@ -1,0 +1,20 @@
+---
+import ContactForm from './ContactForm.astro';
+import SecHead from './SecHead.astro';
+import { SITE } from '../config.mjs';
+import { t, tSol } from '../lib.mjs';
+const { lang, topic, h2, p, num } = Astro.props;
+const c = t(lang).contact;
+const u = tSol(lang).ui;
+---
+<section class="section rule contact" id="contatti">
+  <SecHead num={num} name={u.tabContact} color="var(--green)" lang={lang} />
+  <div class="form-box" id="modulo" style="margin-top:0">
+    <div class="intro">
+      <h2 class="h-sec">{h2 || u.contactH2}</h2>
+      <p class="lead">{p || c.p1}</p>
+      <p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+    </div>
+    <div class="form-wrap"><ContactForm lang={lang} topic={topic} /></div>
+  </div>
+</section>

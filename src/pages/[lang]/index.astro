@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Home from '../../components/Home.astro';
 import { LANGS, url, absUrl } from '../../config.mjs';
-import { t } from '../../lib.mjs';
+import { t, solutionCardHref } from '../../lib.mjs';
 
 export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang } }));
@@ -14,7 +14,7 @@ const plain = (s) => s.replace(/<[^>]+>/g, '');
 const services = {
   '@type': 'OfferCatalog', '@id': absUrl(url(lang, 'home')) + '#soluzioni', name: d.sol.label,
   itemListElement: d.sol.cards.map((c) => ({ '@type': 'Offer', itemOffered: {
-    '@type': 'Service', name: c.name, description: plain(c.body), provider: { '@id': absUrl('/#organization') },
+    '@type': 'Service', name: c.name, description: plain(c.body), url: absUrl(solutionCardHref(c.id, lang)), provider: { '@id': absUrl('/#organization') },
     audience: { '@type': 'Audience', audienceType: c.aud },
   } })),
 };

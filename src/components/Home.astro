@@ -6,7 +6,7 @@ import AboutPins from './AboutPins.astro';
 import NewsCard from './NewsCard.astro';
 import ContactForm from './ContactForm.astro';
 import { SITE, url } from '../config.mjs';
-import { t, getNews, getCases } from '../lib.mjs';
+import { t, getNews, getCases, solutionCardHref } from '../lib.mjs';
 import { clients, projects } from '../data/home.mjs';
 
 const { lang } = Astro.props;
@@ -109,7 +109,7 @@ const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp
   <p class="lead" style="max-width:760px;margin-bottom:40px" set:html={d.sol.p}></p>
   <div class="sol-grid">
     {d.sol.cards.map((c) => (
-      <a class="sol-card" href="#modulo">
+      <a class="sol-card" href={solutionCardHref(c.id, lang)}>
         <span class="sol-top">
           <span class="sol-aud">{c.aud}</span>
           <span class="sol-dots" role="img" aria-label={compLabel(c.c)}>
@@ -121,6 +121,7 @@ const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp
       </a>
     ))}
   </div>
+  <a class="btn" style="margin-top:32px" href={url(lang, 'solutions')}>{d.sol.all} ↗</a>
 </section>
 
 <section class="section light" id="progetti">

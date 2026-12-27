@@ -40,6 +40,8 @@ Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex`, sia nell'HTML sia nel
 ## Dove sono i contenuti
 
 - Testi della home e dell'interfaccia: `src/i18n/it.json`, `es.json`, `en.json`
+- Pagine delle Soluzioni: testi in `src/i18n/solutions/it.json`, `es.json`, `en.json`; componenti comprese, immagini e progetti
+  collegati in `src/data/solutions.mjs`
 - Notizie del Magazine: `src/data/news.json` (le aggiorna l'agente: vedi `agent/magazine-agent.md`)
 - Clienti, mappe sonore, loghi istituzionali: `src/data/home.mjs`
 - Indirizzi delle pagine per lingua: `src/config.mjs`

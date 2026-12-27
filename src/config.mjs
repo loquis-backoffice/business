@@ -46,6 +46,7 @@ export const SITE = {
 export const ROUTES = {
   magazine: { it: 'magazine', es: 'magazine', en: 'magazine' },
   press: { it: 'rassegna-stampa', es: 'sala-de-prensa', en: 'press' },
+  solutions: { it: 'soluzioni', es: 'soluciones', en: 'solutions' },
   cases: { it: 'casi-studio', es: 'casos-de-estudio', en: 'case-studies' },
   privacy: { it: 'privacy-policy', es: 'politica-de-privacidad', en: 'privacy-policy' },
   cookie: { it: 'cookie-policy', es: 'politica-de-cookies', en: 'cookie-policy' },

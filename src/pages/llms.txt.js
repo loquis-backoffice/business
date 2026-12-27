@@ -1,5 +1,5 @@
 import { LANGS, SITE, url, absUrl } from '../config.mjs';
-import { t, getCases, getPress } from '../lib.mjs';
+import { t, getCases, getPress, getSolutions, tSol } from '../lib.mjs';
 
 // Sintesi del sito per gli assistenti AI (formato llms.txt).
 export function GET({ site }) {
@@ -21,12 +21,14 @@ export function GET({ site }) {
     `- ${d.prom.label}: ${d.prom.p}`,
     '',
     '## Soluzioni',
-    ...d.sol.cards.map((c) => `- ${c.name} (${c.aud}): ${c.body.replace(/<[^>]+>/g, '')}`),
+    ...getSolutions('it').map((s) => `- [${s.name}](${abs(s.href)}): ${s.lead} Per chi: ${s.who}. Costo: ${s.cost}.`),
+    ...tSol('it').index.extra.map((x) => `- ${x.name} (${x.for}): ${x.text}`),
     '',
     '## Domande frequenti',
     ...d.faq.items.flatMap(([q, a]) => [`### ${q}`, a, '']),
     '## Pagine',
     ...LANGS.map((l) => `- [Home (${l})](${abs(url(l, 'home'))})`),
+    ...LANGS.map((l) => `- [${t(l).nav.solutions} (${l})](${abs(url(l, 'solutions'))})`),
     ...LANGS.map((l) => `- [Magazine (${l})](${abs(url(l, 'magazine'))})`),
     ...LANGS.map((l) => `- [${t(l).press.label} (${l})](${abs(url(l, 'press'))})`),
     ...getCases('it').filter((c) => !c.pending).map((c) => `- [${c.title}](${abs(c.href)}): ${c.summary}`),

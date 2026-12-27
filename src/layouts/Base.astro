@@ -10,7 +10,7 @@ import josefin from '@fontsource-variable/josefin-sans/files/josefin-sans-latin-
 import analytics from '../snippets/analytics.html?raw';
 import iubenda from '../snippets/iubenda.html?raw';
 
-const { lang, title, description, alternates, canonical, image = '/img/og/home.jpg', imageAlt, type = 'website', noindex = false, translated = LANGS, crumbs, jsonld = [], light = false } = Astro.props;
+const { lang, title, description, alternates, canonical, image = '/img/og/home.jpg', imageAlt, type = 'website', noindex = false, translated = LANGS, crumbs, jsonld = [], light = false, ctaHref } = Astro.props;
 const d = t(lang);
 const abs = absUrl;
 const self = canonical || Astro.url.pathname.replace(/\/?$/, '/');
@@ -65,7 +65,7 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
   <a class="nav-logo" href={home} aria-label={d.nav.home}><img src="/img/loquis-logo.svg" alt="Loquis" width="132" height="28"></a>
   <div class="nav-links" id="nav-links">
     <a href={home + '#produzione'}>{d.nav.factory}</a>
-    <a href={home + '#soluzioni'}>{d.nav.solutions}</a>
+    <a href={url(lang, 'solutions')}>{d.nav.solutions}</a>
     <a href={home + '#progetti'}>{d.nav.projects}</a>
     <a href={url(lang, 'magazine')}>{d.nav.observatory}</a>
     <a href={home + '#chi-siamo'}>{d.nav.about}</a>
@@ -74,7 +74,7 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
     <div class="nav-lang" role="group" aria-label={d.nav.language}>
       {Object.entries(alts).map(([l, p]) => <a href={p} hreflang={l} lang={l} aria-label={LANG_NAMES[l]} aria-current={l === lang ? 'true' : undefined}>{l}</a>)}
     </div>
-    <a class="btn nav-cta" href={home + '#modulo'}>{d.nav.contact} ↗</a>
+    <a class="btn nav-cta" href={ctaHref || home + '#modulo'}>{d.nav.contact} ↗</a>
     <button type="button" class="nav-toggle" aria-label={d.nav.menu} aria-expanded="false" aria-controls="nav-links">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
     </button>
@@ -90,6 +90,7 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
 <footer class="footer">
   <span>{d.footer.trademark}</span>
   <nav aria-label="Footer">
+    <a href={url(lang, 'solutions')}>{d.nav.solutions}</a>
     <a href={url(lang, 'magazine')}>{d.magazine.label}</a>
     <a href={url(lang, 'press')}>{d.press.label}</a>
     <a href={url(lang, 'privacy')}>{d.footer.privacy}</a>

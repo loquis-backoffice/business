@@ -1,5 +1,6 @@
 import sharp from 'sharp';
 import { join } from 'node:path';
+import { SOLUTIONS } from '../../../data/solutions.mjs';
 import { getPress, getCases } from '../../../lib.mjs';
 
 // Immagini per le anteprime sui social e in chat: JPEG 1200 x 630, ricavate dalle immagini del sito
@@ -8,6 +9,8 @@ export function getStaticPaths() {
   const items = [
     ['home', '/img/hero-civita.webp'],
     ['magazine', '/img/magazine-osservatorio.webp'],
+    ['soluzioni', '/img/solutions/destinazioni.webp'],
+    ...SOLUTIONS.map((s) => ['soluzione-' + s.id, `/img/solutions/${s.image}.webp`]),
     ...getPress().filter((p) => p.image).map((p) => [p.slug, p.image]),
     ...getCases('it').map((c) => [c.slug, c.image]),
   ];

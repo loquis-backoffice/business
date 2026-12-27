@@ -3,6 +3,10 @@ import es from './i18n/es.json';
 import en from './i18n/en.json';
 import newsData from './data/news.json';
 import casesData from './data/cases.json';
+import solIt from './i18n/solutions/it.json';
+import solEs from './i18n/solutions/es.json';
+import solEn from './i18n/solutions/en.json';
+import { SOLUTIONS, SOLUTION_PROJECTS } from './data/solutions.mjs';
 import { url, CAT_COLORS, isPlaceholder } from './config.mjs';
 
 const DICT = { it, es, en };
@@ -57,3 +61,21 @@ export function getCases(lang) {
     href: url(lang, 'cases', c.slug), pending: (c.body[lang] || c.body.it).some(isPlaceholder),
   }));
 }
+
+// Soluzioni: dati comuni (data/solutions.mjs) più i testi della lingua (i18n/solutions).
+const SOL = { it: solIt, es: solEs, en: solEn };
+export const tSol = (lang) => SOL[lang] || solIt;
+export const solutionSlug = (id, lang) => SOLUTIONS.find((s) => s.id === id)?.slug?.[lang] || id;
+export function getSolutions(lang) {
+  const texts = tSol(lang);
+  return SOLUTIONS.map((s) => ({
+    ...s, ...texts.items[s.id], href: url(lang, 'solutions', solutionSlug(s.id, lang)),
+    projects: s.projects.map((k) => getSolutionProject(k, lang)),
+  }));
+}
+export function getSolutionProject(key, lang) {
+  const { press, case: cs, href, ...p } = SOLUTION_PROJECTS[key];
+  return { ...p, text: tSol(lang).projects[key], external: !!href, href: href || (press && url(lang, 'press', press)) || (cs && url(lang, 'cases', cs)) };
+}
+// Destinazione di una scheda della home: la pagina della soluzione o, per i servizi aggiuntivi, la loro voce nella panoramica.
+export const solutionCardHref = (id, lang) => (SOLUTIONS.some((s) => s.id === id) ? url(lang, 'solutions', solutionSlug(id, lang)) : `${url(lang, 'solutions')}#${id}`);

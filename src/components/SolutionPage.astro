@@ -1,0 +1,133 @@
+---
+import Comp from './Comp.astro';
+import SecHead from './SecHead.astro';
+import SolutionContact from './SolutionContact.astro';
+import { url } from '../config.mjs';
+import { tSol, getSolutions } from '../lib.mjs';
+import { STUDIO_URL, IMAGE_CREDITS } from '../data/solutions.mjs';
+const { lang, s } = Astro.props;
+const u = tSol(lang).ui;
+const next = Object.entries(s.next).map(([id, why]) => ({ ...getSolutions(lang).find((x) => x.id === id), why }));
+const credits = s.uses.items.map(([img]) => IMAGE_CREDITS[img]).filter(Boolean);
+const img = (n) => `/img/solutions/${n}.webp`;
+// Le sezioni si numerano da sole: quella dei progetti manca se la soluzione non ne ha.
+let n = 0;
+const num = () => String(++n).padStart(2, '0');
+---
+<section class="sp-hero">
+  <div class="sp-text">
+    <nav class="sp-crumbs caps" aria-label="Breadcrumb"><a href={url(lang, 'solutions')}>← {u.all}</a></nav>
+    <h1>{s.name}</h1>
+    <p class="sp-promise">{s.promise}</p>
+    <p class="lead">{s.lead}</p>
+    <div class="sp-cta"><a class="btn" href="#modulo">{u.talk} ↗</a><a class="caps sp-how" href="#come-funziona">{u.how} ↓</a></div>
+  </div>
+  <figure class:list={['sp-img', s.sharp && 'is-sharp']}>
+    <img src={img(s.image)} srcset={`${img(s.image + '-720')} 720w, ${img(s.image)} 1440w`} sizes="(max-width: 899px) 100vw, 58vw" alt="" width="1440" height="1080" fetchpriority="high">
+    <figcaption>{u.illustrative}</figcaption>
+  </figure>
+</section>
+<dl class="sp-facts">
+  <div><dt class="caps">{u.who}</dt><dd>{s.who}</dd></div>
+  <div><dt class="caps">{u.includes}</dt><dd><Comp lang={lang} comp={s.comp} /></dd></div>
+  <div><dt class="caps">{u.where}</dt><dd>{s.where}</dd></div>
+  <div><dt class="caps">{u.cost}</dt><dd>{s.cost}</dd></div>
+</dl>
+
+<section class="section light" id="in-pratica">
+  <SecHead num={num()} name={u.tabWhat} color="var(--green-d)" lang={lang} />
+  <h2 class="h-sec sp-h2">{s.what.h2}</h2>
+  <ul class="rows sp-rows">{s.what.items.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ul>
+</section>
+
+<section class="section solutions" id="come-funziona">
+  <SecHead num={num()} name={u.tabSteps} lang={lang} />
+  <h2 class="h-sec sp-h2">{s.steps.h2}</h2>
+  <ol class="route">
+    {s.steps.items.map(([c, h, p], i) => (
+      <li class={'route-' + c}>
+        <svg viewBox="0 0 48 60" aria-hidden="true"><path d="M24 2C11.8 2 2 11.7 2 23.7 2 39.5 24 58 24 58s22-18.5 22-34.3C46 11.7 36.2 2 24 2z"/><text x="24" y="31" text-anchor="middle">{i + 1}</text></svg>
+        <span class="caps">{u.comp[c]}</span>
+        <h3>{h}</h3>
+        <p>{p}</p>
+      </li>
+    ))}
+  </ol>
+</section>
+
+<section class="section light" id="esempi">
+  <SecHead num={num()} name={u.tabUses} color="var(--green-d)" lang={lang} />
+  <h2 class="h-sec sp-h2">{s.uses.h2}</h2>
+  <ul class="uses">
+    {s.uses.items.map(([im, h, p]) => (
+      <li><img src={img(im + '-720')} alt="" width="720" height="540" loading="lazy"><h3>{h}</h3><p>{p}</p></li>
+    ))}
+  </ul>
+  <p class="sp-note">{u.usesNote}{credits.map((c) => ` ${u.photo}: ${c}.`)}</p>
+  {s.partner && <a class="btn btn-line" style="margin-top:24px" href={s.partnerUrl} rel="noopener">{s.partner} ↗</a>}
+</section>
+
+<section class="section" id="costi">
+  <SecHead num={num()} name={u.tabCost} color="var(--green)" lang={lang} />
+  <h2 class="h-sec sp-h2">{s.price.h2}</h2>
+  <div class="prices">
+    {s.price.cards.map((c) => (
+      <article class="price">
+        <h3>{c.name}</h3>
+        <p class="price-n">{c.price}</p>
+        <p class="price-note">{c.note}</p>
+        <ul>{c.list.map((x) => <li>{x}</li>)}</ul>
+        {c.cta === 'contact' && <a class="btn" href="#modulo">{u.talk} ↗</a>}
+        {c.cta === 'studio' && <a class="btn btn-ghost" href={STUDIO_URL} rel="noopener">{c.ctaLabel} ↗</a>}
+      </article>
+    ))}
+  </div>
+  {s.price.after && <p class="price-after">{s.price.after}</p>}
+  {s.price.plans && (<Fragment>
+    <div class="table-wrap" tabindex="0" role="region" aria-label={s.price.plans.caption}>
+      <table class="table plans">
+        <caption>{s.price.plans.caption}</caption>
+        <thead><tr><td></td>{s.price.plans.cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+        <tbody>{s.price.plans.rows.map(([h, ...cells]) => <tr><th scope="row">{h}</th>{cells.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+      </table>
+    </div>
+    <p class="price-after">{s.price.plans.after}</p>
+  </Fragment>)}
+</section>
+
+{s.projects.length > 0 && (
+  <section class="section light" id="progetti">
+    <SecHead num={num()} name={u.tabProjects} color="var(--green-d)" lang={lang} />
+    <h2 class="h-sec sp-h2">{u.projectsH2}</h2>
+    <ul class:list={['sp-projects', s.square && 'is-square']}>
+      {s.projects.map((p) => {
+        const Tag = p.href ? 'a' : 'div';
+        return (
+          <li><Tag href={p.href || undefined} rel={p.external ? 'noopener' : undefined}>
+            <img src={p.image} alt="" width={s.square ? 600 : 800} height={s.square ? 600 : 450} loading="lazy">
+            <h3>{p.name}{p.href && <span class="accent-dark" aria-hidden="true"> {p.external ? '↗' : '→'}</span>}</h3><p>{p.text}</p>
+          </Tag></li>
+        );
+      })}
+    </ul>
+  </section>
+)}
+
+<section class:list={['section faq', !s.projects.length && 'rule']} id="faq">
+  <SecHead num={num()} name={u.tabFaq} color="var(--green)" lang={lang} />
+  <div class="split">
+    <h2 class="h-sec col-a">{u.faqH2}</h2>
+    <div class="col-b">{s.faq.map(([q, a]) => <details><summary><h3>{q}</h3></summary><p>{a}</p></details>)}</div>
+  </div>
+</section>
+
+<section class="section solutions" id="abbinamenti">
+  <SecHead num={num()} name={u.tabNext} lang={lang} />
+  <div class="sp-next">
+    {next.map((x) => (
+      <a class="sol-card" href={x.href}><h2>{x.name}<span aria-hidden="true">&nbsp;→</span></h2><p>{x.why}</p><Comp lang={lang} comp={x.comp} compact /></a>
+    ))}
+  </div>
+</section>
+
+<SolutionContact lang={lang} topic={s.name} num={num()} />

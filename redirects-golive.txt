@@ -1,8 +1,9 @@
 # Reindirizzamenti da attivare al passaggio su business.loquis.com.
 # Copiare questo file in public/_redirects (Netlify, Cloudflare Pages).
 # Copre tutti gli indirizzi della mappa del sito attuale letta il 27 dicembre 2026: ricontrollarla prima del passaggio.
-# Le soluzioni e i casi studio senza pagina propria portano alla sezione della home: se si creano
-# le pagine dedicate, aggiornare qui la destinazione.
+# Le pagine delle soluzioni conservano gli indirizzi del sito attuale: non serve reindirizzarle.
+# I casi studio senza pagina propria portano alla sezione della home: se si creano le pagine
+# dedicate, aggiornare qui la destinazione.
 # Su Netlify la prima regola ("/") richiede "301!" perché esiste già una pagina di rinvio.
 /                                                                           /it/                                                                        301
 /en/about/                                                                  /en/#chi-siamo                                                              301
@@ -23,13 +24,6 @@
 /en/contact/                                                                /en/#modulo                                                                 301
 /en/factory/                                                                /en/#produzione                                                             301
 /en/news/                                                                   /en/magazine/                                                               301
-/en/solutions/                                                              /en/#soluzioni                                                              301
-/en/solutions/branded-channel/                                              /en/#soluzioni                                                              301
-/en/solutions/genius-loquis/                                                /en/#soluzioni                                                              301
-/en/solutions/interactive-signage/                                          /en/#soluzioni                                                              301
-/en/solutions/licensing/                                                    /en/#soluzioni                                                              301
-/en/solutions/local-advertising/                                            /en/#soluzioni                                                              301
-/en/solutions/podcast-tour/                                                 /en/#soluzioni                                                              301
 /es/agency/                                                                 /es/#promozione                                                             301
 /es/case-study/camminando-nel-cratere/                                      /es/#progetti                                                               301
 /es/case-study/classic-challenge/                                           /es/#progetti                                                               301
@@ -48,13 +42,6 @@
 /es/factory/                                                                /es/#produzione                                                             301
 /es/noticias/                                                               /es/magazine/                                                               301
 /es/quienes-somos/                                                          /es/#chi-siamo                                                              301
-/es/soluciones/                                                             /es/#soluzioni                                                              301
-/es/soluciones/branded-channel/                                             /es/#soluzioni                                                              301
-/es/soluciones/genius-loquis/                                               /es/#soluzioni                                                              301
-/es/soluciones/licensing/                                                   /es/#soluzioni                                                              301
-/es/soluciones/local-advertising/                                           /es/#soluzioni                                                              301
-/es/soluciones/podcast-tour/                                                /es/#soluzioni                                                              301
-/es/soluciones/senalizacion-interactiva/                                    /es/#soluzioni                                                              301
 /it/agency/                                                                 /it/#promozione                                                             301
 /it/case-study/Autogrill-Stories/                                           /it/#progetti                                                               301
 /it/case-study/Enjoy-Barocco-visit-Fondazione-Zipelli/                      /it/rassegna-stampa/enjoy-barocco/                                          301
@@ -101,13 +88,6 @@
 /it/news/terre-di-fasano/                                                   /it/rassegna-stampa/terre-di-fasano/                                        301
 /it/news/tra-i-castelli-della-boemia-e-moravia/                             /it/rassegna-stampa/tra-i-castelli-della-boemia-e-moravia/                  301
 /it/news/visit-terre-dei-miti-e-della-bellezza/                             /it/rassegna-stampa/visit-terre-dei-miti-e-della-bellezza/                  301
-/it/soluzioni/                                                              /it/#soluzioni                                                              301
-/it/soluzioni/branded-channel/                                              /it/#soluzioni                                                              301
-/it/soluzioni/genius-loquis/                                                /it/#soluzioni                                                              301
-/it/soluzioni/licensing/                                                    /it/#soluzioni                                                              301
-/it/soluzioni/local-advertising/                                            /it/#soluzioni                                                              301
-/it/soluzioni/podcast-tour/                                                 /it/#soluzioni                                                              301
-/it/soluzioni/segnaletica-interattiva/                                      /it/#soluzioni                                                              301
 /it/case-study/                                                             /it/#progetti                                                               301
 /es/case-study/                                                             /es/#progetti                                                               301
 /en/case-study/                                                             /en/#progetti                                                               301

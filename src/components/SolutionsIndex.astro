@@ -1,0 +1,64 @@
+---
+import Comp from './Comp.astro';
+import SecHead from './SecHead.astro';
+import SolutionContact from './SolutionContact.astro';
+import { url } from '../config.mjs';
+import { t, tSol, getSolutions, getSolutionProject } from '../lib.mjs';
+const { lang } = Astro.props;
+const d = t(lang);
+const { ui: u, index: x } = tSol(lang);
+const list = getSolutions(lang);
+---
+<section class="section sx-head">
+  <SecHead num="01" name={d.sol.label} side={d.sol.side} color="var(--green)" lang={lang} />
+  <div class="sx-intro"><h1 set:html={x.h1}></h1><p class="lead">{x.lead}</p></div>
+</section>
+
+<section class="section light" id="scegli">
+  <h2 class="h-sec sp-h2" style="margin-top:24px">{x.cardsH2}</h2>
+  <div class="sx-grid">
+    {list.map((s) => (
+      <a class="sx-card" href={s.href}>
+        <img src={`/img/solutions/${s.image}-720.webp`} alt="" width="720" height="540" loading="lazy">
+        <span class="sx-body">
+          <span class="caps kicker">{s.name}</span>
+          <h3>{s.goal}</h3>
+          <p>{s.promise}</p>
+          <span class="sx-who">{s.who}</span>
+          <span class="sx-cost">{s.cost}</span>
+          <span class="caps sx-more">{u.discover} {s.name} →</span>
+        </span>
+      </a>
+    ))}
+  </div>
+  <p class="sp-note">{u.usesNote}</p>
+</section>
+
+<section class="section solutions" id="confronto">
+  <SecHead num="02" name={x.compareLabel} lang={lang} />
+  <h2 class="h-sec sp-h2" style="margin-bottom:16px">{x.compareH2}</h2>
+  <p class="lead" style="max-width:760px;margin-bottom:40px" set:html={x.compareP}></p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label={x.compareH2}>
+    <table class="table compare">
+      <thead><tr><th scope="col">{x.colName}</th><th scope="col">{u.who}</th><th scope="col">{u.includes}</th><th scope="col">{u.where}</th><th scope="col">{u.cost}</th></tr></thead>
+      <tbody>{list.map((s) => (
+        <tr><th scope="row"><a href={s.href}>{s.name}</a></th><td data-l={u.who}>{s.who}</td><td data-l={u.includes}><Comp lang={lang} comp={s.comp} compact /></td><td data-l={u.where}>{s.where}</td><td data-l={u.cost}>{s.cost}</td></tr>
+      ))}</tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section" id="servizi">
+  <SecHead num="03" name={x.extraLabel} color="var(--green)" lang={lang} />
+  <div class="split">
+    <div class="col-a"><h2 class="h-sec">{x.extraH2}</h2><p class="lead">{x.extraP}</p></div>
+    <ul class="rows col-b sx-extra">
+      {x.extra.map((e) => {
+        const link = e.link && getSolutionProject(e.link, lang).href;
+        return <li id={e.id}><span class="caps">{e.for}</span><h3>{e.name}</h3><p>{e.text}</p>{link && <p><a href={link}>{e.example} →</a></p>}</li>;
+      })}
+    </ul>
+  </div>
+</section>
+
+<SolutionContact lang={lang} num="04" h2={x.helpH2} p={x.helpP} />
