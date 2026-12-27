@@ -12,7 +12,8 @@ news.forEach((n, i) => {
   if (!n.id || ids.has(n.id)) errors.push(`${where}: id mancante o duplicato`);
   ids.add(n.id);
   if (n.date !== null && !/^\d{4}-\d{2}-\d{2}$/.test(n.date || '')) errors.push(`${where}: data non valida (AAAA-MM-GG oppure null)`);
-  if (!cats.includes(n.category)) errors.push(`${where}: categoria non valida (${cats.join(', ')})`);
+  const topics = Array.isArray(n.categories) ? n.categories : [];
+  if (!topics.length || new Set(topics).size !== topics.length || !topics.every((c) => cats.includes(c))) errors.push(`${where}: categories deve elencare uno o più temi, senza ripetizioni, tra ${cats.join(', ')}`);
   if (!/^https:\/\//.test(n.url || '')) errors.push(`${where}: url non valido`);
   if (urls.has(n.url)) errors.push(`${where}: url già presente`);
   urls.add(n.url);

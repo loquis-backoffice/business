@@ -134,7 +134,7 @@ if (kind === 'magazine') {
           const words = norm(q.value).split(/\s+/).filter(Boolean);
           let n = 0;
           rows.forEach((r) => {
-            const ok = (!cat || r.dataset.cat === cat) && words.every((w) => norm(r.dataset.text || '').includes(w));
+            const ok = (!cat || (r.dataset.cats || '').split(' ').includes(cat)) && words.every((w) => norm(r.dataset.text || '').includes(w));
             r.hidden = !ok; if (ok) n++;
           });
           count.textContent = n + ' ' + (n === 1 ? count.dataset.one : count.dataset.many);

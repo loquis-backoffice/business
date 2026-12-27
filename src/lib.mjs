@@ -30,16 +30,16 @@ const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } 
 export function getNews(lang) {
   const d = t(lang);
   const external = newsData.map((n) => ({
-    id: n.id, date: n.date, source: n.source, category: n.category, internal: false,
+    id: n.id, date: n.date, source: n.source, categories: n.categories, internal: false,
     href: n.url, title: n.title[lang] || n.title.it, summary: n.summary[lang] || n.summary.it,
     cta: `${d.obs.readOn} ${n.source.split(' · ')[0]} ↗`,
   }));
   const internal = getPress().map((p) => ({
-    id: 'press-' + p.slug, date: p.date, source: p.source, category: 'loquis', internal: true,
+    id: 'press-' + p.slug, date: p.date, source: p.source, categories: ['loquis', ...(p.categories || [])], internal: true,
     href: url(lang, 'press', p.slug), title: p.title, summary: p.summary, cta: `${d.obs.readPress} →`,
   }));
   return [...external, ...internal]
-    .map((n) => ({ ...n, color: CAT_COLORS[n.category] || '#006d32', cat: d.obs.cat[n.category] || n.category, dateLabel: n.date ? formatDate(n.date, lang) : d.obs.featured, host: host(n.href) }))
+    .map((n) => ({ ...n, color: CAT_COLORS[n.categories[0]] || '#006d32', topics: n.categories.map((c) => ({ id: c, label: d.obs.cat[c] || c, color: CAT_COLORS[c] || '#006d32' })), dateLabel: n.date ? formatDate(n.date, lang) : d.obs.featured, host: host(n.href) }))
     .sort((a, b) => (a.date === b.date ? 0 : (b.date || '') > (a.date || '') ? 1 : -1));
 }
 

@@ -39,18 +39,18 @@ Le notizie che parlano di Loquis (uscite stampa) non vanno in `news.json`: segna
   "id": "AAAA-MM-GG-parole-chiave",
   "date": "AAAA-MM-GG",
   "source": "Nome della testata",
-  "category": "podcast | turismo | cultura",
+  "categories": ["turismo", "cultura"],
   "url": "https://indirizzo-dell-articolo-originale",
   "title": { "it": "…", "es": "…", "en": "…" },
   "summary": { "it": "…", "es": "…", "en": "…" }
 }
 ```
 
-Temi (`category`), uno solo per notizia, quello prevalente:
+Temi (`categories`), uno o più per notizia, dal più importante (il primo dà il colore alla notizia); aggiungi un tema solo se la notizia ne parla davvero:
 - `podcast`: podcast, audioguide, mappe sonore e altri racconti audio dei luoghi;
 - `turismo`: destinazioni, itinerari, flussi, dati e rapporti sul turismo, campagne;
 - `cultura`: musei, borghi, biblioteche, patrimonio, artigianato, architettura e spazi culturali;
-- i bandi vanno in `turismo` o `cultura` secondo a chi si rivolgono;
+- i bandi vanno in `turismo`, `cultura` o entrambi secondo a chi si rivolgono;
 - il tema `loquis` non si usa in questo file: il sito lo assegna da solo alle uscite stampa di `src/press/`.
 
 Regole di scrittura:
