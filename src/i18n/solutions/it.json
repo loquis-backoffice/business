@@ -202,7 +202,7 @@
       "description": "Messaggi audio e notifiche che raggiungono chi si trova vicino alla tua attività o al tuo evento, grazie al GPS. 500 € per 3.000 ascolti.",
       "promise": "Il tuo messaggio, a chi è già nei dintorni.",
       "lead": "Registriamo un breve messaggio audio e lo facciamo arrivare a chi usa Loquis nella zona che scegli. È un invito a pochi passi, mentre la persona sta già esplorando.",
-      "who": "Attività locali, destinazioni, eventi, mobilità, brand",
+      "who": "Attività locali, esperienze turistiche, operatori della mobilità",
       "where": "App Loquis, con GPS e notifiche",
       "cost": "500 € per 3.000 ascolti",
       "what": { "h2": "La pubblicità giusta, nel posto giusto.", "items": [
@@ -217,10 +217,26 @@
         ["r", "Risultati", "Seguiamo gli ascolti e ti restituiamo i dati concordati."]
       ] },
       "uses": { "h2": "Tre situazioni in cui funziona.", "items": [
-        ["pmi", "Un’attività locale", "Chi passeggia nel quartiere scopre la bottega, il ristorante o la cantina a pochi passi."],
-        ["destinazioni", "Una destinazione o un evento", "Una mostra, una festa o un itinerario si presentano a chi è già in città."],
-        ["mobilita", "Un operatore della mobilità", "Il viaggio diventa l’occasione per far conoscere un servizio o un luogo lungo il percorso."]
+        ["pmi", "Un’attività locale", "Chi è in zona scopre la cantina o la bottega artigiana a pochi passi, e un buon motivo per entrare."],
+        ["musei", "Un’esperienza turistica", "Un museo o un’attività si presentano a chi è già nei dintorni e sta decidendo che cosa fare."],
+        ["mobilita", "Un operatore della mobilità", "Biglietti e itinerari arrivano a chi sta scegliendo come muoversi o è già in viaggio."]
       ] },
+      "case": {
+        "name": "Il Trenino Verde delle Alpi",
+        "client": "BLS, ferrovia svizzera",
+        "text": "BLS ha un canale podcast su Loquis e lo ha promosso con i messaggi audio. Poi ha lanciato un’offerta riservata agli ascoltatori: il 15% di sconto sul biglietto giornaliero.",
+        "big": "72",
+        "bigText": "acquisti in 4 settimane, con 484 ascolti del messaggio",
+        "caption": "I due messaggi della campagna",
+        "cols": ["Ascolti", "Clic", "Acquisti"],
+        "rows": [
+          ["Ascolta il canale, 10 mesi", "25.000", "737 (3%)", "–"],
+          ["Biglietto scontato del 15%, 4 settimane", "484", "36 (7,4%)", "72"]
+        ],
+        "note": "Dati Loquis. Il secondo messaggio era rivolto a chi si trovava in zona o ascoltava già il canale.",
+        "link": "Ascolta il canale",
+        "alt": "Locandina del Trenino Verde delle Alpi: il treno BLS tra i prati e le montagne"
+      },
       "price": { "h2": "Sai prima quanto spendi.", "cards": [
         { "name": "Campagna di prossimità", "price": "500 €", "note": "Per 3.000 ascolti", "list": ["Definizione della zona e del pubblico", "Scrittura e registrazione del messaggio", "Attivazione nell’app Loquis", "Per zone ampie o più messaggi facciamo un preventivo"], "cta": "contact" }
       ] },
@@ -295,6 +311,16 @@
     "montemartini": "Una mappa di Roma con racconti audio per gli ospiti dell’hotel.",
     "mhg": "Audioguide multilingue della Costa degli Dei per gli ospiti degli hotel del gruppo.",
     "italia": "Audio e video sulle regioni italiane, integrati nell’app italia.it.",
-    "moovit": "Le storie della città nell’app di chi si sposta, con notifiche e una sezione dedicata."
+    "moovit": "Le storie della città nell’app di chi si sposta, con notifiche e una sezione dedicata.",
+    "reggio": "I QR sui luoghi della città aprono i podcast del Comune, in italiano e in inglese.",
+    "barocco-qr": "I QR sui luoghi del Barocco portano ai podcast del canale Enjoy Barocco, da Ragusa a Modica, Scicli e Ispica.",
+    "villasimius": "Una plancia con la mappa del territorio, trenta luoghi da scoprire e un QR per ascoltarne le storie.",
+    "gnamc-totem": "In sala, un totem invita all’ascolto: si inquadra il QR e parte il podcast tour «Guarda oltre».",
+    "frecciarossa": "I podcast turistici di Loquis su FrecciaPlay, il portale di intrattenimento a bordo dei Frecciarossa."
+  },
+  "projectAlts": {
+    "villasimius": "Plancia del Comune di Villasimius con mappa, legenda dei luoghi e QR",
+    "gnamc-totem": "Totem «Guarda oltre, podcast tour» con QR in una sala della GNAMC",
+    "frecciarossa": "Uno smartphone a bordo treno con la sezione Podcast turistici del portale Frecce"
   }
 }

@@ -216,7 +216,25 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .sp-projects > li > * { display: flex; flex-direction: column; gap: 8px; color: var(--ink); text-decoration: none; }
 .sp-projects img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #cdd5c8; margin-bottom: 6px; }
 .sp-projects.is-square img { aspect-ratio: 1 / 1; }
-@media (min-width: 900px) { .sp-projects.is-square { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 900px) { .sp-projects.is-square, .sp-projects:has(> li:nth-child(6)) { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 700px) { .sp-projects.is-wide { grid-template-columns: 1fr 1fr; gap: 48px 32px; } }
+.sp-projects.is-wide:not(.is-square) > li { max-width: none; }
+.sp-case { display: grid; gap: 28px clamp(28px, 5vw, 72px); }
+.sp-case > * { min-width: 0; }
+@media (min-width: 900px) { .sp-case { grid-template-columns: 5fr 7fr; align-items: center; } }
+.sp-case img { display: block; width: 100%; height: auto; max-width: 620px; }
+.sp-case h3 { font-size: clamp(28px, 3vw, 38px); line-height: 1.1; margin: 8px 0 14px; }
+.sp-case-n { display: flex; align-items: center; gap: 18px; margin: 24px 0; }
+.sp-case-n b { font-family: var(--display); font-weight: 600; font-size: clamp(64px, 7vw, 96px); line-height: 0.9; color: var(--green-d); }
+.sp-case-n span { font-size: 18px; line-height: 1.35; max-width: 16em; }
+.sp-case-t { overflow-x: auto; }
+.sp-case table { width: 100%; border-collapse: collapse; font-size: 15px; text-align: left; }
+.sp-case caption { text-align: left; font-weight: 500; padding-bottom: 8px; }
+.sp-case th, .sp-case td { border-bottom: 1px solid #cdd5c8; padding: 10px 14px 10px 0; vertical-align: top; }
+.sp-case tbody th { font-weight: 400; min-width: 9em; }
+.sp-case tbody td { white-space: nowrap; }
+.sp-case thead th { font-size: 13px; font-weight: 500; }
+.sp-case-note { font-size: 14px; color: #3f4a3f; margin: 12px 0 20px; }
 .sp-projects h3 { font-size: 23px; line-height: 1.15; }
 .sp-projects p { font-size: 15px; color: #3f4a3f; }
 .sp-projects:not(.is-square) > li { max-width: 620px; }

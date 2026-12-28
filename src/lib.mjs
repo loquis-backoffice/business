@@ -76,7 +76,7 @@ export function getSolutions(lang) {
 }
 export function getSolutionProject(key, lang) {
   const { press, case: cs, href, ...p } = SOLUTION_PROJECTS[key];
-  return { ...p, text: tSol(lang).projects[key], external: !!href, href: href || (press && url(lang, 'press', press)) || (cs && url(lang, 'cases', cs)) };
+  return { ...p, text: tSol(lang).projects[key], alt: tSol(lang).projectAlts[key] || '', external: !!href, href: href || (press && url(lang, 'press', press)) || (cs && url(lang, 'cases', cs)) };
 }
 // Destinazione di una scheda della home: la pagina della soluzione o, per i servizi aggiuntivi, la loro voce nella panoramica.
 export const solutionCardHref = (id, lang) => (SOLUTIONS.some((s) => s.id === id) ? url(lang, 'solutions', solutionSlug(id, lang)) : `${url(lang, 'solutions')}#${id}`);

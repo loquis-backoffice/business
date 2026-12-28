@@ -1,0 +1,22 @@
+---
+// Un progetto raccontato con i suoi risultati: immagine, cifra principale e tabella dei messaggi.
+const { c, image, href } = Astro.props;
+---
+<article class="sp-case">
+  <img src={image} alt={c.alt} width="720" height="720" loading="lazy">
+  <div>
+    <p class="caps">{c.client}</p>
+    <h3>{c.name}</h3>
+    <p>{c.text}</p>
+    <p class="sp-case-n"><b>{c.big}</b> <span>{c.bigText}</span></p>
+    <div class="sp-case-t" tabindex="0" role="region" aria-label={c.caption}>
+      <table>
+        <caption>{c.caption}</caption>
+        <thead><tr><td></td>{c.cols.map((x) => <th scope="col">{x}</th>)}</tr></thead>
+        <tbody>{c.rows.map(([h, ...cells]) => <tr><th scope="row">{h}</th>{cells.map((x) => <td>{x}</td>)}</tr>)}</tbody>
+      </table>
+    </div>
+    <p class="sp-case-note">{c.note}</p>
+    <a class="btn btn-line" href={href} rel="noopener">{c.link} ↗</a>
+  </div>
+</article>

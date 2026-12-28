@@ -3,6 +3,7 @@ import Comp from './Comp.astro';
 import Cost from './Cost.astro';
 import PriceBreakdown from './PriceBreakdown.astro';
 import PromoEnd from './PromoEnd.astro';
+import SolutionCase from './SolutionCase.astro';
 import SecHead from './SecHead.astro';
 import SolutionContact from './SolutionContact.astro';
 import { url } from '../config.mjs';
@@ -112,25 +113,26 @@ const num = () => String(++n).padStart(2, '0');
   </Fragment>)}
 </section>
 
-{s.projects.length > 0 && (
+{(s.projects.length > 0 || s.case) && (
   <section class="section light" id="progetti">
     <SecHead num={num()} name={u.tabProjects} color="var(--green-d)" lang={lang} />
     <h2 class="h-sec sp-h2">{u.projectsH2}</h2>
-    <ul class:list={['sp-projects', s.square && 'is-square']}>
+    {s.case && <SolutionCase c={s.case} image={s.caseImage} href={s.caseUrl} />}
+    {s.projects.length > 0 && <ul class:list={['sp-projects', s.square && 'is-square', s.wide && 'is-wide']}>
       {s.projects.map((p) => {
         const Tag = p.href ? 'a' : 'div';
         return (
           <li><Tag href={p.href || undefined} rel={p.external ? 'noopener' : undefined}>
-            <img src={p.image} alt="" width={s.square ? 600 : 800} height={s.square ? 600 : 450} loading="lazy">
+            <img src={p.image} alt={p.alt} width={s.square ? 600 : 800} height={s.square ? 600 : 450} loading="lazy">
             <h3>{p.name}{p.href && <span class="accent-dark" aria-hidden="true"> {p.external ? '↗' : '→'}</span>}</h3><p>{p.text}</p>
           </Tag></li>
         );
       })}
-    </ul>
+    </ul>}
   </section>
 )}
 
-<section class:list={['section faq', !s.projects.length && 'rule']} id="faq">
+<section class:list={['section faq', !s.projects.length && !s.case && 'rule']} id="faq">
   <SecHead num={num()} name={u.tabFaq} color="var(--green)" lang={lang} />
   <div class="split">
     <h2 class="h-sec col-a">{u.faqH2}</h2>

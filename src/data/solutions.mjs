@@ -3,6 +3,7 @@
 // sharp: l'immagine di testata resta intera a sinistra (senza dissolvenza sul cartello).
 // promoUntil: fino a quando vale il prezzo in promozione (voce "promo" dei testi). Dopo torna da solo il listino.
 // buyUrl: pagina di acquisto; se c'è, sostituisce "Parliamone" nei pulsanti della soluzione.
+// wide: progetti su due colonne, con immagini grandi. caseImage/caseUrl: progetto con i risultati (testi e dati in "case").
 // L'ordine è quello delle schede; "slug" conserva gli indirizzi del sito business.loquis.com precedente.
 export const SOLUTIONS = [
   { id: 'mappe-sonore', comp: { p: 1, d: 1, r: 1 }, image: 'destinazioni', projects: ['cratere', 'barocco', 'fasano', 'autogrill'],
@@ -10,10 +11,11 @@ export const SOLUTIONS = [
   { id: 'genius-loquis', comp: { p: 1, d: 1, r: 2 }, image: 'pmi', promoUntil: '2026-12-31T23:59:59+01:00', buyUrl: 'https://genius.loquis.com/payments/',
     projects: ['pepe', 'plage', 'rosemary', 'prisco', 'mola', 'gnamc-genius'], square: true },
   { id: 'podcast-tour', comp: { p: 1, d: 1 }, image: 'musei', projects: ['gnamc', 'ostia', 'navi', 'changes'] },
-  { id: 'segnaletica-interattiva', comp: { p: 2, d: 1, r: 1 }, image: 'segnaletica', sharp: true, projects: [], partnerUrl: 'https://www.apogeosrl.com/loquis/',
+  { id: 'segnaletica-interattiva', comp: { p: 2, d: 1, r: 1 }, image: 'segnaletica', sharp: true, wide: true, projects: ['reggio', 'barocco-qr', 'villasimius', 'gnamc-totem'], partnerUrl: 'https://www.apogeosrl.com/loquis/',
     slug: { it: 'segnaletica-interattiva', es: 'senalizacion-interactiva', en: 'interactive-signage' } },
-  { id: 'local-advertising', comp: { p: 1, r: 1 }, image: 'notifica', projects: [] },
-  { id: 'licensing', comp: { d: 1 }, image: 'mobilita', projects: ['portale', 'sardegna', 'mhg', 'montemartini', 'moovit'] },
+  { id: 'local-advertising', comp: { p: 1, r: 1 }, image: 'notifica', projects: [],
+    caseImage: '/img/solutions/pj-trenino-verde.webp', caseUrl: 'https://www.loquis.com/it/channel/121174/Il+Trenino+Verde+delle+Alpi' },
+  { id: 'licensing', comp: { d: 1 }, image: 'mobilita', projects: ['portale', 'sardegna', 'frecciarossa', 'mhg', 'montemartini', 'moovit'] },
 ];
 
 export const STUDIO_URL = 'https://studio.loquis.com/';
@@ -39,6 +41,11 @@ export const SOLUTION_PROJECTS = {
   italia: { name: 'Italia.it Videopodcast', image: '/img/italia-it-videopodcast.jpg', case: 'italia-it-videopodcast' },
   portale: { name: 'Portale Italia.it', image: '/img/solutions/pj-portale.webp', href: 'https://www.italia.it/it/italia/archivio-podcast' },
   sardegna: { name: 'Regione Sardegna', image: '/img/solutions/pj-sardegna.webp', href: 'https://www.loquis.com/it/channel/387727/La+rete+dei+Borghi+caratteristici+della+Sardegna' },
+  reggio: { name: 'Comune di Reggio Emilia', image: '/img/solutions/pj-reggio.webp', href: 'https://www.loquis.com/it/channel/142410/Reggio+Emilia+Storia+Arte+e+Cultura' },
+  'barocco-qr': { name: 'GAL Terra Barocca', image: '/img/press/enjoy-barocco.webp', href: 'https://www.loquis.com/it/channel/410805/Enjoy+Barocco+esplorando+il+sud+est+della+Sicilia' },
+  villasimius: { name: 'Comune di Villasimius', image: '/img/solutions/pj-plancia-villasimius.webp', href: 'https://www.loquis.com/it/channel/137490/Villasimius+tra+terra+e+mare' },
+  'gnamc-totem': { name: 'GNAMC – Guarda oltre', image: '/img/solutions/pj-totem-gnamc.webp', href: 'https://www.loquis.com/it/channel/619650/GNAMC+Guarda+oltre' },
+  frecciarossa: { name: 'Frecciarossa', image: '/img/solutions/pj-frecciarossa.webp', href: 'https://www.trenitalia.com/it/frecciarossa/servizi-frecciarossa/podcast-turistici-loquis.html' },
   moovit: { name: 'Moovit × Loquis', image: '/img/solutions/pj-moovit.webp', press: 'moovit-ti-porta-a-destinazione-loquis-ti-racconta-la-citta' },
 };
 
