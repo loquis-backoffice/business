@@ -299,6 +299,9 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .form .check { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; color: var(--muted); }
 .form .check input { width: 20px; height: 20px; margin: 1px 0 0; flex: 0 0 auto; accent-color: var(--green); }
 .form .btn { justify-self: start; }
+/* Modulo Pipedrive: ha testi scuri su fondo trasparente, quindi gli serve un riquadro chiaro. */
+.pipedriveWebForms { background: #f4f5f1; padding: clamp(16px, 3vw, 32px); min-height: 700px; }
+.pipedriveWebForms iframe { display: block; max-width: 100%; }
 
 /* Loghi istituzionali e piè di pagina */
 .inst { background: #fff; color: var(--ink); padding: 16px var(--pad); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; font-size: 11px; line-height: 1.3; }
