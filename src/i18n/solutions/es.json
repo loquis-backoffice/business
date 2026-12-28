@@ -256,7 +256,7 @@
       "lead": "El catálogo de Loquis ya está listo: contenidos de audio vinculados a los lugares, para integrar en tu web o en tu app. Tus usuarios los escuchan sin salir de tu servicio.",
       "who": "Portales turísticos, turoperadores, hoteles, agencias de viajes, editores, movilidad",
       "where": "En tu web, en tu app, desde un QR en el hotel",
-      "cost": "Paquete hotel desde 80 € al mes. Soluciones a medida con presupuesto",
+      "cost": "Hotel audio map a 80 € al mes. Integraciones y marca blanca con presupuesto",
       "what": { "h2": "Contenidos listos, integración a medida.", "items": [
         ["Un catálogo por lugares", "Seleccionamos las historias según los territorios y los idiomas que necesitas."],
         ["La tecnología adecuada para ti", "Un widget para pegar en una página, API y SDK para una app, o una versión de marca blanca con tu logotipo."],
@@ -274,14 +274,13 @@
         ["hotel", "Hoteles y resorts", "Un QR en recepción abre los relatos de los alrededores: los huéspedes exploran por su cuenta."],
         ["mobilita", "Movilidad y aerolíneas", "El tiempo de viaje se convierte en tiempo para descubrir el destino."]
       ] },
-      "price": { "h2": "Un paquete para hoteles o una solución a medida.", "cards": [
-        { "name": "Paquete hotel", "price": "Desde 80 € al mes", "note": "Para hoteles, resorts y B&B", "list": ["Mapa y relatos de los alrededores ya disponibles en Loquis", "Acceso con QR en el establecimiento o con enlace", "Antes de activarlo comprobamos la cobertura de tu zona"], "cta": "contact" },
-        { "name": "Widget", "price": "Con presupuesto", "note": "A medida, para webs", "list": ["Un reproductor para pegar en las páginas", "La forma más sencilla de empezar"], "cta": "contact" },
-        { "name": "API y SDK", "price": "Con presupuesto", "note": "A medida, para apps y plataformas", "list": ["Contenidos y ubicación dentro de tu experiencia", "Integración a cargo de tus desarrolladores, con nuestro apoyo"], "cta": "contact" },
-        { "name": "Marca blanca", "price": "Con presupuesto", "note": "A medida, con tu marca", "list": ["La experiencia Loquis con tu identidad", "Funciones y contenidos definidos juntos"], "cta": "contact" }
+      "price": { "h2": "Tres paquetes entre los que elegir.", "cards": [
+        { "name": "Hotel audio map", "price": "80 € al mes", "note": "Para hoteles, resorts y B&B", "list": ["Mapa interactivo", "Hasta 50 podcasts en los alrededores del establecimiento", "Multilingüe"], "cta": "contact" },
+        { "name": "Integraciones a medida", "price": "Con presupuesto", "note": "Para webs, apps y plataformas", "list": ["Widget para pegar en las páginas", "API y SDK para las apps", "Acompañamos a tus desarrolladores"], "cta": "contact" },
+        { "name": "Marca blanca móvil y web", "price": "Con presupuesto", "note": "Con tu marca", "list": ["App móvil y versión web con tu identidad", "Funciones y contenidos definidos juntos"], "cta": "contact" }
       ] },
       "faq": [
-        ["Mi hotel tiene necesidades especiales: ¿puedo tener una solución a medida?", "Sí. Además del paquete desde 80 € al mes, preparamos a petición soluciones personalizadas, por ejemplo para un grupo con varios establecimientos."],
+        ["Mi hotel tiene necesidades especiales: ¿puedo tener una solución a medida?", "Sí. Además de Hotel audio map, a 80 € al mes, preparamos a petición soluciones personalizadas, por ejemplo para un grupo con varios establecimientos."],
         ["¿Qué integración me conviene?", "Para una web suele bastar un widget. Para una app o una plataforma se usan API y SDK. Lo comprobamos juntos en tu caso."],
         ["¿Cómo sé si el catálogo cubre mis destinos?", "Envíanos la lista de lugares e idiomas: la comparamos con los contenidos disponibles antes de hacerte una propuesta."],
         ["¿Puedo tener contenidos producidos a medida?", "Sí. Si faltan historias para un destino, puede producirlas Loquis Factory, con un presupuesto aparte."],
@@ -316,10 +315,15 @@
     "barocco-qr": "Los QR en los lugares del Barroco llevan a los podcasts del canal Enjoy Barocco, de Ragusa a Modica, Scicli e Ispica.",
     "villasimius": "Un panel con el mapa del territorio, treinta lugares por descubrir y un QR para escuchar sus historias.",
     "sardara": "Un tótem con la lista de lugares, el mapa del pueblo y un QR para escuchar sus historias.",
+    "pomini": "La casa museo de Castellanza y la donación de Ottorino Luciano, para escuchar en el lugar.",
+    "castellanza": "En Villa Pomini, un panel con el plano, la lista de episodios y un QR para escucharlos.",
     "gnamc-totem": "En la sala, un tótem invita a escuchar: se escanea el QR y empieza el podcast tour «Guarda oltre».",
-    "frecciarossa": "Más de 100 podcasts turísticos de Loquis en FrecciaPlay, el portal de entretenimiento a bordo de los Frecciarossa."
+    "frecciarossa": "Más de 1.000 historias de Loquis en FrecciaPlay, el portal de entretenimiento a bordo de los Frecciarossa."
   },
   "projectAlts": {
+    "pomini": "Panel de Villa Pomini en Castellanza con plano, episodios y QR",
+    "castellanza": "Panel de Villa Pomini en Castellanza con plano, episodios y QR",
+    "gnamc": "Tótem «Guarda oltre, podcast tour» junto a la escalera de la GNAMC",
     "sardara": "Tótem del Ayuntamiento de Sardara con lista de lugares, mapa y QR",
     "reggio": "En Reggio Emilia, un panel con el mapa de la ciudad y el atril de la Basílica de San Próspero",
     "villasimius": "El panel del Ayuntamiento de Villasimius en una valla, con mapa, leyenda de lugares y QR",
