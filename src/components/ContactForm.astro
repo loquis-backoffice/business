@@ -4,10 +4,11 @@ import { t } from '../lib.mjs';
 // topic: nome della soluzione, aggiunto all'oggetto della richiesta.
 const { lang, topic } = Astro.props;
 const c = t(lang).contact;
+const pipedriveForm = SITE.pipedriveForms[lang];
 const privacy = c.privacy.replace('{privacy}', url(lang, 'privacy'));
 ---
-{SITE.pipedriveFormUrl ? (
-  <div class="pipedriveWebForms" data-pd-webforms={SITE.pipedriveFormUrl}>
+{pipedriveForm ? (
+  <div class="pipedriveWebForms" data-pd-webforms={pipedriveForm}>
     <script is:inline src="https://webforms.pipedrive.com/f/loader"></script>
   </div>
 ) : (

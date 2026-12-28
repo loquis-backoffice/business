@@ -26,10 +26,15 @@ export const SITE = {
     linkedin: 'https://www.linkedin.com/company/loquisproject',
   },
   consumerSite: 'https://www.loquis.com/',
-  // Modulo contatti Pipedrive: incollare l'indirizzo del Web Form
-  // (es. https://webforms.pipedrive.com/f/xxxxxxxx). Finché è vuoto, il sito mostra
-  // un modulo di riserva che apre una email precompilata verso business@loquis.com.
-  pipedriveFormUrl: process.env.PIPEDRIVE_FORM_URL || '',
+  // Moduli contatti Pipedrive (Web Forms), uno per lingua (quelli con "New" nel nome).
+  // Campi, colori e carattere si modificano in Pipedrive.
+  // Se una lingua resta vuota, il sito mostra un modulo di riserva che apre una email
+  // precompilata verso business@loquis.com.
+  pipedriveForms: {
+    it: 'https://webforms.pipedrive.com/f/6GUv4F8zfgWoBI1z2itOg5czb4z0W9dmg57HQm8xlqq70kN7KqEoGufQBuJjhp9I9J',
+    es: 'https://webforms.pipedrive.com/f/6GSiGRnhWb2Q1bsSZtBxvas7xeL5T39ym8xqrM4jnhVKl26v8yRkSVZN5MGlY1JtLR',
+    en: 'https://webforms.pipedrive.com/f/6FBdqu46hd4WcPb0ZkhzGtzaMp6teNCGZOFSTbkxrfO1dtSLrs3FfUXqKBkWQR5CMj',
+  },
   // Audio per lingua. Le sezioni senza file non mostrano il pulsante di ascolto.
   audio: {
     it: {

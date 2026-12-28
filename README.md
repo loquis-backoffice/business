@@ -19,7 +19,6 @@ Collegare il repository a Netlify, Vercel o Cloudflare Pages con:
 - variabili d'ambiente:
   - `SITE_URL`: indirizzo del sito, senza barra finale (es. `https://nuovo.loquis.com`)
   - `SITE_INDEXABLE`: `false` sul sito di prova, `true` solo su business.loquis.com
-  - `PIPEDRIVE_FORM_URL`: indirizzo del Web Form Pipedrive
 
 Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex`, sia nell'HTML sia nell'intestazione
 `X-Robots-Tag` (file `_headers`, letto da Netlify e Cloudflare Pages). La scansione non è bloccata in
@@ -29,7 +28,7 @@ Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex`, sia nell'HTML sia nel
 
 | Cosa | Dove si mette |
 | --- | --- |
-| Modulo contatti Pipedrive | variabile `PIPEDRIVE_FORM_URL` (oppure `src/config.mjs`) |
+| Moduli contatti Pipedrive | già collegati, uno per lingua: `pipedriveForms` in `src/config.mjs` |
 | Pixel di statistiche | `src/snippets/analytics.html` |
 | iubenda (banner e blocco preventivo) | `src/snippets/iubenda.html` |
 | Audio dell'hero e delle sezioni | `public/audio/<lingua>/` e percorsi in `src/config.mjs` |
