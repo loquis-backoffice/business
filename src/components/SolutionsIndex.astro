@@ -21,7 +21,7 @@ const list = getSolutions(lang);
   <div class="sx-grid">
     {list.map((s) => (
       <article class="sx-card">
-        <img src={`/img/solutions/${s.image}-720.webp`} alt="" width="720" height="540" loading="lazy">
+        <img src={`/img/solutions/card-${s.id}.webp`} alt="" width="1080" height="810" loading="lazy">
         <div class="sx-body">
           <h3><a href={s.href}>{s.name}</a></h3>
           <p class="sx-goal">{s.goal}</p>
@@ -33,7 +33,7 @@ const list = getSolutions(lang);
       </article>
     ))}
   </div>
-  <p class="sp-note">{u.usesNote}</p>
+  <p class="sp-note">{x.cardsNote}</p>
 </section>
 
 <section class="section solutions" id="confronto">

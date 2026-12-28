@@ -69,16 +69,16 @@
     "comp": { "p": "produzione", "d": "distribuzione", "r": "promozione" },
     "all": "Confronta le soluzioni",
     "cards": [
-      { "id": "mappe-sonore", "aud": "Enti, destinazioni, brand", "name": "Mappe Sonore", "c": "pdr", "body": "<b class=\"p\">Produciamo</b> le storie del tuo territorio o del tuo brand, le <b class=\"d\">pubblichiamo</b> sul tuo canale Loquis e le <b class=\"r\">promuoviamo</b> con un piano di lancio." },
+      { "id": "mappe-sonore", "aud": "Borghi, destinazioni, cammini", "name": "Mappe Sonore", "c": "pdr", "body": "<b class=\"p\">Produciamo</b> le storie del tuo territorio, le <b class=\"d\">pubblichiamo</b> sul tuo canale Loquis e le <b class=\"r\">promuoviamo</b> con un piano di lancio." },
       { "id": "genius-loquis", "aud": "PMI turistiche e culturali", "name": "Genius Loquis", "c": "pd", "body": "<b class=\"p\">Produciamo</b> il podcast della tua attività e lo <b class=\"d\">facciamo ascoltare</b> ai clienti con QR e notifiche di prossimità." },
-      { "id": "segnaletica-interattiva", "aud": "Destinazioni e cammini", "name": "Segnaletica interattiva", "c": "dr", "body": "<b class=\"d\">Progettiamo</b> cartelli QR e totem lungo percorsi e cammini e li <b class=\"r\">facciamo conoscere</b> a chi visita il territorio." },
-      { "id": "local-advertising", "aud": "Imprese del territorio", "name": "Local Advertising", "c": "pr", "body": "<b class=\"p\">Registriamo</b> il tuo messaggio audio e lo <b class=\"r\">facciamo arrivare</b> a chi passa vicino alla tua attività, con GPS e notifiche." },
-      { "id": "podcast-tour", "aud": "Musei, parchi archeologici, mostre, itinerari", "name": "Podcast Tour", "c": "pd", "body": "L’evoluzione delle vecchie audioguide, per una visita o un viaggio: uno <b class=\"p\">stile narrativo</b> molto più emozionante e una <b class=\"d\">fruizione</b> finalmente accessibile a tutti." },
-      { "id": "licensing", "aud": "Portali, tour operator, hotel, editori", "name": "Licensing", "c": "d", "body": "Ti <b class=\"d\">diamo accesso</b> ai podcast geolocalizzati di Loquis, da integrare nei tuoi siti web o app mobili con widget, API, SDK e white label." },
+      { "id": "segnaletica-interattiva", "aud": "Comuni, destinazioni, musei", "name": "Segnaletica Interattiva", "c": "dr", "body": "<b class=\"d\">Progettiamo</b> cartelli QR e totem lungo percorsi e cammini e li <b class=\"r\">facciamo conoscere</b> a chi visita il territorio." },
+      { "id": "local-advertising", "aud": "Attività locali, esperienze, eventi", "name": "Local Advertising", "c": "pr", "body": "<b class=\"p\">Registriamo</b> il tuo messaggio audio e lo <b class=\"r\">facciamo arrivare</b> a chi passa vicino alla tua attività, con GPS e notifiche." },
+      { "id": "podcast-tour", "aud": "Musei, parchi archeologici, gallerie, mostre", "name": "Podcast Tour", "c": "pd", "body": "L’evoluzione delle vecchie audioguide, per una visita o un viaggio: uno <b class=\"p\">stile narrativo</b> molto più emozionante e una <b class=\"d\">fruizione</b> finalmente accessibile a tutti." },
+      { "id": "licensing", "aud": "Portali, tour operator, hotel, trasporti", "name": "Licensing", "c": "d", "body": "Ti <b class=\"d\">diamo accesso</b> ai podcast geolocalizzati di Loquis, da integrare nei tuoi siti web o app mobili con widget, API, SDK e white label." },
       { "id": "video-podcast", "aud": "Brand, media, aziende", "name": "Video podcast", "c": "pdr", "body": "<b class=\"p\">Registriamo</b> il podcast anche in video, lo <b class=\"d\">pubblichiamo</b> su YouTube e sui social e lo <b class=\"r\">promuoviamo</b> con clip brevi." },
-      { "id": "progetti-digitali", "aud": "Enti, musei, destinazioni", "name": "Progetti digitali", "c": "pr", "body": "<b class=\"p\">Progettiamo</b> siti, app ed esperienze interattive intorno alle tue storie e le <b class=\"r\">facciamo conoscere</b> online." },
-      { "id": "produzione-ai", "aud": "Progetti multilingua e su larga scala", "name": "Produzione in AI", "c": "p", "body": "<b class=\"p\">Produciamo</b> contenuti audio con voci sintetiche e traduzioni, per tante lingue e tanti luoghi in tempi rapidi." },
-      { "id": "webinar", "aud": "Aziende, enti, formazione", "name": "Webinar", "c": "pdr", "body": "<b class=\"p\">Progettiamo e conduciamo</b> webinar per il tuo team o il tuo pubblico, li <b class=\"r\">promuoviamo</b> e li <b class=\"d\">pubblichiamo</b> anche come podcast." }
+      { "id": "progetti-digitali", "aud": "Enti, musei, destinazioni", "name": "Progetti integrati digitali", "c": "pr", "body": "<b class=\"p\">Realizziamo</b> progetti integrati di marketing turistico e <b class=\"r\">animiamo il territorio</b> con eventi, videomapping e formazione." },
+      { "id": "produzione-ai", "aud": "Progetti multilingua e su larga scala", "name": "Produzione Audio AI", "c": "p", "body": "<b class=\"p\">Produciamo</b> podcast e contenuti audio con voci AI riconoscibili e di altissima qualità, in tutte le lingue del mondo." },
+      { "id": "webinar", "aud": "Aziende, enti, formazione", "name": "Webinar e Formazione", "c": "p", "body": "<b class=\"p\">Progettiamo e conduciamo</b> webinar e corsi dal vivo per studenti, operatori turistici ed esperti del territorio." }
     ]
   },
   "proj": {
@@ -91,7 +91,7 @@
     "prev": "Precedente", "next": "Successivo",
     "clients": "Ci hanno scelto",
     "clientsAria": "Brand e partner che hanno scelto Loquis",
-    "maps": "Le mappe sonore create su Loquis",
+    "maps": "Mappe Sonore e Podcast Tour",
     "excerpt": "Ascolta un estratto",
     "cat": { "hospitality": "Hospitality", "mobility": "Mobilità", "publishing": "Editoria", "culture": "Cultura", "travel": "Travel", "public": "Ente", "museums": "Musei", "destinations": "Destinazioni", "pubdest": "Editoria e destinazione", "intl": "Tour internazionale", "trails": "Cammini e territori", "quiz": "Quiz e territorio" }
   },
@@ -106,8 +106,8 @@
   },
   "obs": {
     "label": "Osservatorio", "side": "aggiornato ogni settimana",
-    "h2": "Cosa succede nel marketing del territorio.",
-    "p": "<b>Lo storytelling dei luoghi, osservato da vicino.</b> Notizie, progetti e bandi su come destinazioni, enti e imprese raccontano i propri luoghi, dal più recente. Ogni notizia rimanda all’articolo originale.",
+    "h2": "Come si raccontano i territori.",
+    "p": "<b>Lo storytelling dei luoghi, osservato da vicino.</b> Notizie e progetti su come destinazioni, enti e imprese raccontano i propri luoghi, dal più recente. Ogni notizia rimanda all’articolo originale.",
     "all": "Tutte le notizie nel Magazine",
     "readOn": "Leggi su",
     "readPress": "Leggi nella rassegna stampa",

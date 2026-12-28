@@ -69,16 +69,16 @@
     "comp": { "p": "production", "d": "distribution", "r": "promotion" },
     "all": "Compare the solutions",
     "cards": [
-      { "id": "mappe-sonore", "aud": "Public bodies, destinations, brands", "name": "Sound Maps", "c": "pdr", "body": "We <b class=\"p\">produce</b> the stories of your area or your brand, <b class=\"d\">publish</b> them on your Loquis channel and <b class=\"r\">promote</b> them with a launch plan." },
+      { "id": "mappe-sonore", "aud": "Villages, destinations, trails", "name": "Sound Maps", "c": "pdr", "body": "We <b class=\"p\">produce</b> the stories of your area, <b class=\"d\">publish</b> them on your Loquis channel and <b class=\"r\">promote</b> them with a launch plan." },
       { "id": "genius-loquis", "aud": "Tourism and culture SMEs", "name": "Genius Loquis", "c": "pd", "body": "We <b class=\"p\">produce</b> the podcast of your business and <b class=\"d\">bring it</b> to your customers with QR codes and proximity notifications." },
-      { "id": "segnaletica-interattiva", "aud": "Destinations and trails", "name": "Interactive signage", "c": "dr", "body": "We <b class=\"d\">design</b> QR signs and totems along routes and trails and <b class=\"r\">make them known</b> to people visiting the area." },
-      { "id": "local-advertising", "aud": "Local businesses", "name": "Local Advertising", "c": "pr", "body": "We <b class=\"p\">record</b> your audio message and <b class=\"r\">deliver it</b> to people passing near your business, with GPS and notifications." },
-      { "id": "podcast-tour", "aud": "Museums, archaeological parks, exhibitions, itineraries", "name": "Podcast Tour", "c": "pd", "body": "The evolution of the old audio guide, for a visit or a journey: a far more moving <b class=\"p\">narrative style</b> and an <b class=\"d\">experience</b> that is finally accessible to everyone." },
-      { "id": "licensing", "aud": "Portals, tour operators, hotels, publishers", "name": "Licensing", "c": "d", "body": "We <b class=\"d\">give you access</b> to Loquis geolocated podcasts, to embed in your websites or mobile apps with widgets, API, SDK and white label." },
+      { "id": "segnaletica-interattiva", "aud": "Municipalities, destinations, museums", "name": "Interactive signage", "c": "dr", "body": "We <b class=\"d\">design</b> QR signs and totems along routes and trails and <b class=\"r\">make them known</b> to people visiting the area." },
+      { "id": "local-advertising", "aud": "Local businesses, experiences, events", "name": "Local Advertising", "c": "pr", "body": "We <b class=\"p\">record</b> your audio message and <b class=\"r\">deliver it</b> to people passing near your business, with GPS and notifications." },
+      { "id": "podcast-tour", "aud": "Museums, archaeological parks, galleries, exhibitions", "name": "Podcast Tour", "c": "pd", "body": "The evolution of the old audio guide, for a visit or a journey: a far more moving <b class=\"p\">narrative style</b> and an <b class=\"d\">experience</b> that is finally accessible to everyone." },
+      { "id": "licensing", "aud": "Portals, tour operators, hotels, transport", "name": "Licensing", "c": "d", "body": "We <b class=\"d\">give you access</b> to Loquis geolocated podcasts, to embed in your websites or mobile apps with widgets, API, SDK and white label." },
       { "id": "video-podcast", "aud": "Brands, media, companies", "name": "Video podcast", "c": "pdr", "body": "We <b class=\"p\">record</b> the podcast on video too, <b class=\"d\">publish</b> it on YouTube and social media and <b class=\"r\">promote</b> it with short clips." },
-      { "id": "progetti-digitali", "aud": "Public bodies, museums, destinations", "name": "Digital projects", "c": "pr", "body": "We <b class=\"p\">design</b> websites, apps and interactive experiences around your stories and <b class=\"r\">make them known</b> online." },
-      { "id": "produzione-ai", "aud": "Multilingual and large-scale projects", "name": "AI production", "c": "p", "body": "We <b class=\"p\">produce</b> audio content with synthetic voices and translations, for many languages and many places in a short time." },
-      { "id": "webinar", "aud": "Companies, public bodies, training", "name": "Webinar", "c": "pdr", "body": "We <b class=\"p\">design and host</b> webinars for your team or your audience, <b class=\"r\">promote</b> them and <b class=\"d\">publish</b> them as podcasts too." }
+      { "id": "progetti-digitali", "aud": "Public bodies, museums, destinations", "name": "Integrated digital projects", "c": "pr", "body": "We <b class=\"p\">deliver</b> integrated tourism marketing projects and <b class=\"r\">bring places to life</b> with events, video mapping and training." },
+      { "id": "produzione-ai", "aud": "Multilingual and large-scale projects", "name": "AI audio production", "c": "p", "body": "We <b class=\"p\">produce</b> podcasts and audio content with recognisable, top-quality AI voices, in every language of the world." },
+      { "id": "webinar", "aud": "Companies, public bodies, training", "name": "Webinars and training", "c": "p", "body": "We <b class=\"p\">design and host</b> live webinars and courses for students, tourism operators and local experts." }
     ]
   },
   "proj": {
@@ -91,7 +91,7 @@
     "prev": "Previous", "next": "Next",
     "clients": "They chose us",
     "clientsAria": "Brands and partners that chose Loquis",
-    "maps": "Sound maps created on Loquis",
+    "maps": "Sound Maps and Podcast Tours",
     "excerpt": "Listen to an excerpt",
     "cat": { "hospitality": "Hospitality", "mobility": "Mobility", "publishing": "Publishing", "culture": "Culture", "travel": "Travel", "public": "Public body", "museums": "Museums", "destinations": "Destinations", "pubdest": "Publishing and destination", "intl": "International tour", "trails": "Trails and territories", "quiz": "Quiz and territory" }
   },
@@ -106,8 +106,8 @@
   },
   "obs": {
     "label": "Observatory", "side": "updated every week",
-    "h2": "What is happening in place marketing.",
-    "p": "<b>The storytelling of places, seen up close.</b> News, projects and calls for funding on how destinations, public bodies and businesses tell the stories of their places, most recent first. Every item links to the original article.",
+    "h2": "How places tell their stories.",
+    "p": "<b>The storytelling of places, seen up close.</b> News and projects on how destinations, public bodies and businesses tell the stories of their places, most recent first. Every item links to the original article.",
     "all": "All the news in the Magazine",
     "readOn": "Read on",
     "readPress": "Read in the press room",
