@@ -1,21 +1,21 @@
 // Pagine delle Soluzioni: dati che non dipendono dalla lingua. I testi sono in src/i18n/solutions/.
 // comp: 1 = componente compresa, 2 = a richiesta (p produzione, d distribuzione, r promozione).
-// sharp: l'immagine di testata resta intera a sinistra (senza dissolvenza sul cartello).
+// image: testata della pagina (1440x1200, più la versione -720); la scheda della panoramica usa card-<id>.webp. og: immagine per la condivisione, se diversa dalla testata.
 // promoUntil: fino a quando vale il prezzo in promozione (voce "promo" dei testi). Dopo torna da solo il listino.
 // buyUrl: pagina di acquisto; se c'è, sostituisce "Parliamone" nei pulsanti della soluzione.
 // wide: progetti su due colonne, con immagini grandi. caseImage/caseUrl: progetto con i risultati (testi e dati in "case").
 // L'ordine è quello delle schede; "slug" conserva gli indirizzi del sito business.loquis.com precedente.
 export const SOLUTIONS = [
-  { id: 'mappe-sonore', comp: { p: 1, d: 1, r: 1 }, image: 'destinazioni', projects: ['cratere', 'barocco', 'fasano', 'autogrill'],
+  { id: 'mappe-sonore', comp: { p: 1, d: 1, r: 1 }, image: 'hero-mappe-sonore', projects: ['cratere', 'barocco', 'fasano', 'autogrill'],
     slug: { it: 'mappe-sonore', es: 'mapas-sonoros', en: 'sound-maps' } },
-  { id: 'genius-loquis', comp: { p: 1, d: 1, r: 2 }, image: 'pmi', promoUntil: '2026-12-31T23:59:59+01:00', buyUrl: 'https://genius.loquis.com/payments/',
+  { id: 'genius-loquis', comp: { p: 1, d: 1, r: 2 }, image: 'hero-genius-loquis', og: 'og-genius-loquis', promoUntil: '2026-12-31T23:59:59+01:00', buyUrl: 'https://genius.loquis.com/payments/',
     projects: ['pepe', 'plage', 'rosemary', 'prisco', 'mola', 'gnamc-genius'], square: true },
-  { id: 'podcast-tour', comp: { p: 1, d: 1 }, image: 'musei', projects: ['gnamc', 'pomini', 'ostia', 'navi', 'changes'] },
-  { id: 'segnaletica-interattiva', comp: { p: 2, d: 1, r: 1 }, image: 'segnaletica', sharp: true, wide: true, projects: ['reggio', 'villasimius', 'sardara', 'castellanza', 'barocco-qr', 'gnamc-totem'], partnerUrl: 'https://www.apogeosrl.com/loquis/',
+  { id: 'podcast-tour', comp: { p: 1, d: 1 }, image: 'hero-podcast-tour', og: 'pj-gnamc-tour', projects: ['gnamc', 'pomini', 'ostia', 'navi', 'changes'] },
+  { id: 'segnaletica-interattiva', comp: { p: 2, d: 1, r: 1 }, image: 'hero-segnaletica-interattiva', wide: true, projects: ['reggio', 'villasimius', 'sardara', 'castellanza', 'barocco-qr', 'gnamc-totem'], partnerUrl: 'https://www.apogeosrl.com/loquis/',
     slug: { it: 'segnaletica-interattiva', es: 'senalizacion-interactiva', en: 'interactive-signage' } },
-  { id: 'local-advertising', comp: { p: 1, r: 1 }, image: 'notifica', projects: [],
+  { id: 'local-advertising', comp: { p: 1, r: 1 }, image: 'hero-local-advertising', projects: [],
     caseImage: '/img/solutions/pj-trenino-verde.webp', caseUrl: 'https://www.loquis.com/it/channel/121174/Il+Trenino+Verde+delle+Alpi' },
-  { id: 'licensing', comp: { d: 1 }, image: 'mobilita', projects: ['portale', 'sardegna', 'frecciarossa', 'mhg', 'montemartini', 'moovit'] },
+  { id: 'licensing', comp: { d: 1 }, image: 'hero-licensing', projects: ['portale', 'sardegna', 'frecciarossa', 'mhg', 'montemartini', 'moovit'] },
 ];
 
 export const STUDIO_URL = 'https://studio.loquis.com/';

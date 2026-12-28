@@ -5,7 +5,7 @@
     "included": "included", "optional": "on request", "excluded": "not included",
     "comp": { "p": "Production", "d": "Distribution", "r": "Promotion" },
     "tabWhat": "In practice", "tabSteps": "How it works", "tabUses": "Examples", "tabCost": "Costs", "tabProjects": "Projects", "tabFaq": "Frequently asked questions", "tabNext": "Pairs with", "tabContact": "Contact",
-    "usesNote": "Images are for illustration.", "photo": "Photo", "illustrative": "Image for illustration",
+    "usesNote": "Images are for illustration.", "photo": "Photo",
     "projectsH2": "Worth a listen.", "faqH2": "Before you start.", "nextH2": "Works well with.",
     "contactH2": "Let’s talk about your project."
   },
@@ -14,7 +14,7 @@
     "description": "Podcast channels, audio guides, QR signage, proximity messages and licensed content: compare Loquis solutions for public bodies, museums and businesses.",
     "h1": "A solution<br><span class=\"accent\">for every place.</span>",
     "lead": "Six ready-made formats to bring the stories of an area, a museum or a business to listeners. Start from what you want to achieve: each card tells you who it is for, what it includes and what it costs.",
-    "cardsH2": "What do you want to do?", "cardsNote": "In the pictures: the Loquis map, four Genius Loquis stories, “Mosaico di voci” in Ostia antica, the signage in Reggio Emilia, an illustration of Local Advertising and the news of Loquis podcasts on Italia.it.",
+    "cardsH2": "What do you want to do?", "cardsNote": "In the pictures: the Loquis map, four Genius Loquis stories, “Mosaico di voci” in Ostia antica, the signage in Reggio Emilia, an illustration of Local Advertising and Loquis podcasts on the Frecce trains portal.",
     "compareLabel": "Comparison", "compareH2": "The six solutions, side by side.",
     "compareP": "Every project can have three components: <b class=\"p\">production</b> of the content, <b class=\"d\">distribution</b> where it is needed and <b class=\"r\">promotion</b> to the right audience.",
     "colName": "Solution",
@@ -31,7 +31,7 @@
   },
   "items": {
     "mappe-sonore": {
-      "name": "Sound Maps", "goal": "Tell the story of an area",
+      "name": "Sound Maps", "goal": "Tell the story of an area", "caption": "The Loquis map",
       "title": "Sound Maps: a podcast for your destination | Loquis",
       "description": "A geolocated podcast channel for destinations, public bodies and brands: production, publishing on Loquis, Spotify and Apple Podcasts, promotion plan.",
       "promise": "Geolocated podcasts on a map, to enrich the visit and help people discover places.",
@@ -83,7 +83,7 @@
       "next": { "segnaletica-interattiva": "To bring people who are already there to the stories.", "local-advertising": "To make the channel known to people passing nearby." }
     },
     "genius-loquis": {
-      "name": "Genius Loquis", "goal": "Tell the story of your business",
+      "name": "Genius Loquis", "goal": "Tell the story of your business", "caption": "Four Genius Loquis stories",
       "title": "Genius Loquis: the podcast of your business | Loquis",
       "description": "The story of your business in a crafted podcast: interview, editing and publishing on Loquis, Spotify, Apple Podcasts and Amazon Music.",
       "promise": "The story of your business, in your own voice.",
@@ -124,7 +124,7 @@
       "next": { "local-advertising": "To invite people passing near your business to listen.", "licensing": "To offer your guests the stories of the surrounding area too." }
     },
     "podcast-tour": {
-      "name": "Podcast Tour", "goal": "Enrich the visit",
+      "name": "Podcast Tour", "goal": "Enrich the visit", "caption": "The “Guarda oltre” totem at GNAMC",
       "title": "Podcast Tour: audio guides for visits and trips | Loquis",
       "description": "The audio guide people play on their own smartphone: tailor-made stories for museums, archaeological parks, exhibitions, cities and itineraries.",
       "promise": "The audio guide you listen to like a podcast.",
@@ -161,7 +161,7 @@
       "next": { "segnaletica-interattiva": "To mark the stops with signs and QR codes.", "mappe-sonore": "To gather several routes in a channel with your name." }
     },
     "segnaletica-interattiva": {
-      "name": "Interactive signage", "goal": "Give physical signs a voice",
+      "name": "Interactive signage", "goal": "Give physical signs a voice", "caption": "The panel in Reggio Emilia",
       "title": "Interactive signage with QR codes and podcasts | Loquis",
       "description": "QR signs and totems that let people hear the stories of places, in the browser and without an app. For municipalities, trails, museums and parks.",
       "promise": "Built-in podcasts, opened with a QR code.",
@@ -198,7 +198,7 @@
       "next": { "mappe-sonore": "To produce the stories and gather them in a channel for the area.", "podcast-tour": "To turn the stops into a guided visit." }
     },
     "local-advertising": {
-      "name": "Local Advertising", "goal": "Proximity audio ads",
+      "name": "Local Advertising", "goal": "Proximity audio ads", "caption": "Illustration",
       "title": "Local Advertising: proximity audio messages | Loquis",
       "description": "Audio messages and notifications that reach people near your business or event, thanks to GPS. From €500 for 3,000 listens.",
       "promise": "Your message for people nearby.",
@@ -250,7 +250,7 @@
       "next": { "genius-loquis": "To have a full story to offer after the invitation.", "mappe-sonore": "To promote an entire channel for the area." }
     },
     "licensing": {
-      "name": "Licensing", "goal": "Add podcasts to your offer",
+      "name": "Licensing", "goal": "Add podcasts to your offer", "caption": "Loquis podcasts on the Frecce trains portal",
       "title": "Licensing: Loquis podcasts in your site or app | Loquis",
       "description": "Bring Loquis geolocated podcasts to your website or app with widgets, API and white label. For portals, tour operators, hotels and mobility.",
       "promise": "Our best podcasts for your website or app.",

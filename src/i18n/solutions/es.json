@@ -5,7 +5,7 @@
     "included": "incluida", "optional": "a petición", "excluded": "no incluida",
     "comp": { "p": "Producción", "d": "Distribución", "r": "Promoción" },
     "tabWhat": "En la práctica", "tabSteps": "Cómo funciona", "tabUses": "Ejemplos de uso", "tabCost": "Costes", "tabProjects": "Proyectos", "tabFaq": "Preguntas frecuentes", "tabNext": "Se combina con", "tabContact": "Contacto",
-    "usesNote": "Las imágenes son ilustrativas.", "photo": "Foto", "illustrative": "Imagen ilustrativa",
+    "usesNote": "Las imágenes son ilustrativas.", "photo": "Foto",
     "projectsH2": "Para escuchar.", "faqH2": "Antes de empezar.", "nextH2": "Combina bien con.",
     "contactH2": "Hablemos de tu proyecto."
   },
@@ -14,7 +14,7 @@
     "description": "Canales de podcast, audioguías, señalización con QR, mensajes de proximidad y contenidos con licencia: compara las soluciones Loquis para tu proyecto.",
     "h1": "Una solución<br><span class=\"accent\">para cada lugar.</span>",
     "lead": "Seis formatos listos para hacer escuchar las historias de un territorio, un museo o una empresa. Parte de lo que quieres conseguir: cada ficha te dice para quién es, qué incluye y cuánto cuesta.",
-    "cardsH2": "¿Qué quieres hacer?", "cardsNote": "En las imágenes: el mapa de Loquis, cuatro protagonistas de Genius Loquis, «Mosaico di voci» en Ostia antica, la señalización de Reggio Emilia, una ilustración de Local Advertising y la noticia de los podcasts de Loquis en Italia.it.",
+    "cardsH2": "¿Qué quieres hacer?", "cardsNote": "En las imágenes: el mapa de Loquis, cuatro protagonistas de Genius Loquis, «Mosaico di voci» en Ostia antica, la señalización de Reggio Emilia, una ilustración de Local Advertising y los podcasts de Loquis en el portal de los trenes Frecce.",
     "compareLabel": "Comparación", "compareH2": "Las seis soluciones, comparadas.",
     "compareP": "Cada proyecto puede tener tres componentes: <b class=\"p\">producción</b> de los contenidos, <b class=\"d\">distribución</b> donde hacen falta y <b class=\"r\">promoción</b> hacia el público adecuado.",
     "colName": "Solución",
@@ -31,7 +31,7 @@
   },
   "items": {
     "mappe-sonore": {
-      "name": "Mapas Sonoros", "goal": "Contar un territorio",
+      "name": "Mapas Sonoros", "goal": "Contar un territorio", "caption": "El mapa de Loquis",
       "title": "Mapas Sonoros: el podcast de tu territorio | Loquis",
       "description": "Un canal de podcast geolocalizado para destinos, entidades y marcas: producción, publicación en Loquis, Spotify y Apple Podcasts y plan de promoción.",
       "promise": "Podcasts geolocalizados en un mapa, para enriquecer la visita y dar a conocer los lugares.",
@@ -83,7 +83,7 @@
       "next": { "segnaletica-interattiva": "Para llevar a la escucha a quien ya está en el lugar.", "local-advertising": "Para dar a conocer el canal a quien pasa cerca." }
     },
     "genius-loquis": {
-      "name": "Genius Loquis", "goal": "Contar tu negocio",
+      "name": "Genius Loquis", "goal": "Contar tu negocio", "caption": "Cuatro protagonistas de Genius Loquis",
       "title": "Genius Loquis: el podcast de tu empresa | Loquis",
       "description": "La historia de tu negocio en un podcast de autor: entrevista, montaje y publicación en Loquis, Spotify, Apple Podcasts y Amazon Music.",
       "promise": "La historia de tu empresa, con tu propia voz.",
@@ -124,7 +124,7 @@
       "next": { "local-advertising": "Para invitar a la escucha a quien pasa cerca de tu negocio.", "licensing": "Para ofrecer a tus huéspedes también los relatos de los alrededores." }
     },
     "podcast-tour": {
-      "name": "Podcast Tour", "goal": "Enriquecer la visita",
+      "name": "Podcast Tour", "goal": "Enriquecer la visita", "caption": "El tótem de «Guarda oltre» en la GNAMC",
       "title": "Podcast Tour: audioguía para visitas y viajes | Loquis",
       "description": "La audioguía que se escucha en el propio smartphone: relatos a medida para museos, parques arqueológicos, exposiciones, ciudades e itinerarios.",
       "promise": "La audioguía que se escucha como un podcast.",
@@ -161,7 +161,7 @@
       "next": { "segnaletica-interattiva": "Para señalar las paradas con carteles y QR.", "mappe-sonore": "Para reunir varios recorridos en un canal con tu nombre." }
     },
     "segnaletica-interattiva": {
-      "name": "Señalización interactiva", "goal": "Dar voz a los carteles físicos",
+      "name": "Señalización interactiva", "goal": "Dar voz a los carteles físicos", "caption": "El panel de Reggio Emilia",
       "title": "Señalización interactiva con QR y podcasts | Loquis",
       "description": "Carteles con QR y tótems que hacen escuchar las historias de los lugares, desde el navegador y sin app. Para ayuntamientos, caminos, museos y parques.",
       "promise": "Podcasts integrados que se abren con un QR.",
@@ -198,7 +198,7 @@
       "next": { "mappe-sonore": "Para producir las historias y reunirlas en un canal del territorio.", "podcast-tour": "Para convertir las paradas en una visita guiada." }
     },
     "local-advertising": {
-      "name": "Local Advertising", "goal": "Cuñas de audio de proximidad",
+      "name": "Local Advertising", "goal": "Cuñas de audio de proximidad", "caption": "Ilustración",
       "title": "Local Advertising: mensajes de audio de proximidad | Loquis",
       "description": "Mensajes de audio y notificaciones que llegan a quien está cerca de tu negocio o de tu evento, gracias al GPS. Desde 500 € por 3.000 escuchas.",
       "promise": "Tu mensaje para quien está cerca.",
@@ -250,7 +250,7 @@
       "next": { "genius-loquis": "Para tener una historia completa que escuchar después de la invitación.", "mappe-sonore": "Para promocionar todo un canal del territorio." }
     },
     "licensing": {
-      "name": "Licensing", "goal": "Añadir los podcasts a tu propuesta",
+      "name": "Licensing", "goal": "Añadir los podcasts a tu propuesta", "caption": "Los podcasts de Loquis en el portal de los trenes Frecce",
       "title": "Licensing: los podcasts de Loquis en tu web o app | Loquis",
       "description": "Lleva los podcasts geolocalizados de Loquis a tu web o tu app con widgets, API y marca blanca. Para portales, turoperadores, hoteles y movilidad.",
       "promise": "Nuestros mejores podcasts para tu web o tu app.",

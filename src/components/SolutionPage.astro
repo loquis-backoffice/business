@@ -26,9 +26,9 @@ const num = () => String(++n).padStart(2, '0');
     <p class="lead">{s.lead}</p>
     <div class="sp-cta">{s.buyUrl ? <a class="btn" href={s.buyUrl} rel="noopener">{u.buyNow} ↗</a> : <a class="btn" href="#modulo">{u.talk} ↗</a>}<a class="caps sp-how" href="#come-funziona">{u.how} ↓</a></div>
   </div>
-  <figure class:list={['sp-img', s.sharp && 'is-sharp']}>
-    <img src={img(s.image)} srcset={`${img(s.image + '-720')} 720w, ${img(s.image)} 1440w`} sizes="(max-width: 899px) 100vw, 58vw" alt="" width="1440" height="1080" fetchpriority="high">
-    <figcaption>{u.illustrative}</figcaption>
+  <figure class="sp-img">
+    <img src={img(s.image)} srcset={`${img(s.image + '-720')} 720w, ${img(s.image)} 1440w`} sizes="(max-width: 899px) 100vw, 47vw" alt="" width="1440" height="1200" fetchpriority="high">
+    <figcaption>{s.caption}</figcaption>
   </figure>
 </section>
 <dl class="sp-facts">

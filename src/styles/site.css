@@ -166,15 +166,13 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .sp-how { color: var(--text); text-decoration: none; padding: 12px 0; }
 .sp-img { position: relative; margin: 0; }
 .sp-img img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.sp-img figcaption { position: absolute; right: 16px; bottom: 12px; font-size: 11px; color: #f0f0f4; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); }
+.sp-img figcaption { position: absolute; right: 16px; bottom: 12px; font-size: 11px; color: #f0f0f4; background: rgba(15, 20, 23, 0.72); padding: 4px 8px; }
 @media (min-width: 900px) {
   .sp-hero { min-height: min(680px, calc(100svh - 160px)); justify-content: center; }
   .sp-text { width: 56%; padding: 48px var(--pad) 56px; }
-  .sp-img { position: absolute; top: 0; right: 0; bottom: 0; width: 58%; }
-  .sp-img.is-sharp { width: 47%; }
-  .sp-img img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 45%); mask-image: linear-gradient(to right, transparent 0%, #000 45%); }
+  .sp-img { position: absolute; top: 0; right: 0; bottom: 0; width: 47%; }
+  .sp-img img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 8%); mask-image: linear-gradient(to right, transparent 0%, #000 8%); }
 }
-@media (min-width: 900px) { .sp-img.is-sharp img { object-position: 0 50%; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 8%); mask-image: linear-gradient(to right, transparent 0%, #000 8%); } }
 .sp-facts { margin: 0; padding: 28px var(--pad) 32px; background: #171b1e; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 24px 40px; }
 .sp-facts dt { color: var(--dim); margin-bottom: 8px; }
 .sp-facts dd { margin: 0; font-size: 16px; line-height: 1.45; }

@@ -9,8 +9,8 @@ export function getStaticPaths() {
   const items = [
     ['home', '/img/hero-tavolara.webp', 'right'], // il protagonista è a destra
     ['magazine', '/img/magazine-osservatorio.webp'],
-    ['soluzioni', '/img/solutions/destinazioni.webp'],
-    ...SOLUTIONS.map((s) => ['soluzione-' + s.id, `/img/solutions/${s.image}.webp`]),
+    ['soluzioni', '/img/solutions/hero-mappe-sonore.webp'],
+    ...SOLUTIONS.map((s) => ['soluzione-' + s.id, `/img/solutions/${s.og || s.image}.webp`]),
     ...getPress().filter((p) => p.image).map((p) => [p.slug, p.image]),
     ...getCases('it').map((c) => [c.slug, c.image]),
   ];

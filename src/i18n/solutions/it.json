@@ -5,7 +5,7 @@
     "included": "compresa", "optional": "a richiesta", "excluded": "non compresa",
     "comp": { "p": "Produzione", "d": "Distribuzione", "r": "Promozione" },
     "tabWhat": "In pratica", "tabSteps": "Come funziona", "tabUses": "Esempi d’uso", "tabCost": "Costi", "tabProjects": "Progetti", "tabFaq": "Domande frequenti", "tabNext": "Si abbina a", "tabContact": "Contatti",
-    "usesNote": "Le immagini sono illustrative.", "photo": "Foto", "illustrative": "Immagine illustrativa",
+    "usesNote": "Le immagini sono illustrative.", "photo": "Foto",
     "projectsH2": "Da ascoltare.", "faqH2": "Prima di iniziare.", "nextH2": "Si combina bene con.",
     "contactH2": "Parliamo del tuo progetto."
   },
@@ -14,7 +14,7 @@
     "description": "Canali podcast, audioguide, segnaletica con QR, messaggi di prossimità e contenuti in licenza: confronta le soluzioni Loquis per enti, musei e imprese.",
     "h1": "Una soluzione<br><span class=\"accent\">per ogni luogo.</span>",
     "lead": "Sei formati pronti per far ascoltare le storie di un territorio, di un museo o di un’impresa. Parti da ciò che vuoi ottenere: ogni scheda ti dice per chi è, che cosa comprende e quanto costa.",
-    "cardsH2": "Che cosa vuoi fare?", "cardsNote": "Nelle immagini: la mappa di Loquis, quattro protagonisti di Genius Loquis, «Mosaico di voci» a Ostia antica, la segnaletica di Reggio Emilia, un’illustrazione di Local Advertising, la notizia dei podcast Loquis su Italia.it.",
+    "cardsH2": "Che cosa vuoi fare?", "cardsNote": "Nelle immagini: la mappa di Loquis, quattro protagonisti di Genius Loquis, «Mosaico di voci» a Ostia antica, la segnaletica di Reggio Emilia, un’illustrazione di Local Advertising, i podcast Loquis nel portale delle Frecce.",
     "compareLabel": "Confronto", "compareH2": "Le sei soluzioni a confronto.",
     "compareP": "Ogni progetto può avere tre componenti: <b class=\"p\">produzione</b> dei contenuti, <b class=\"d\">distribuzione</b> dove servono e <b class=\"r\">promozione</b> verso il pubblico giusto.",
     "colName": "Soluzione",
@@ -31,7 +31,7 @@
   },
   "items": {
     "mappe-sonore": {
-      "name": "Mappe Sonore", "goal": "Raccontare un territorio",
+      "name": "Mappe Sonore", "goal": "Raccontare un territorio", "caption": "La mappa di Loquis",
       "title": "Mappe Sonore: il podcast del tuo territorio | Loquis",
       "description": "Un canale podcast geolocalizzato per destinazioni, enti e brand: produzione, pubblicazione su Loquis, Spotify e Apple Podcasts, piano di promozione.",
       "promise": "Podcast geolocalizzati su mappa, per arricchire la visita e promuovere la conoscenza dei luoghi.",
@@ -83,7 +83,7 @@
       "next": { "segnaletica-interattiva": "Per portare all’ascolto chi è già sul posto.", "local-advertising": "Per far conoscere il canale a chi passa nelle vicinanze." }
     },
     "genius-loquis": {
-      "name": "Genius Loquis", "goal": "Raccontare la tua attività",
+      "name": "Genius Loquis", "goal": "Raccontare la tua attività", "caption": "Quattro protagonisti di Genius Loquis",
       "title": "Genius Loquis: il podcast della tua impresa | Loquis",
       "description": "La storia della tua attività in un podcast d’autore: intervista, montaggio e pubblicazione su Loquis, Spotify, Apple Podcasts e Amazon Music.",
       "promise": "La storia della tua impresa, con la tua voce.",
@@ -124,7 +124,7 @@
       "next": { "local-advertising": "Per invitare all’ascolto chi passa vicino alla tua attività.", "licensing": "Per offrire ai tuoi ospiti anche i racconti dei dintorni." }
     },
     "podcast-tour": {
-      "name": "Podcast Tour", "goal": "Arricchire la visita",
+      "name": "Podcast Tour", "goal": "Arricchire la visita", "caption": "Il totem di «Guarda oltre» alla GNAMC",
       "title": "Podcast Tour: l’audioguida per visite e viaggi | Loquis",
       "description": "L’audioguida che si ascolta dal proprio smartphone: racconti su misura per musei, parchi archeologici, mostre, città e itinerari di viaggio.",
       "promise": "L’audioguida che si ascolta come un podcast.",
@@ -161,7 +161,7 @@
       "next": { "segnaletica-interattiva": "Per segnalare le tappe con cartelli e QR.", "mappe-sonore": "Per raccogliere più percorsi in un canale con il tuo nome." }
     },
     "segnaletica-interattiva": {
-      "name": "Segnaletica Interattiva", "goal": "Dare voce ai cartelli fisici",
+      "name": "Segnaletica Interattiva", "goal": "Dare voce ai cartelli fisici", "caption": "La plancia di Reggio Emilia",
       "title": "Segnaletica Interattiva con QR e podcast | Loquis",
       "description": "Cartelli con QR e totem che fanno ascoltare le storie dei luoghi, dal browser e senza app. Per comuni, cammini, musei e parchi archeologici.",
       "promise": "Podcast integrati e richiamati dai QR.",
@@ -198,7 +198,7 @@
       "next": { "mappe-sonore": "Per produrre le storie e riunirle in un canale del territorio.", "podcast-tour": "Per trasformare le tappe in una visita guidata." }
     },
     "local-advertising": {
-      "name": "Local Advertising", "goal": "Audio spot di prossimità",
+      "name": "Local Advertising", "goal": "Audio spot di prossimità", "caption": "Illustrazione",
       "title": "Local Advertising: messaggi audio di prossimità | Loquis",
       "description": "Messaggi audio e notifiche che raggiungono chi si trova vicino alla tua attività o al tuo evento, grazie al GPS. Da 500 € per 3.000 ascolti.",
       "promise": "Il tuo messaggio per chi è nei dintorni.",
@@ -250,7 +250,7 @@
       "next": { "genius-loquis": "Per avere una storia completa da far ascoltare dopo l’invito.", "mappe-sonore": "Per promuovere un intero canale del territorio." }
     },
     "licensing": {
-      "name": "Licensing", "goal": "Aggiungere i podcast alla tua proposta",
+      "name": "Licensing", "goal": "Aggiungere i podcast alla tua proposta", "caption": "I podcast Loquis nel portale delle Frecce",
       "title": "Licensing: i podcast Loquis nel tuo sito o app | Loquis",
       "description": "Porta i podcast geolocalizzati di Loquis nel tuo sito o nella tua app con widget, API e white label. Per portali, tour operator, hotel e mobilità.",
       "promise": "I nostri migliori podcast per il tuo sito o la tua app.",
