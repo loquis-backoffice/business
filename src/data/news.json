@@ -1,5 +1,73 @@
 [
   {
+    "id": "2026-12-27-dolores-hidalgo-audioguida",
+    "date": "2026-12-27",
+    "source": "Gobierno de Guanajuato",
+    "categories": ["podcast", "turismo", "cultura"],
+    "url": "https://boletines.guanajuato.gob.mx/2026/12/27/audioguia-en-dolores-hidalgo-un-destino-como-museo/",
+    "title": {
+      "it": "Messico, Dolores Hidalgo si visita come un museo all’aperto",
+      "es": "Dolores Hidalgo se recorre como un museo al aire libre",
+      "en": "Mexico: Dolores Hidalgo becomes an open-air museum"
+    },
+    "summary": {
+      "it": "Una nuova audioguida gratuita, accessibile con un codice QR, accompagna i visitatori in 20 luoghi simbolo della città, in gran parte nel centro storico.",
+      "es": "Una nueva audioguía gratuita, accesible con un código QR, acompaña a los visitantes por 20 lugares emblemáticos, la mayoría en el centro histórico.",
+      "en": "A new free audio guide, opened with a QR code, leads visitors to 20 landmark sites in the city, most of them in the historic centre."
+    }
+  },
+  {
+    "id": "2026-12-26-puebla-ciudad-como-museo",
+    "date": "2026-12-26",
+    "source": "El Popular",
+    "categories": ["podcast", "cultura", "turismo"],
+    "url": "https://elpopular.mx/gobierno/2026/12/26/ofrecen-audioguia-gratuita-en-puebla-para-recorrer-120-inmuebles-historicos",
+    "title": {
+      "it": "Puebla, un’audioguida gratuita per oltre 120 edifici storici",
+      "es": "Puebla, una audioguía gratuita para más de 120 edificios históricos",
+      "en": "Puebla: a free audio guide to over 120 historic buildings"
+    },
+    "summary": {
+      "it": "«La Ciudad como Museo» racconta in spagnolo e inglese il centro storico, patrimonio Unesco dal 1987. Le consultazioni hanno superato quota 185.000.",
+      "es": "«La Ciudad como Museo» narra en español e inglés el centro histórico, Patrimonio Mundial de la Unesco desde 1987. Ya supera las 185.000 consultas.",
+      "en": "“La Ciudad como Museo” tells the story of the historic centre, a UNESCO site since 1987, in Spanish and English. It has passed 185,000 consultations."
+    }
+  },
+  {
+    "id": "2026-12-22-salamanca-ruta-sonora",
+    "date": "2026-12-22",
+    "source": "elDiario.es",
+    "categories": ["podcast", "turismo", "cultura"],
+    "url": "https://www.eldiario.es/spin/ruta-salmantina-traves-ficcion-sonora-revive-doce-personajes-ilustres-literatura-pm_1_13752463.html",
+    "title": {
+      "it": "Salamanca, dodici statue prendono voce con la fiction sonora",
+      "es": "Salamanca, doce estatuas cobran voz con la ficción sonora",
+      "en": "Salamanca: twelve statues find a voice through audio drama"
+    },
+    "summary": {
+      "it": "Un codice QR accanto a ogni statua apre un racconto recitato, tra i sei e i nove minuti, dedicato a un personaggio illustre. Il progetto è dell’assessorato al Turismo.",
+      "es": "Un código QR junto a cada estatua abre un relato interpretado, de entre seis y nueve minutos, sobre un personaje ilustre. El proyecto es de la Concejalía de Turismo.",
+      "en": "A QR code beside each statue opens an acted story, six to nine minutes long, about an illustrious figure. The project is led by the city’s tourism department."
+    }
+  },
+  {
+    "id": "2026-12-18-pordenone-2027-podcast",
+    "date": "2026-12-18",
+    "source": "ANSA",
+    "categories": ["podcast", "cultura"],
+    "url": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/18/verso-pordenone-2027-arriva-il-podcast-che-racconta-la-citta_60b1c455-304c-44c1-8210-dee9f1fa31a0.html",
+    "title": {
+      "it": "«L’inatteso»: Pordenone si racconta in podcast verso il 2027",
+      "es": "«L’inatteso»: Pordenone se cuenta en un pódcast rumbo a 2027",
+      "en": "“L’inatteso”: Pordenone tells its story in a podcast ahead of 2027"
+    },
+    "summary": {
+      "it": "Dieci episodi e oltre trenta testimonianze attraversano musica, storia industriale, Vajont, Pasolini e sogni dei ventenni. Il progetto ha il contributo del Comune.",
+      "es": "Diez episodios y más de treinta testimonios recorren la música, la historia industrial, el Vajont, Pasolini y los sueños de los veinteañeros, con apoyo municipal.",
+      "en": "Ten episodes and over thirty voices explore music, industrial history, Vajont, Pasolini and the hopes of people in their twenties, with support from the city."
+    }
+  },
+  {
     "id": "2026-12-21-visit-emilia-chatbot",
     "date": "2026-12-21", "source": "Travelnostop", "categories": ["turismo", "cultura"],
     "url": "https://travelnostop.com/emilia-romagna/territori/visit-emilia-lancia-mappa-street-art-e-assistente-virtuale_708896",
