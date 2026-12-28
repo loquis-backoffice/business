@@ -170,7 +170,7 @@
   },
   "cases": {
     "title": "Casi studio | Loquis", "description": "I progetti realizzati da Loquis per enti, destinazioni e imprese.",
-    "label": "Casi studio", "back": "Torna ai progetti", "client": "Cliente", "cta": "Parliamo del tuo progetto"
+    "label": "Casi studio", "back": "Torna ai progetti", "client": "Cliente", "watch": "Guarda una puntata su YouTube", "cta": "Parliamo del tuo progetto"
   },
   "legal": {
     "privacy": { "title": "Privacy policy", "description": "Informazioni sul trattamento dei dati personali nel sito Loquis Business." },

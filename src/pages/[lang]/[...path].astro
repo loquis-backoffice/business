@@ -159,7 +159,9 @@ if (kind === 'magazine') {
         <h1>{cs.title}</h1>
         <p style="font-size:20px;color:#3f4a3f">{cs.summary}</p>
         <img src={cs.image} alt={cs.imageAlt} width="1280" height="720">
-        {cs.body.map((p) => <p>{p}</p>)}
+        {/* Una voce che inizia con "## " diventa un titolo. */}
+        {cs.body.map((p) => p.startsWith('## ') ? <h2>{p.slice(3)}</h2> : <p>{p}</p>)}
+        {cs.video && <p><a class="btn btn-line" href={cs.video} rel="noopener">{d.cases.watch} ↗</a></p>}
         <p><a class="btn" href={home + '#modulo'}>{d.cases.cta} ↗</a></p>
       </article>
     </Fragment>)}

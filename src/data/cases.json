@@ -10,15 +10,40 @@
       "es": "Italia.it Videopodcast: un viaje por las regiones italianas, con el Ministerio de Turismo italiano y Loquis",
       "en": "Italia.it Videopodcast: a journey through the Italian regions, with Italy’s Ministry of Tourism and Loquis"
     },
+    "video": "https://www.youtube.com/watch?v=C1itAeLxcxQ",
     "summary": {
-      "it": "Contenuti audio e video di approfondimento integrati nell’app italia.it, con una sezione dedicata e notifiche geolocalizzate.",
-      "es": "Contenidos de audio y vídeo integrados en la app italia.it, con una sección propia y notificaciones geolocalizadas.",
-      "en": "In-depth audio and video content integrated into the italia.it app, with a dedicated section and geolocated notifications."
+      "it": "Una serie video di 21 episodi per raccontare tutte le regioni d’Italia. In ogni puntata una persona legata a quel territorio ci guida alla scoperta dei suoi luoghi.",
+      "es": "Una serie en vídeo de 21 episodios para contar todas las regiones de Italia. En cada entrega, una persona vinculada a ese territorio nos guía por sus lugares.",
+      "en": "A 21-episode video series telling the story of every region of Italy. In each episode, someone with ties to the area guides us through its places."
     },
     "body": {
-      "it": ["[Da completare: obiettivi del progetto, cosa ha fatto Loquis, risultati e numeri.]"],
-      "es": ["[Por completar: objetivos del proyecto, qué hizo Loquis, resultados y cifras.]"],
-      "en": ["[To be completed: project goals, what Loquis did, results and figures.]"]
+      "it": [
+        "## Il progetto",
+        "Italia.it Videopodcast è la serie prodotta da Loquis con il Ministero del Turismo per raccontare l’Italia una regione alla volta. Sono 21 episodi, ciascuno dedicato a un territorio e affidato alla voce di chi lo conosce da vicino.",
+        "## Il format",
+        "Alla conduzione ci sono l’attore Guglielmo Poggi e l’archeologa Carolina Cosentino: uno sguardo abituato alle storie e uno abituato a leggere le tracce del passato.",
+        "In ogni puntata incontrano un personaggio legato alla regione. È l’ospite a fare da guida: attraverso la sua esperienza la conversazione passa da un luogo all’altro e il territorio si scopre dalla voce di una persona, non da un elenco di cose da vedere.",
+        "## Dal video all’app",
+        "La serie si guarda e si ascolta. I contenuti audio e video sono integrati nell’app italia.it, in una sezione dedicata, e le notifiche geolocalizzate li segnalano a chi si trova nei luoghi raccontati."
+      ],
+      "es": [
+        "## El proyecto",
+        "Italia.it Videopodcast es la serie producida por Loquis con el Ministerio de Turismo italiano para contar Italia región a región. Son 21 episodios, cada uno dedicado a un territorio y confiado a la voz de quien lo conoce de cerca.",
+        "## El formato",
+        "Presentan la serie el actor Guglielmo Poggi y la arqueóloga Carolina Cosentino: una mirada acostumbrada a las historias y otra acostumbrada a leer las huellas del pasado.",
+        "En cada episodio conversan con un personaje vinculado a la región. Es la persona invitada quien hace de guía: a través de su experiencia, la conversación pasa de un lugar a otro y el territorio se descubre en la voz de alguien, no en una lista de cosas que ver.",
+        "## Del vídeo a la app",
+        "La serie se ve y se escucha. Los contenidos de audio y vídeo están integrados en la app italia.it, en una sección propia, y las notificaciones geolocalizadas avisan a quien se encuentra en los lugares narrados."
+      ],
+      "en": [
+        "## The project",
+        "Italia.it Videopodcast is the series produced by Loquis with Italy’s Ministry of Tourism to tell the story of Italy one region at a time. It runs to 21 episodes, each devoted to one area and entrusted to the voice of someone who knows it well.",
+        "## The format",
+        "The hosts are actor Guglielmo Poggi and archaeologist Carolina Cosentino: one with an eye for stories, the other for traces of the past.",
+        "In each episode they meet a guest with ties to the region. The guest acts as the guide: drawing on their experience, the conversation moves from place to place, and the area is discovered through a person’s voice rather than a list of sights.",
+        "## From video to app",
+        "The series can be watched or listened to. The audio and video content is integrated into the italia.it app, in a dedicated section, and geolocated notifications point it out to people who are in the places being described."
+      ]
     }
   },
   {
