@@ -91,7 +91,7 @@
     "prev": "Precedente", "next": "Successivo",
     "clients": "Ci hanno scelto",
     "clientsAria": "Brand e partner che hanno scelto Loquis",
-    "maps": "Le mappe sonore create su Loquis",
+    "maps": "Mappe Sonore e Podcast Tour",
     "excerpt": "Ascolta un estratto",
     "cat": { "hospitality": "Hospitality", "mobility": "Mobilità", "publishing": "Editoria", "culture": "Cultura", "travel": "Travel", "public": "Ente", "museums": "Musei", "destinations": "Destinazioni", "pubdest": "Editoria e destinazione", "intl": "Tour internazionale", "trails": "Cammini e territori", "quiz": "Quiz e territorio" }
   },
@@ -106,8 +106,8 @@
   },
   "obs": {
     "label": "Osservatorio", "side": "aggiornato ogni settimana",
-    "h2": "Cosa succede nel marketing del territorio.",
-    "p": "<b>Lo storytelling dei luoghi, osservato da vicino.</b> Notizie, progetti e bandi su come destinazioni, enti e imprese raccontano i propri luoghi, dal più recente. Ogni notizia rimanda all’articolo originale.",
+    "h2": "Come si raccontano i territori.",
+    "p": "<b>Lo storytelling dei luoghi, osservato da vicino.</b> Notizie e progetti su come destinazioni, enti e imprese raccontano i propri luoghi, dal più recente. Ogni notizia rimanda all’articolo originale.",
     "all": "Tutte le notizie nel Magazine",
     "readOn": "Leggi su",
     "readPress": "Leggi nella rassegna stampa",
