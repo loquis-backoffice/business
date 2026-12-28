@@ -91,7 +91,7 @@
     "prev": "Anterior", "next": "Siguiente",
     "clients": "Nos han elegido",
     "clientsAria": "Marcas y socios que han elegido Loquis",
-    "maps": "Los mapas sonoros creados en Loquis",
+    "maps": "Mapas Sonoros y Podcast Tours",
     "excerpt": "Escucha un fragmento",
     "cat": { "hospitality": "Hostelería", "mobility": "Movilidad", "publishing": "Editorial", "culture": "Cultura", "travel": "Viajes", "public": "Institución", "museums": "Museos", "destinations": "Destinos", "pubdest": "Editorial y destino", "intl": "Tour internacional", "trails": "Caminos y territorios", "quiz": "Quiz y territorio" }
   },
@@ -106,7 +106,7 @@
   },
   "obs": {
     "label": "Observatorio", "side": "actualizado cada semana",
-    "h2": "Qué pasa en el marketing territorial.",
+    "h2": "Cómo se cuentan los territorios.",
     "p": "<b>El storytelling de los lugares, observado de cerca.</b> Noticias, proyectos y convocatorias sobre cómo destinos, entidades y empresas cuentan sus lugares, de la más reciente a la más antigua. Cada noticia enlaza al artículo original.",
     "all": "Todas las noticias en el Magazine",
     "readOn": "Leer en",

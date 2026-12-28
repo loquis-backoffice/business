@@ -91,7 +91,7 @@
     "prev": "Previous", "next": "Next",
     "clients": "They chose us",
     "clientsAria": "Brands and partners that chose Loquis",
-    "maps": "Sound maps created on Loquis",
+    "maps": "Sound Maps and Podcast Tours",
     "excerpt": "Listen to an excerpt",
     "cat": { "hospitality": "Hospitality", "mobility": "Mobility", "publishing": "Publishing", "culture": "Culture", "travel": "Travel", "public": "Public body", "museums": "Museums", "destinations": "Destinations", "pubdest": "Publishing and destination", "intl": "International tour", "trails": "Trails and territories", "quiz": "Quiz and territory" }
   },
@@ -106,7 +106,7 @@
   },
   "obs": {
     "label": "Observatory", "side": "updated every week",
-    "h2": "What is happening in place marketing.",
+    "h2": "How places tell their stories.",
     "p": "<b>The storytelling of places, seen up close.</b> News, projects and calls for funding on how destinations, public bodies and businesses tell the stories of their places, most recent first. Every item links to the original article.",
     "all": "All the news in the Magazine",
     "readOn": "Read on",

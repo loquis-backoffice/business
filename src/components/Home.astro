@@ -310,7 +310,7 @@ const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp
   const pj = document.querySelector<HTMLElement>('[data-pj-track]');
   if (pj) {
     let i = 0; const n = pj.children.length;
-    const go = (k: number) => { i = ((k % n) + n) % n; pj.style.transform = `translateX(${-i * 324}px)`; };
+    const go = (k: number) => { i = ((k % n) + n) % n; const el = pj.children[i] as HTMLElement; pj.style.transform = `translateX(${-(el.offsetLeft - (pj.children[0] as HTMLElement).offsetLeft)}px)`; };
     document.querySelector('[data-pj-prev]')?.addEventListener('click', () => go(i - 1));
     document.querySelector('[data-pj-next]')?.addEventListener('click', () => go(i + 1));
   }

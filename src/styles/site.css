@@ -349,6 +349,13 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .pj a { color: var(--ink); text-decoration: none; display: flex; flex-direction: column; gap: 12px; }
 .pj a .caps { font-size: 12px; }
 .pj a strong { font-family: var(--display); font-weight: 600; font-size: 24px; line-height: 1.15; }
+@media (max-width: 699px) {
+  .pj-track { gap: 16px; }
+  .pj { flex-basis: calc((100% - 32px) / 2.25); min-width: 0; }
+  .pj a .caps { font-size: 11px; letter-spacing: 0.08em; }
+  .pj a strong { font-size: 18px; }
+  .pj-cover .play { left: 8px; bottom: 8px; }
+}
 
 /* Numeri */
 .nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; }
