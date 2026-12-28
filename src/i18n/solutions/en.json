@@ -14,7 +14,7 @@
     "description": "Podcast channels, audio guides, QR signage, proximity messages and licensed content: compare Loquis solutions for public bodies, museums and businesses.",
     "h1": "A solution<br><span class=\"accent\">for every place.</span>",
     "lead": "Six ready-made formats to bring the stories of an area, a museum or a business to listeners. Start from what you want to achieve: each card tells you who it is for, what it includes and what it costs.",
-    "cardsH2": "What do you want to do?",
+    "cardsH2": "What do you want to do?", "cardsNote": "In the pictures: the Loquis map, four Genius Loquis stories, “Mosaico di voci” in Ostia antica, the signage in Reggio Emilia, an illustration of Local Advertising and the news of Loquis podcasts on Italia.it.",
     "compareLabel": "Comparison", "compareH2": "The six solutions, side by side.",
     "compareP": "Every project can have three components: <b class=\"p\">production</b> of the content, <b class=\"d\">distribution</b> where it is needed and <b class=\"r\">promotion</b> to the right audience.",
     "colName": "Solution",
@@ -22,21 +22,21 @@
     "extraP": "Four services that complete the solutions or stand on their own, always on quotation.",
     "extra": [
       { "id": "video-podcast", "name": "Video podcast", "for": "Brands, media, companies", "text": "We record the podcast on video too, publish it on YouTube and social media and promote it with short clips.", "example": "Example: Italia.it Videopodcast, with Italy’s Ministry of Tourism", "link": "italia" },
-      { "id": "progetti-digitali", "name": "Digital projects", "for": "Public bodies, museums, destinations", "text": "We design websites, apps and interactive experiences around your stories, so listeners also find maps, itineraries and visitor information." },
-      { "id": "produzione-ai", "name": "AI production", "for": "Multilingual and large-scale projects", "text": "We produce audio content with synthetic voices and translations, to cover many languages and many places in a short time." },
-      { "id": "webinar", "name": "Webinar", "for": "Companies, public bodies, training", "text": "We design and host webinars for your team or your audience, promote them and publish them as podcasts too." }
+      { "id": "progetti-digitali", "name": "Integrated digital projects", "for": "Public bodies, museums, destinations", "text": "We are experts in integrated tourism marketing projects, with events, local activities, video mapping, training and more." },
+      { "id": "produzione-ai", "name": "AI audio production", "for": "Multilingual and large-scale projects", "text": "We produce podcasts and audio content with advanced AI voice systems, in every language of the world, with recognisable voices of the highest quality." },
+      { "id": "webinar", "name": "Webinars and training", "for": "Companies, public bodies, training", "text": "We design and host live webinars and training courses for students, tourism operators and local experts." }
     ],
     "helpH2": "Not sure which one to choose?",
     "helpP": "Tell us about the place, the audience and the goal. We will suggest where to start, or how to combine more than one solution."
   },
   "items": {
     "mappe-sonore": {
-      "name": "Sound Maps", "goal": "Tell the story of an area or a brand",
+      "name": "Sound Maps", "goal": "Tell the story of an area",
       "title": "Sound Maps: a podcast for your destination | Loquis",
       "description": "A geolocated podcast channel for destinations, public bodies and brands: production, publishing on Loquis, Spotify and Apple Podcasts, promotion plan.",
-      "promise": "Your area’s podcast channel, on the map.",
+      "promise": "Geolocated podcasts on a map, to enrich the visit and help people discover places.",
       "lead": "We gather the stories of your places on a map made for listening. Each episode is tied to a point on the map: people listen on site or from home.",
-      "who": "Municipalities, destinations, trails, parks, brands with places to talk about",
+      "who": "Villages, destinations, trails, parks, roads and railways",
       "where": "Loquis, podcast platforms, partner websites, QR codes on the ground",
       "cost": "On quotation. Self-managed from €0",
       "what": { "h2": "A channel with your name on it.", "items": [
@@ -88,7 +88,7 @@
       "description": "The story of your business in a crafted podcast: interview, editing and publishing on Loquis, Spotify, Apple Podcasts and Amazon Music.",
       "promise": "The story of your business, in your own voice.",
       "lead": "A journalist interviews you, we edit the story with music and sound and publish it. Your customers listen from a QR code on your premises, on your website or in podcast apps.",
-      "who": "Wineries, workshops, restaurants, hotels, company museums, producers",
+      "who": "Wineries, workshops, restaurants, resorts, galleries, local experiences",
       "where": "Genius Loquis channel, podcast platforms, QR on your premises, your website",
       "cost": "€1,190 + VAT, production and first year",
       "promo": { "until": "Offer until 31 December 2026", "cost": "€490 + VAT instead of €1,190, until 31 December 2026", "price": "€490", "old": "€1,190", "instead": "instead of", "note": "+ VAT, production and first year of publishing included", "save": "You save €700 in the first year and €100 on every renewal." },
@@ -124,14 +124,14 @@
       "next": { "local-advertising": "To invite people passing near your business to listen.", "licensing": "To offer your guests the stories of the surrounding area too." }
     },
     "podcast-tour": {
-      "name": "Podcast Tour", "goal": "Guide a visit or a journey",
+      "name": "Podcast Tour", "goal": "Enrich the visit",
       "title": "Podcast Tour: audio guides for visits and trips | Loquis",
       "description": "The audio guide people play on their own smartphone: tailor-made stories for museums, archaeological parks, exhibitions, cities and itineraries.",
       "promise": "The audio guide you listen to like a podcast.",
       "lead": "Instead of labels read aloud, a story. Visitors and travellers open a QR code, use their own smartphone and follow the route at their own pace, with no device to collect.",
-      "who": "Museums, archaeological parks, exhibitions, destinations, cultural foundations",
+      "who": "Museums, archaeological parks, galleries, exhibitions",
       "where": "QR code and link in the browser, Loquis app",
-      "cost": "On quotation",
+      "cost": "On quotation. Self-managed from €0",
       "what": { "h2": "A route to follow by ear.", "items": [
         ["Stories, not labels", "Each stop is a short story with voice, music and sound: eyes stay on the works and the places."],
         ["No devices", "People listen on their own phone through a QR code, even without installing the app."],
@@ -148,8 +148,9 @@
         ["destinazioni", "Cities and destinations", "A walk through the old town becomes a story in stages, to follow on foot and independently."],
         ["cammino", "Itineraries and journeys", "The stories go with people from one stop to the next, and can also be played before setting off."]
       ] },
-      "price": { "h2": "Tailored to your route.", "cards": [
-        { "name": "Tailor-made tour", "price": "On quotation", "note": "For museums, archaeological parks, exhibitions, cities and itineraries", "list": ["Stories written and recorded for your route", "QR codes and access links", "The cost depends on number of stops and languages"], "cta": "contact" }
+      "price": { "h2": "We create it, or you run it.", "cards": [
+        { "name": "Tailor-made tour", "price": "On quotation", "note": "For museums, archaeological parks, exhibitions, cities and itineraries", "list": ["Stories written and recorded for your route", "QR codes and access links", "The cost depends on number of stops and languages"], "cta": "contact" },
+        { "name": "Self-managed", "price": "From €0", "note": "With Loquis Studio", "list": ["You upload, publish and update the stops yourself", "The plans are those of Loquis Studio, and the first one is free", "Content production is not included"], "cta": "studio", "ctaLabel": "Go to Loquis Studio" }
       ] },
       "faq": [
         ["Do visitors need to install an app?", "No. The tour opens in the smartphone browser with a QR code or a link. Those who prefer can also listen in the Loquis app."],
@@ -160,12 +161,12 @@
       "next": { "segnaletica-interattiva": "To mark the stops with signs and QR codes.", "mappe-sonore": "To gather several routes in a channel with your name." }
     },
     "segnaletica-interattiva": {
-      "name": "Interactive signage", "goal": "Give signs and routes a voice",
+      "name": "Interactive signage", "goal": "Give physical signs a voice",
       "title": "Interactive signage with QR codes and podcasts | Loquis",
       "description": "QR signs and totems that let people hear the stories of places, in the browser and without an app. For municipalities, trails, museums and parks.",
-      "promise": "The sign marks the place. The QR code tells its story.",
+      "promise": "Built-in podcasts, opened with a QR code.",
       "lead": "Signs and totems along a route, each with its own QR code. Passers-by scan it and hear the story of what is in front of them, in the browser, with nothing to install.",
-      "who": "Municipalities, destinations, trails, museums and archaeological parks",
+      "who": "Municipalities, destinations, museums, archaeological parks",
       "where": "On site, from the QR code. The stories are also available on Loquis",
       "cost": "On quotation",
       "what": { "h2": "Every point of interest becomes a story to hear.", "items": [
@@ -197,14 +198,14 @@
       "next": { "mappe-sonore": "To produce the stories and gather them in a channel for the area.", "podcast-tour": "To turn the stops into a guided visit." }
     },
     "local-advertising": {
-      "name": "Local Advertising", "goal": "Get noticed by people nearby",
+      "name": "Local Advertising", "goal": "Proximity audio ads",
       "title": "Local Advertising: proximity audio messages | Loquis",
-      "description": "Audio messages and notifications that reach people near your business or event, thanks to GPS. €500 for 3,000 listens.",
-      "promise": "Your message, to people already nearby.",
+      "description": "Audio messages and notifications that reach people near your business or event, thanks to GPS. From €500 for 3,000 listens.",
+      "promise": "Your message for people nearby.",
       "lead": "We record a short audio message and deliver it to people using Loquis in the area you choose. It is an invitation a few steps away, while they are already exploring.",
-      "who": "Local businesses, tourist experiences, mobility operators",
+      "who": "Local businesses, tourist experiences, events",
       "where": "Loquis app, with GPS and notifications",
-      "cost": "€500 for 3,000 listens",
+      "cost": "From €500 for 3,000 listens",
       "what": { "h2": "The right advertising, in the right place.", "items": [
         ["You choose the area", "The message is triggered around a place: a shop, a station, an event venue."],
         ["A message made for listening", "Script and voice are designed for people on the move: short, clear, with a precise invitation."],
@@ -238,7 +239,7 @@
         "alt": "Trenino Verde delle Alpi poster: the BLS train among meadows and mountains"
       },
       "price": { "h2": "You know the cost in advance.", "cards": [
-        { "name": "Proximity campaign", "price": "€500", "note": "For 3,000 listens", "list": ["Definition of area and audience", "Writing and recording of the message", "Activation in the Loquis app", "For large areas or several messages we prepare a quotation"], "cta": "contact" }
+        { "name": "Proximity campaign", "price": "From €500", "note": "For 3,000 listens", "list": ["Definition of area and audience", "Writing and recording of the message", "Activation in the Loquis app", "For large areas or several messages we prepare a quotation"], "cta": "contact" }
       ] },
       "faq": [
         ["Who receives the message?", "People who use Loquis, are in the chosen area and have turned on location and notifications. It is always up to them whether to listen."],
@@ -249,14 +250,14 @@
       "next": { "genius-loquis": "To have a full story to offer after the invitation.", "mappe-sonore": "To promote an entire channel for the area." }
     },
     "licensing": {
-      "name": "Licensing", "goal": "Bring podcasts to your website or app",
+      "name": "Licensing", "goal": "Add podcasts to your offer",
       "title": "Licensing: Loquis podcasts in your site or app | Loquis",
       "description": "Bring Loquis geolocated podcasts to your website or app with widgets, API and white label. For portals, tour operators, hotels and mobility.",
-      "promise": "Podcasts of places, on your website or in your app.",
+      "promise": "Our best podcasts for your website or app.",
       "lead": "The Loquis catalogue is ready to use: audio content tied to places, to add to your website or your app. Your users listen without leaving your service.",
-      "who": "Travel portals, tour operators, hotels, travel agencies, publishers, mobility",
+      "who": "Travel portals, tour operators, hotels, travel agencies, publishers, trains and airlines",
       "where": "On your website, in your app, from a QR code in the hotel",
-      "cost": "Hotel audio map at €80 a month. Integrations and white label on quotation",
+      "cost": "On quotation, from €80 a month",
       "what": { "h2": "Ready content, tailored integration.", "items": [
         ["A catalogue by place", "We select the stories according to the areas and languages you need."],
         ["The technology that suits you", "A widget to paste into a page, API and SDK for an app, or a white-label version with your brand."],
