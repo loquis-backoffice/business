@@ -10,39 +10,51 @@
       "es": "Italia.it Videopodcast: un viaje por las regiones italianas, con el Ministerio de Turismo italiano y Loquis",
       "en": "Italia.it Videopodcast: a journey through the Italian regions, with Italy’s Ministry of Tourism and Loquis"
     },
-    "video": "https://www.youtube.com/watch?v=C1itAeLxcxQ",
+    "video": "https://www.youtube.com/playlist?list=PLABz8d0sigzE",
     "summary": {
-      "it": "Una serie video di 21 episodi per raccontare tutte le regioni d’Italia. In ogni puntata una persona legata a quel territorio ci guida alla scoperta dei suoi luoghi.",
-      "es": "Una serie en vídeo de 21 episodios para contar todas las regiones de Italia. En cada entrega, una persona vinculada a ese territorio nos guía por sus lugares.",
-      "en": "A 21-episode video series telling the story of every region of Italy. In each episode, someone with ties to the area guides us through its places."
+      "it": "Una serie di 21 episodi per raccontare tutte le regioni d’Italia. In ogni puntata un personaggio legato a quel territorio ci porta nei suoi luoghi.",
+      "es": "Una serie de 21 episodios para contar todas las regiones de Italia. En cada entrega, un personaje vinculado a ese territorio nos lleva a sus lugares.",
+      "en": "A 21-episode series telling the story of every region of Italy. In each episode, a guest with ties to the area takes us to the places that matter to them."
     },
     "body": {
       "it": [
         "## Il progetto",
-        "Italia.it Videopodcast è la serie prodotta da Loquis con il Ministero del Turismo per raccontare l’Italia una regione alla volta. Sono 21 episodi, ciascuno dedicato a un territorio e affidato alla voce di chi lo conosce da vicino.",
-        "## Il format",
-        "Alla conduzione ci sono l’attore Guglielmo Poggi e l’archeologa Carolina Cosentino: uno sguardo abituato alle storie e uno abituato a leggere le tracce del passato.",
-        "In ogni puntata incontrano un personaggio legato alla regione. È l’ospite a fare da guida: attraverso la sua esperienza la conversazione passa da un luogo all’altro e il territorio si scopre dalla voce di una persona, non da un elenco di cose da vedere.",
-        "## Dal video all’app",
-        "La serie si guarda e si ascolta. I contenuti audio e video sono integrati nell’app italia.it, in una sezione dedicata, e le notifiche geolocalizzate li segnalano a chi si trova nei luoghi raccontati."
+        "«Italia.it - Il videopodcast» è un progetto del Ministero del Turismo realizzato con Loquis Factory: 21 episodi per attraversare l’Italia una regione alla volta, ciascuno affidato a una persona che a quel territorio è legata.",
+        "Conducono l’attore Guglielmo Poggi e l’archeologa Carolina Cosentino. In studio con loro si siedono ospiti di mestieri diversi: una chef, un cantautore, un’attrice.",
+        "## Il format: una persona, tre luoghi",
+        "Ogni ospite racconta la propria regione attraverso tre luoghi: quello della memoria, quello dell’esperienza e quello della scoperta. È una struttura semplice, che tiene insieme la serie e lascia a ogni puntata la sua voce.",
+        "La Puglia di Cristina Bowerman passa per Cerignola, il Gargano e Bari, tra i sapori di famiglia e una cucina aperta agli incontri. Il Veneto di Krano va da Valdobbiadene a Padova e a Venezia, dove il cantautore consiglia di perdersi.",
+        "## Una puntata: la Liguria di Miriam Gagino",
+        "Miriam Gagino, attrice e autrice di poesie, parte da Dolceacqua, il borgo del ponte e del castello dipinti da Monet, e in studio legge i versi che gli ha dedicato. A Bordighera ritrova gli amici del liceo e i primi passi a teatro. Per la scoperta sceglie Camogli, poi aggiunge una tappa fuori programma: Varigotti.",
+        "Così un territorio si scopre dai ricordi di chi lo conosce, e chi ascolta ha già un itinerario da seguire.",
+        "## Dove si guarda e si ascolta",
+        "Le puntate escono sul canale YouTube di Italia.it. I contenuti audio e video sono integrati anche nell’app italia.it, con una sezione dedicata e notifiche geolocalizzate."
       ],
       "es": [
         "## El proyecto",
-        "Italia.it Videopodcast es la serie producida por Loquis con el Ministerio de Turismo italiano para contar Italia región a región. Son 21 episodios, cada uno dedicado a un territorio y confiado a la voz de quien lo conoce de cerca.",
-        "## El formato",
-        "Presentan la serie el actor Guglielmo Poggi y la arqueóloga Carolina Cosentino: una mirada acostumbrada a las historias y otra acostumbrada a leer las huellas del pasado.",
-        "En cada episodio conversan con un personaje vinculado a la región. Es la persona invitada quien hace de guía: a través de su experiencia, la conversación pasa de un lugar a otro y el territorio se descubre en la voz de alguien, no en una lista de cosas que ver.",
-        "## Del vídeo a la app",
-        "La serie se ve y se escucha. Los contenidos de audio y vídeo están integrados en la app italia.it, en una sección propia, y las notificaciones geolocalizadas avisan a quien se encuentra en los lugares narrados."
+        "«Italia.it - Il videopodcast» es un proyecto del Ministerio de Turismo italiano realizado con Loquis Factory: 21 episodios para recorrer Italia región a región, cada uno confiado a una persona vinculada a ese territorio.",
+        "Presentan la serie el actor Guglielmo Poggi y la arqueóloga Carolina Cosentino. En el estudio los acompañan personas de oficios distintos: una chef, un cantautor, una actriz.",
+        "## El formato: una persona, tres lugares",
+        "Cada personaje cuenta su región a través de tres lugares: el de la memoria, el de la experiencia y el del descubrimiento. Es una estructura sencilla, que da unidad a la serie y deja a cada episodio su propia voz.",
+        "La Apulia de Cristina Bowerman pasa por Cerignola, el Gargano y Bari, entre los sabores de familia y una cocina abierta a los encuentros. El Véneto de Krano va de Valdobbiadene a Padua y a Venecia, donde el cantautor aconseja perderse.",
+        "## Un episodio: la Liguria de Miriam Gagino",
+        "Miriam Gagino, actriz y autora de poesía, parte de Dolceacqua, el pueblo del puente y el castillo pintados por Monet, y lee en el estudio los versos que le ha dedicado. En Bordighera reencuentra a los amigos del instituto y sus primeros pasos en el teatro. Para el descubrimiento elige Camogli y luego añade una parada fuera de programa: Varigotti.",
+        "Así, un territorio se descubre a través de los recuerdos de quien lo conoce, y quien escucha ya tiene un itinerario que seguir.",
+        "## Dónde verlo y escucharlo",
+        "Los episodios se publican en el canal de YouTube de Italia.it. Los contenidos de audio y vídeo están integrados también en la app italia.it, con una sección propia y notificaciones geolocalizadas."
       ],
       "en": [
         "## The project",
-        "Italia.it Videopodcast is the series produced by Loquis with Italy’s Ministry of Tourism to tell the story of Italy one region at a time. It runs to 21 episodes, each devoted to one area and entrusted to the voice of someone who knows it well.",
-        "## The format",
-        "The hosts are actor Guglielmo Poggi and archaeologist Carolina Cosentino: one with an eye for stories, the other for traces of the past.",
-        "In each episode they meet a guest with ties to the region. The guest acts as the guide: drawing on their experience, the conversation moves from place to place, and the area is discovered through a person’s voice rather than a list of sights.",
-        "## From video to app",
-        "The series can be watched or listened to. The audio and video content is integrated into the italia.it app, in a dedicated section, and geolocated notifications point it out to people who are in the places being described."
+        "“Italia.it - Il videopodcast” is a project by Italy’s Ministry of Tourism, made with Loquis Factory: 21 episodes that cross Italy one region at a time, each entrusted to someone with ties to the area.",
+        "The hosts are actor Guglielmo Poggi and archaeologist Carolina Cosentino. Their studio guests come from different walks of life: a chef, a singer-songwriter, an actress.",
+        "## The format: one person, three places",
+        "Each guest describes their region through three places: one of memory, one of experience and one of discovery. It is a simple structure that holds the series together and leaves every episode its own voice.",
+        "Cristina Bowerman’s Puglia runs through Cerignola, the Gargano and Bari, between family flavours and a cuisine open to new encounters. Krano’s Veneto goes from Valdobbiadene to Padua and on to Venice, where the singer-songwriter’s advice is to get lost.",
+        "## One episode: Miriam Gagino’s Liguria",
+        "Miriam Gagino, an actress and poet, starts from Dolceacqua, the village whose bridge and castle were painted by Monet, and reads in the studio the lines she wrote for it. Bordighera brings back school friends and her first steps on stage. For discovery she picks Camogli, then adds an unplanned stop: Varigotti.",
+        "An area is discovered through the memories of someone who knows it, and listeners come away with an itinerary to follow.",
+        "## Where to watch and listen",
+        "Episodes are released on the Italia.it YouTube channel. The audio and video content is also integrated into the italia.it app, with a dedicated section and geolocated notifications."
       ]
     }
   },
