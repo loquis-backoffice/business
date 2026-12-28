@@ -123,7 +123,7 @@ const num = () => String(++n).padStart(2, '0');
         const Tag = p.href ? 'a' : 'div';
         return (
           <li><Tag href={p.href || undefined} rel={p.external ? 'noopener' : undefined}>
-            <img src={p.image} alt={p.alt} width={s.square ? 600 : 800} height={s.square ? 600 : 450} loading="lazy">
+            <img src={p.image} alt={p.alt} width={s.square ? 600 : 800} height={s.square ? 600 : 450} style={p.ratio && `aspect-ratio: ${p.ratio}`} loading="lazy">
             <h3>{p.name}{p.href && <span class="accent-dark" aria-hidden="true"> {p.external ? '↗' : '→'}</span>}</h3><p>{p.text}</p>
           </Tag></li>
         );

@@ -312,15 +312,18 @@
     "mhg": "Audioguide multilingue della Costa degli Dei per gli ospiti degli hotel del gruppo.",
     "italia": "Audio e video sulle regioni italiane, integrati nell’app italia.it.",
     "moovit": "Le storie della città nell’app di chi si sposta, con notifiche e una sezione dedicata.",
-    "reggio": "I QR sui luoghi della città aprono i podcast del Comune, in italiano e in inglese.",
+    "reggio": "Plance con la mappa della città e leggii accanto ai monumenti: i QR aprono i podcast del Comune, in italiano e in inglese.",
     "barocco-qr": "I QR sui luoghi del Barocco portano ai podcast del canale Enjoy Barocco, da Ragusa a Modica, Scicli e Ispica.",
     "villasimius": "Una plancia con la mappa del territorio, trenta luoghi da scoprire e un QR per ascoltarne le storie.",
+    "sardara": "Un totem con l’elenco dei luoghi, la mappa del paese e un QR per ascoltarne le storie.",
     "gnamc-totem": "In sala, un totem invita all’ascolto: si inquadra il QR e parte il podcast tour «Guarda oltre».",
-    "frecciarossa": "I podcast turistici di Loquis su FrecciaPlay, il portale di intrattenimento a bordo dei Frecciarossa."
+    "frecciarossa": "Oltre 100 podcast turistici di Loquis su FrecciaPlay, il portale di intrattenimento a bordo dei Frecciarossa."
   },
   "projectAlts": {
-    "villasimius": "Plancia del Comune di Villasimius con mappa, legenda dei luoghi e QR",
+    "sardara": "Totem del Comune di Sardara con elenco dei luoghi, mappa e QR",
+    "reggio": "A Reggio Emilia, una plancia con la mappa della città e il leggio della Basilica di San Prospero",
+    "villasimius": "La plancia del Comune di Villasimius su una recinzione, con mappa, legenda dei luoghi e QR",
     "gnamc-totem": "Totem «Guarda oltre, podcast tour» con QR in una sala della GNAMC",
-    "frecciarossa": "Uno smartphone a bordo treno con la sezione Podcast turistici del portale Frecce"
+    "frecciarossa": "La sezione Podcast turistici di Loquis nel portale FrecciaPlay, sullo schermo di un portatile"
   }
 }

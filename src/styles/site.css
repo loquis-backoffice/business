@@ -217,7 +217,7 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .sp-projects img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #cdd5c8; margin-bottom: 6px; }
 .sp-projects.is-square img { aspect-ratio: 1 / 1; }
 @media (min-width: 900px) { .sp-projects.is-square, .sp-projects:has(> li:nth-child(6)) { grid-template-columns: repeat(3, 1fr); } }
-@media (min-width: 700px) { .sp-projects.is-wide { grid-template-columns: 1fr 1fr; gap: 48px 32px; } }
+@media (min-width: 700px) { .sp-projects.is-wide { grid-template-columns: 1fr 1fr; gap: 48px 32px; } .sp-projects.is-wide > li:first-child:nth-last-child(odd) { grid-column: 1 / -1; } }
 .sp-projects.is-wide:not(.is-square) > li { max-width: none; }
 .sp-case { display: grid; gap: 28px clamp(28px, 5vw, 72px); }
 .sp-case > * { min-width: 0; }

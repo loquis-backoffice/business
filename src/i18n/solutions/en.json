@@ -312,15 +312,18 @@
     "mhg": "Multilingual audio guides to the Costa degli Dei for guests of the group’s hotels.",
     "italia": "Audio and video about the Italian regions, integrated into the italia.it app.",
     "moovit": "The city’s stories in the app people use to get around, with notifications and a dedicated section.",
-    "reggio": "QR codes at places around the city open the municipality’s podcasts, in Italian and English.",
+    "reggio": "Panels with a map of the city and lecterns beside the monuments: the QR codes open the municipality’s podcasts, in Italian and English.",
     "barocco-qr": "QR codes at Baroque sites lead to the podcasts of the Enjoy Barocco channel, from Ragusa to Modica, Scicli and Ispica.",
     "villasimius": "A panel with a map of the area, thirty places to discover and a QR code to hear their stories.",
+    "sardara": "A totem with the list of places, a map of the town and a QR code to hear their stories.",
     "gnamc-totem": "In the gallery, a totem invites visitors to listen: scan the QR code and the “Guarda oltre” podcast tour begins.",
-    "frecciarossa": "Loquis travel podcasts on FrecciaPlay, the on-board entertainment portal of Frecciarossa trains."
+    "frecciarossa": "Over 100 Loquis travel podcasts on FrecciaPlay, the on-board entertainment portal of Frecciarossa trains."
   },
   "projectAlts": {
-    "villasimius": "Villasimius municipality panel with map, list of places and QR code",
+    "sardara": "Sardara municipality totem with list of places, map and QR code",
+    "reggio": "In Reggio Emilia, a panel with the city map and the lectern of the Basilica of San Prospero",
+    "villasimius": "The Villasimius municipality panel on a fence, with map, list of places and QR code",
     "gnamc-totem": "“Guarda oltre, podcast tour” totem with QR code in a GNAMC room",
-    "frecciarossa": "A smartphone on board a train showing the travel podcasts section of the Frecce portal"
+    "frecciarossa": "The Loquis travel podcasts section on the FrecciaPlay portal, on a laptop screen"
   }
 }

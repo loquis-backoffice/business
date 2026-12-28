@@ -312,15 +312,18 @@
     "mhg": "Audioguías multilingües de la Costa degli Dei para los huéspedes de los hoteles del grupo.",
     "italia": "Audio y vídeo sobre las regiones italianas, integrados en la app italia.it.",
     "moovit": "Las historias de la ciudad en la app de quien se desplaza, con notificaciones y una sección propia.",
-    "reggio": "Los QR en los lugares de la ciudad abren los podcasts del Ayuntamiento, en italiano y en inglés.",
+    "reggio": "Paneles con el mapa de la ciudad y atriles junto a los monumentos: los QR abren los podcasts del Ayuntamiento, en italiano y en inglés.",
     "barocco-qr": "Los QR en los lugares del Barroco llevan a los podcasts del canal Enjoy Barocco, de Ragusa a Modica, Scicli e Ispica.",
     "villasimius": "Un panel con el mapa del territorio, treinta lugares por descubrir y un QR para escuchar sus historias.",
+    "sardara": "Un tótem con la lista de lugares, el mapa del pueblo y un QR para escuchar sus historias.",
     "gnamc-totem": "En la sala, un tótem invita a escuchar: se escanea el QR y empieza el podcast tour «Guarda oltre».",
-    "frecciarossa": "Los podcasts turísticos de Loquis en FrecciaPlay, el portal de entretenimiento a bordo de los Frecciarossa."
+    "frecciarossa": "Más de 100 podcasts turísticos de Loquis en FrecciaPlay, el portal de entretenimiento a bordo de los Frecciarossa."
   },
   "projectAlts": {
-    "villasimius": "Panel del Ayuntamiento de Villasimius con mapa, leyenda de lugares y QR",
+    "sardara": "Tótem del Ayuntamiento de Sardara con lista de lugares, mapa y QR",
+    "reggio": "En Reggio Emilia, un panel con el mapa de la ciudad y el atril de la Basílica de San Próspero",
+    "villasimius": "El panel del Ayuntamiento de Villasimius en una valla, con mapa, leyenda de lugares y QR",
     "gnamc-totem": "Tótem «Guarda oltre, podcast tour» con QR en una sala de la GNAMC",
-    "frecciarossa": "Un smartphone a bordo del tren con la sección de podcasts turísticos del portal Frecce"
+    "frecciarossa": "La sección de podcasts turísticos de Loquis en el portal FrecciaPlay, en la pantalla de un portátil"
   }
 }
