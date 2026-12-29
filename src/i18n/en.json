@@ -5,7 +5,7 @@
     "description": "The world’s first geolocated podcast platform: we produce, distribute and promote the stories of places for destinations, public bodies, museums and businesses.",
     "orgDescription": "Loquis is the world’s first platform for geolocated podcasts (travel podcasts): it produces, distributes and promotes the stories of places for tourist destinations, public bodies, museums and businesses."
   },
-  "nav": { "label": "Main navigation", "home": "Loquis, back to home", "factory": "Factory", "solutions": "Solutions", "projects": "Projects", "observatory": "Observatory", "about": "About us", "contact": "Contact us", "menu": "Open or close the menu", "language": "Language" },
+  "nav": { "skip": "Skip to content", "label": "Main navigation", "home": "Loquis, back to home", "factory": "Factory", "solutions": "Solutions", "projects": "Projects", "observatory": "Observatory", "about": "About us", "contact": "Contact us", "menu": "Open or close the menu", "language": "Language" },
   "hero": {
     "kicker": "Geolocated podcasts for destinations, culture and business",
     "h1": "Every place<br>has a <span class=\"accent\">voice.</span>",
@@ -13,7 +13,7 @@
     "tags": ["Production", "Distribution", "Promotion"],
     "scroll": "scroll",
     "podcast": ["In viaggio con Fresi", "La leggenda di Tavolara"],
-    "credit": "Photomontage made with AI from two Wikimedia Commons photos: the landscape by Roberto Mura (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA 3.0</a>) and the portrait by Francyskus (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>). Image distributed under licence <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA</a>.",
+    "credit": "Photomontage made with AI from two Wikimedia Commons photos: the landscape by Roberto Mura (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA 3.0</a>) and the portrait by Francyskus (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>). Image distributed under the <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA</a> licence.",
     "alt": "Photomontage: Stefano Fresi with a backpack on a trail on Tavolara Island, with the sea in the background"
   },
   "about": {
@@ -29,7 +29,7 @@
     "label": "Production", "side": "Loquis Factory",
     "h2": "For every place,<br>its own podcast.",
     "p": "<b class=\"accent\">Loquis Factory is the only podcast production company specialised in telling the stories of places.</b> A network of more than 100 writers, voice talents, creators and sound designers turns each place into its podcast: field research, scriptwriting, voices and sound design.",
-    "cta": "Discover the Factory",
+    "cta": "Talk to the Factory",
     "stylesLabel": "Production styles",
     "styles": [
       ["Narrative", "One voice tells the story, with music and the sounds of the place."],
@@ -164,6 +164,7 @@
     "empty": "Press coverage will be published here.",
     "source": "Read at the source", "back": "Back to the press room",
     "links": "In the press",
+    "solution": "For a project like this: {name}",
     "readArticle": "Read the article",
     "listen": "Listen to the channel on Loquis",
     "read": "Read"
@@ -178,6 +179,6 @@
     "accessibility": { "title": "Accessibility statement", "description": "Information on the accessibility of the Loquis Business website." },
     "pending": "[Text to be provided.]"
   },
-  "notFound": { "title": "Page not found", "text": "The address has changed or the page no longer exists.", "home": "Go to the home page" },
+  "notFound": { "title": "Page not found", "text": "The address has changed or the page no longer exists. You can start again from here.", "home": "Go to the home page" },
   "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 }

@@ -27,6 +27,7 @@ b.p { color: var(--green); } b.d { color: var(--blue); } b.r { color: var(--oran
 .light b.p { color: var(--green-d); } .light b.d { color: var(--blue-d); } .light b.r { color: var(--orange-d); }
 .btn { display: inline-block; font-family: var(--sans); text-transform: uppercase; letter-spacing: 0.14em; font-size: 14px; color: var(--ink); background: var(--green); text-decoration: none; padding: 14px 20px; border: 0; cursor: pointer; min-height: 48px; }
 .btn:hover { color: var(--ink); background: #aef3b8; }
+.light a.btn:not(.btn-line) { color: var(--ink); }
 .btn-line { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
 .btn-line:hover { background: var(--ink); color: var(--paper); }
 

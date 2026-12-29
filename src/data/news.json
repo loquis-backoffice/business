@@ -58,7 +58,7 @@
     "url": "https://www.ansa.it/friuliveneziagiulia/notizie/2026/12/18/verso-pordenone-2027-arriva-il-podcast-che-racconta-la-citta_60b1c455-304c-44c1-8210-dee9f1fa31a0.html",
     "title": {
       "it": "«L’inatteso»: Pordenone si racconta in podcast verso il 2027",
-      "es": "«L’inatteso»: Pordenone se cuenta en un pódcast rumbo a 2027",
+      "es": "«L’inatteso»: Pordenone se cuenta en un podcast rumbo a 2027",
       "en": "“L’inatteso”: Pordenone tells its story in a podcast ahead of 2027"
     },
     "summary": {
@@ -540,29 +540,29 @@
   },
   {
     "id": "2026-12-18-mosaicando-sicilia-podcast",
-    "date": "2026-12-18", "source": "Pax · Artribune", "categories": ["podcast", "turismo", "cultura"],
-    "url": "https://bit.ly/4a2WYo3",
+    "date": "2026-12-18", "source": "Mosaicando", "categories": ["podcast", "turismo", "cultura"],
+    "url": "https://www.mosaicando.it/",
     "title": { "it": "Mosaicando: la Sicilia arabo-normanna si visita anche in podcast", "es": "Mosaicando: la Sicilia árabe-normanda se visita también en podcast", "en": "Mosaicando: Arab-Norman Sicily can now be visited by podcast too" },
     "summary": { "it": "La piattaforma per l’itinerario Palermo, Cefalù e Monreale, finanziata dal Ministero del Turismo, unisce sito, app, video, podcast e contenuti in Lingua dei Segni.", "es": "La plataforma del itinerario Palermo, Cefalú y Monreale, financiada por el Ministerio de Turismo italiano, reúne web, app, vídeo, podcast y contenidos en lengua de signos.", "en": "The platform for the Palermo, Cefalù and Monreale itinerary, funded by Italy’s Ministry of Tourism, brings together a website, app, video, podcasts and sign-language content." }
   },
   {
     "id": "2026-12-18-turismo-enogastronomico-66-miliardi",
-    "date": "2026-12-18", "source": "Pax · Artribune", "categories": ["turismo"],
-    "url": "https://bit.ly/4uekqIj",
-    "title": { "it": "Il turismo enogastronomico vale 66 miliardi", "es": "El turismo enogastronómico vale 66.000 millones", "en": "Food and wine tourism is worth 66 billion" },
+    "date": "2026-12-18", "source": "Roberta Garibaldi", "categories": ["turismo"],
+    "url": "https://www.robertagaribaldi.it/rapporto-turismo-enogastronomico-italiano/",
+    "title": { "it": "Il turismo enogastronomico vale 66 miliardi", "es": "El turismo enogastronómico vale 66.000 millones", "en": "Food and wine tourism is worth €66 billion" },
     "summary": { "it": "Il Rapporto 2026 di Roberta Garibaldi: oltre il 72% degli italiani sceglie la meta soprattutto per il cibo. Puglia prima per reputazione.", "es": "El Informe 2026 de Roberta Garibaldi: más del 72 % de los italianos elige destino sobre todo por la comida. Apulia, primera en reputación.", "en": "Roberta Garibaldi’s 2026 Report: more than 72% of Italians choose their destination mainly for the food. Puglia ranks first for reputation." }
   },
   {
     "id": "2026-12-18-bando-patria-della-bellezza",
-    "date": "2026-12-18", "source": "Pax · Artribune", "categories": ["cultura"],
+    "date": "2026-12-18", "source": "Italia Patria della Bellezza", "categories": ["cultura"],
     "url": "https://patriadellabellezza.it/bando",
-    "title": { "it": "Welfare culturale e storie di comunità: due contributi da 20.000 euro", "es": "Bienestar cultural e historias de comunidad: dos ayudas de 20.000 euros", "en": "Cultural welfare and community stories: two grants of 20,000 euros" },
+    "title": { "it": "Welfare culturale e storie di comunità: due contributi da 20.000 euro", "es": "Bienestar cultural e historias de comunidad: dos ayudas de 20.000 euros", "en": "Cultural welfare and community stories: two grants of €20,000" },
     "summary": { "it": "Il bando di Fondazione Italia Patria della Bellezza è aperto a musei, borghi, archivi e parchi archeologici. Candidature fino al 4 febbraio 2027.", "es": "La convocatoria de Fondazione Italia Patria della Bellezza está abierta a museos, pueblos, archivos y parques arqueológicos. Candidaturas hasta el 4 de febrero de 2027.", "en": "The call by Fondazione Italia Patria della Bellezza is open to museums, villages, archives and archaeological parks. Applications until 4 February 2027." }
   },
   {
     "id": "2026-12-18-homo-faber-guide",
-    "date": "2026-12-18", "source": "Pax · Artribune", "categories": ["cultura", "turismo"],
-    "url": "https://bit.ly/4ATJFCo",
+    "date": "2026-12-18", "source": "Homo Faber", "categories": ["cultura", "turismo"],
+    "url": "https://www.homofaber.com/en/artisans",
     "title": { "it": "Homo Faber Guide mappa l’alto artigianato in 55 Paesi", "es": "Homo Faber Guide cartografía la alta artesanía en 55 países", "en": "Homo Faber Guide maps fine craftsmanship in 55 countries" },
     "summary": { "it": "Un’app gratuita per costruire itinerari tra botteghe e atelier, con visite prenotabili per vedere i maestri al lavoro.", "es": "Una app gratuita para crear itinerarios entre talleres y ateliers, con visitas reservables para ver a los maestros trabajando.", "en": "A free app for building itineraries among workshops and ateliers, with bookable visits to see the masters at work." }
   },

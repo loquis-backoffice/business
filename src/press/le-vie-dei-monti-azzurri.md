@@ -3,18 +3,19 @@ title: "Le vie dei Monti Azzurri"
 source: "Loquis"
 date: 2026-05-04
 categories: [podcast, turismo]
-summary: "Il progetto nasce nell’ambito delle strategie di valorizzazione territoriale promosse dall’Unione Montana dei Monti Azzurri, con l’obiettivo di promuovere il patrimonio culturale, paesaggistico e identitario delle Marche interne."
+summary: "Le vie dei Monti Azzurri è il canale podcast su Loquis che racconta le Marche interne. Il progetto nasce nell’ambito delle strategie di valorizzazione territoriale promosse dall’Unione Montana dei Monti Azzurri, con l’obiettivo di promuovere il patrimonio culturale, paesaggistico e identitario del territorio."
 seoTitle: "Le vie dei Monti Azzurri: il podcast delle Marche"
 seoDescription: "Il progetto dell’Unione Montana dei Monti Azzurri con Loquis per far conoscere il patrimonio culturale e paesaggistico delle Marche interne."
+channelUrl: "https://www.loquis.com/it/channel/463495/Le+vie+dei+Monti+Azzurri"
 image: /img/press/le-vie-dei-monti-azzurri.webp
 imageAlt: "Copertina del canale Le vie dei Monti Azzurri: profili di monti, un cavallo e una bicicletta"
 imageSize: [1600, 900]
 es:
-  summary: "El proyecto nace en el marco de las estrategias de puesta en valor territorial promovidas por la Unione Montana dei Monti Azzurri, con el objetivo de promover el patrimonio cultural, paisajístico e identitario del interior de Las Marcas."
+  summary: "Le vie dei Monti Azzurri es el canal de podcast en Loquis que cuenta el interior de Las Marcas. El proyecto nace en el marco de las estrategias de puesta en valor territorial promovidas por la Unione Montana dei Monti Azzurri, con el objetivo de promover el patrimonio cultural, el paisaje y la identidad de la zona."
   seoTitle: "Le vie dei Monti Azzurri: el podcast de Las Marcas"
   seoDescription: "El proyecto de la Unione Montana dei Monti Azzurri con Loquis para dar a conocer el patrimonio cultural y paisajístico del interior de Las Marcas."
 en:
-  summary: "The project is part of the local development strategies promoted by the Unione Montana dei Monti Azzurri, and aims to promote the cultural, landscape and identity heritage of inland Marche."
+  summary: "Le vie dei Monti Azzurri is the podcast channel on Loquis that tells the story of inland Marche. The project is part of the local development strategies promoted by the Unione Montana dei Monti Azzurri, and aims to promote the area’s cultural heritage, landscape and identity."
   seoTitle: "Le vie dei Monti Azzurri: a podcast on inland Marche"
   seoDescription: "The Unione Montana dei Monti Azzurri project with Loquis to showcase the cultural and landscape heritage of inland Marche."
 links:

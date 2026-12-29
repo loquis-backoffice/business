@@ -3,18 +3,19 @@ title: "Casentino, naturalmente autentico"
 source: "Loquis"
 date: 2026-06-18
 categories: [podcast, turismo]
-summary: "Il Casentino si racconta in podcast. È online Casentino naturalmente autentico, il podcast realizzato da Loquis che accompagna ascoltatori e viaggiatori alla scoperta dei paesaggi, delle tradizioni e dei luoghi più rappresentativi della nostra vallata."
+summary: "Il Casentino si racconta in podcast. È online Casentino naturalmente autentico, il podcast realizzato da Loquis che accompagna ascoltatori e viaggiatori alla scoperta dei paesaggi, delle tradizioni e dei luoghi più rappresentativi della vallata."
 seoTitle: "Casentino, naturalmente autentico: il podcast"
 seoDescription: "È online il podcast di Loquis sul Casentino: paesaggi, tradizioni e luoghi più rappresentativi della vallata, da ascoltare in viaggio o da casa."
+channelUrl: "https://www.loquis.com/it/channel/567180/Casentino+naturalmente+autentico"
 image: /img/press/casentino-naturalmente-autentico.webp
 imageAlt: "Copertina del canale Casentino, naturalmente autentico: una persona in un campo di papaveri davanti a un castello"
 imageSize: [1600, 900]
 es:
-  summary: "El Casentino se cuenta en podcast. Ya está en línea Casentino naturalmente autentico, el podcast realizado por Loquis que acompaña a oyentes y viajeros al descubrimiento de los paisajes, las tradiciones y los lugares más representativos de nuestro valle."
+  summary: "El Casentino se cuenta en podcast. Ya está en línea Casentino naturalmente autentico, el podcast realizado por Loquis que acompaña a oyentes y viajeros al descubrimiento de los paisajes, las tradiciones y los lugares más representativos del valle."
   seoTitle: "Casentino, naturalmente autentico: el podcast"
   seoDescription: "Ya está en línea el podcast de Loquis sobre el Casentino: paisajes, tradiciones y los lugares más representativos del valle, para escuchar de viaje o en casa."
 en:
-  summary: "The Casentino tells its story in a podcast. Casentino naturalmente autentico is now online: produced by Loquis, it takes listeners and travellers through the landscapes, traditions and most representative places of our valley."
+  summary: "The Casentino tells its story in a podcast. Casentino naturalmente autentico is now online: produced by Loquis, it takes listeners and travellers through the landscapes, traditions and most representative places of the valley."
   seoTitle: "Casentino, naturalmente autentico: the podcast"
   seoDescription: "Loquis’s podcast about the Casentino is online: landscapes, traditions and the valley’s most representative places, to hear on the road or at home."
 links:

@@ -28,7 +28,7 @@ Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex`, sia nell'HTML sia nel
 
 | Cosa | Dove si mette |
 | --- | --- |
-| Moduli contatti Pipedrive | già collegati, uno per lingua: `pipedriveForms` in `src/config.mjs` |
+| Moduli contatti Pipedrive | già collegati, uno per lingua: `pipedriveForms` in `src/config.mjs`; si caricano quando il visitatore si avvicina alla sezione |
 | Pixel di statistiche | `src/snippets/analytics.html` |
 | iubenda (banner e blocco preventivo) | `src/snippets/iubenda.html` |
 | Audio dell'hero e delle sezioni | `public/audio/<lingua>/` e percorsi in `src/config.mjs` |

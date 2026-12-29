@@ -6,6 +6,7 @@ categories: [podcast, turismo]
 summary: "Un progetto sonoro geolocalizzato che unisce l’architettura asburgica alla grande arte culinaria dell’Ottocento, con la narrazione immersiva firmata da Stefano Fresi."
 seoTitle: "Castelli della Boemia e Moravia: podcast con Fresi"
 seoDescription: "Il podcast geolocalizzato sui castelli della Boemia e Moravia: architettura asburgica e cucina dell’Ottocento, con la voce di Stefano Fresi."
+channelUrl: "https://www.loquis.com/it/channel/580465/Tra+i+castelli+della+Boemia+e+Moravia"
 image: /img/press/tra-i-castelli-della-boemia-e-moravia.webp
 imageAlt: "Copertina del canale Tra i castelli della Boemia e Moravia: un cuoco con un castello sul cappello"
 imageSize: [1600, 900]

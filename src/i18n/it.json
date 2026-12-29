@@ -5,7 +5,7 @@
     "description": "La prima piattaforma al mondo di podcast geolocalizzati: produciamo, distribuiamo e promuoviamo le storie dei luoghi per destinazioni, enti, musei e imprese.",
     "orgDescription": "Loquis è la prima piattaforma al mondo di podcast geolocalizzati (travel podcast): produce, distribuisce e promuove le storie dei luoghi per destinazioni turistiche, enti pubblici, musei e imprese."
   },
-  "nav": { "label": "Navigazione principale", "home": "Loquis, torna alla home", "factory": "Factory", "solutions": "Soluzioni", "projects": "Progetti", "observatory": "Osservatorio", "about": "Chi siamo", "contact": "Contattaci", "menu": "Apri o chiudi il menu", "language": "Lingua" },
+  "nav": { "skip": "Vai al contenuto", "label": "Navigazione principale", "home": "Loquis, torna alla home", "factory": "Factory", "solutions": "Soluzioni", "projects": "Progetti", "observatory": "Osservatorio", "about": "Chi siamo", "contact": "Contattaci", "menu": "Apri o chiudi il menu", "language": "Lingua" },
   "hero": {
     "kicker": "Podcast geolocalizzati per territori, cultura e imprese",
     "h1": "Ogni luogo<br>ha una <span class=\"accent\">voce.</span>",
@@ -29,7 +29,7 @@
     "label": "Produzione", "side": "Loquis Factory",
     "h2": "Ad ogni luogo<br>il suo podcast.",
     "p": "<b class=\"accent\">Loquis Factory è l’unica società di produzione podcast specializzata nel racconto dei luoghi.</b> Un network di oltre 100 autori, speaker, creator e sound designer trasforma ogni luogo nel suo podcast: ricerca sul campo, scrittura, voci e sound design.",
-    "cta": "Scopri la Factory",
+    "cta": "Parla con la Factory",
     "stylesLabel": "Stili di produzione",
     "styles": [
       ["Narrativo", "Una voce racconta la storia, con musica e suoni del luogo."],
@@ -164,6 +164,7 @@
     "empty": "Le uscite stampa saranno pubblicate qui.",
     "source": "Leggi sulla testata", "back": "Torna alla rassegna stampa",
     "links": "Ne hanno parlato",
+    "solution": "Per un progetto come questo: {name}",
     "readArticle": "Leggi l’articolo",
     "listen": "Ascolta il canale su Loquis",
     "read": "Leggi"

@@ -6,11 +6,12 @@ categories: [podcast, turismo]
 summary: "Il nuovo canale podcast promosso dal Comune di Gradara in collaborazione con Gradara Innova accompagna alla scoperta delle molte anime della fortezza attraverso dieci episodi dedicati a storia medievale, mito di Paolo e Francesca, percorsi ludici, artigianato e itinerari naturalistici."
 seoTitle: "Gradara, il castello dei racconti: il podcast"
 seoDescription: "Dieci episodi per scoprire Gradara e la sua fortezza: storia medievale, Paolo e Francesca, artigianato e natura. Un canale del Comune su Loquis."
+channelUrl: "https://www.loquis.com/it/channel/568013/Gradara+Il+castello+dei+racconti"
 image: /img/press/gradara-il-castello-dei-racconti.webp
 imageAlt: "Copertina del canale Gradara, il castello dei racconti: veduta aerea del borgo e della rocca"
 imageSize: [1600, 900]
 es:
-  summary: "El nuevo canal de podcast promovido por el Ayuntamiento de Gradara en colaboración con Gradara Innova acompaña al descubrimiento de las muchas almas de la fortaleza a través de diez episodios dedicados a la historia medieval, el mito de Paolo y Francesca, recorridos lúdicos, artesanía e itinerarios naturales."
+  summary: "El nuevo canal de podcast promovido por el Ayuntamiento de Gradara en colaboración con Gradara Innova descubre las muchas caras de la fortaleza en diez episodios dedicados a la historia medieval, el mito de Paolo y Francesca, recorridos lúdicos, artesanía e itinerarios naturales."
   seoTitle: "Gradara, el castillo de los relatos: el podcast"
   seoDescription: "Diez episodios para descubrir Gradara y su fortaleza: historia medieval, Paolo y Francesca, artesanía y naturaleza. Un canal del Ayuntamiento en Loquis."
 en:

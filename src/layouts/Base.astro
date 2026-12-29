@@ -20,6 +20,7 @@ const main = url('it', 'home');
 const org = {
   '@type': 'Organization', '@id': abs('/#organization'), name: 'Loquis', legalName: SITE.legalName, alternateName: SITE.name, url: abs(main),
   logo: { '@type': 'ImageObject', url: abs('/img/loquis-logo.svg') }, foundingDate: SITE.foundingDate, email: SITE.email, description: d.meta.orgDescription,
+  contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: SITE.email, availableLanguage: LANGS },
   sameAs: [SITE.consumerSite, SITE.social.facebook, SITE.social.instagram, SITE.social.linkedin],
 };
 const site = { '@type': 'WebSite', '@id': abs('/#website'), name: SITE.name, url: abs(main), inLanguage: LANGS, publisher: { '@id': abs('/#organization') } };
@@ -52,6 +53,7 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
 <meta property="og:image:height" content="630">
 {imageAlt && <meta property="og:image:alt" content={imageAlt}>}
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1214">
 <link rel="preload" href={dmSans} as="font" type="font/woff2" crossorigin>
 <link rel="preload" href={josefin} as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -62,7 +64,7 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
 {hasSnippet(analytics) && <Fragment set:html={analytics} />}
 </head>
 <body>
-<a class="skip" href="#contenuto">↓</a>
+<a class="skip" href="#contenuto">{d.nav.skip}</a>
 <nav class="nav" aria-label={d.nav.label}>
   <a class="nav-logo" href={home} aria-label={d.nav.home}><img src="/img/loquis-logo.svg" alt="Loquis" width="132" height="28"></a>
   <div class="nav-links" id="nav-links">
@@ -74,7 +76,7 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
   </div>
   <div class="nav-side">
     <div class="nav-lang" role="group" aria-label={d.nav.language}>
-      {Object.entries(alts).map(([l, p]) => <a href={p} hreflang={l} lang={l} aria-label={LANG_NAMES[l]} aria-current={l === lang ? 'true' : undefined}>{l}</a>)}
+      {Object.entries(alts).map(([l, p]) => <a href={p} hreflang={l} lang={l} aria-label={`${l}, ${LANG_NAMES[l]}`} aria-current={l === lang ? 'true' : undefined}>{l}</a>)}
     </div>
     <a class="btn nav-cta" href={ctaHref || home + '#modulo'}>{ctaLabel || d.nav.contact} ↗</a>
     <button type="button" class="nav-toggle" aria-label={d.nav.menu} aria-expanded="false" aria-controls="nav-links">

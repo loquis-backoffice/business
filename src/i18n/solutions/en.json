@@ -16,7 +16,7 @@
     "lead": "Six ready-made formats to bring the stories of an area, a museum or a business to listeners. Start from what you want to achieve: each card tells you who it is for, what it includes and what it costs.",
     "cardsH2": "What do you want to do?", "cardsNote": "In the pictures: the Loquis map, four Genius Loquis stories, the “Guarda oltre” totem at GNAMC, the signage in Reggio Emilia, an illustration of Local Advertising and Loquis podcasts on the Frecce trains portal.",
     "extraLabel": "Additional services", "extraH2": "To add to a project.",
-    "extraP": "Four services that complete the solutions or stand on their own, always on quotation.",
+    "extraP": "Four services that complete the solutions or stand on their own, always priced on request.",
     "extra": [
       { "id": "video-podcast", "name": "Video podcast", "for": "Brands, media, companies", "text": "We record the podcast on video too, publish it on YouTube and social media and promote it with short clips.", "example": "Example: Italia.it Videopodcast, with Italy’s Ministry of Tourism", "link": "italia" },
       { "id": "progetti-digitali", "name": "Integrated digital projects", "for": "Public bodies, museums, destinations", "text": "We are experts in integrated tourism marketing projects, with events, local activities, video mapping, training and more." },
@@ -35,7 +35,7 @@
       "lead": "We gather the stories of your places on a map made for listening. Each episode is tied to a point on the map: people listen on site or from home.",
       "who": "Villages, destinations, trails, parks, roads and railways",
       "where": "Loquis, podcast platforms, partner websites, QR codes on the ground",
-      "cost": "On quotation. Self-managed from €0",
+      "cost": "Price on request. Self-managed from €0",
       "what": { "h2": "A channel with your name on it.", "items": [
         ["A recognisable identity", "The name, cover and editorial line are yours. All the stories live in one space that is easy to find and share."],
         ["Every story in its place", "A village, a stage of a trail, a square: each episode is tied to the place it describes and is triggered when the listener is nearby."],
@@ -53,7 +53,7 @@
         ["mobilita", "Brands and mobility", "A company with a local presence tells the stories of the places around its offices, stations or service areas."]
       ] },
       "price": { "h2": "We build it, or you run it.", "cards": [
-        { "name": "Turnkey", "price": "On quotation", "note": "Italian public bodies can also buy it on MePA", "list": ["Editorial plan and production of the episodes", "Publishing on Loquis and on podcast platforms", "Agreed promotion plan", "The cost depends on number of episodes, languages and launch activities"], "cta": "contact" },
+        { "name": "Turnkey", "price": "Price on request", "note": "Italian public bodies can also buy it on MePA", "list": ["Editorial plan and production of the episodes", "Publishing on Loquis and on podcast platforms", "Agreed promotion plan", "The cost depends on number of episodes, languages and launch activities"], "cta": "contact" },
         { "name": "Self-managed", "price": "From €0", "note": "With Loquis Studio", "list": ["You upload, publish and update the stories yourself", "The plan includes your channel’s space on Loquis", "Content production is not included"], "cta": "studio", "ctaLabel": "Go to Loquis Studio" }
       ],
       "plans": { "caption": "Loquis Studio self-managed plans", "cols": ["Free", "Basic", "Advanced", "Plus"], "rows": [
@@ -128,7 +128,7 @@
       "lead": "Instead of labels read aloud, a story. Visitors and travellers open a QR code, use their own smartphone and follow the route at their own pace, with no device to collect.",
       "who": "Museums, archaeological parks, galleries, exhibitions",
       "where": "QR code and link in the browser, Loquis app",
-      "cost": "On quotation. Self-managed from €0",
+      "cost": "Price on request. Self-managed from €0",
       "what": { "h2": "A route to follow by ear.", "items": [
         ["Stories, not labels", "Each stop is a short story with voice, music and sound: eyes stay on the works and the places."],
         ["No devices", "People listen on their own phone through a QR code, even without installing the app."],
@@ -146,7 +146,7 @@
         ["cammino", "Itineraries and journeys", "The stories go with people from one stop to the next, and can also be played before setting off."]
       ] },
       "price": { "h2": "We create it, or you run it.", "cards": [
-        { "name": "Tailor-made tour", "price": "On quotation", "note": "For museums, archaeological parks, exhibitions, cities and itineraries", "list": ["Stories written and recorded for your route", "QR codes and access links", "The cost depends on number of stops and languages"], "cta": "contact" },
+        { "name": "Tailor-made tour", "price": "Price on request", "note": "For museums, archaeological parks, exhibitions, cities and itineraries", "list": ["Stories written and recorded for your route", "QR codes and access links", "The cost depends on number of stops and languages"], "cta": "contact" },
         { "name": "Self-managed", "price": "From €0", "note": "With Loquis Studio", "list": ["You upload, publish and update the stops yourself", "The plans are those of Loquis Studio, and the first one is free", "Content production is not included"], "cta": "studio", "ctaLabel": "Go to Loquis Studio" }
       ] },
       "faq": [
@@ -165,7 +165,7 @@
       "lead": "Signs and totems along a route, each with its own QR code. Passers-by scan it and hear the story of what is in front of them, in the browser, with nothing to install.",
       "who": "Municipalities, destinations, museums, archaeological parks",
       "where": "On site, from the QR code. The stories are also available on Loquis",
-      "cost": "On quotation",
+      "cost": "Price on request",
       "what": { "h2": "Every point of interest becomes a story to hear.", "items": [
         ["QR signs", "Each sign leads to the story of the spot where it stands. We make them together with Apogeo, our signage partner."],
         ["Interactive totems", "For squares, entrances and information points: a single access to all the stories along the route."],
@@ -182,8 +182,8 @@
         ["cammino", "Trails and paths", "A story at every stage keeps walkers company and gives them one more reason to stop."],
         ["musei", "Museums and archaeological parks", "Existing panels gain a story, with no extra text to read."]
       ] },
-      "price": { "h2": "A quotation for your route.", "cards": [
-        { "name": "Tailor-made route", "price": "On quotation", "note": "In Italian, or in Italian and one other language", "list": ["The cost depends on number of signs, content and languages", "The proposal states what is included, and whether installation is", "You can start with a few stops and extend"], "cta": "contact" }
+      "price": { "h2": "A quote for your route.", "cards": [
+        { "name": "Tailor-made route", "price": "Price on request", "note": "In Italian, or in Italian and one other language", "list": ["The cost depends on number of signs, content and languages", "The proposal states what is included, and whether installation is", "You can start with a few stops and extend"], "cta": "contact" }
       ] },
       "faq": [
         ["Do people who scan the QR code need the app?", "No. The story opens in the smartphone browser. An Internet connection is required."],
@@ -236,7 +236,7 @@
         "alt": "Trenino Verde delle Alpi poster: the BLS train among meadows and mountains"
       },
       "price": { "h2": "You know the cost in advance.", "cards": [
-        { "name": "Proximity campaign", "price": "From €500", "note": "For 3,000 listens", "list": ["Definition of area and audience", "Writing and recording of the message", "Activation in the Loquis app", "For large areas or several messages we prepare a quotation"], "cta": "contact" }
+        { "name": "Proximity campaign", "price": "From €500", "note": "For 3,000 listens", "list": ["Definition of area and audience", "Writing and recording of the message", "Activation in the Loquis app", "For large areas or several messages we prepare a quote"], "cta": "contact" }
       ] },
       "faq": [
         ["Who receives the message?", "People who use Loquis, are in the chosen area and have turned on location and notifications. It is always up to them whether to listen."],
@@ -254,7 +254,7 @@
       "lead": "The Loquis catalogue is ready to use: audio content tied to places, to add to your website or your app. Your users listen without leaving your service.",
       "who": "Travel portals, tour operators, hotels, travel agencies, publishers, trains and airlines",
       "where": "On your website, in your app, from a QR code in the hotel",
-      "cost": "On quotation, from €80 a month",
+      "cost": "Price on request, from €80 a month",
       "what": { "h2": "Ready content, tailored integration.", "items": [
         ["A catalogue by place", "We select the stories according to the areas and languages you need."],
         ["The technology that suits you", "A widget to paste into a page, API and SDK for an app, or a white-label version with your brand."],
@@ -274,8 +274,8 @@
       ] },
       "price": { "h2": "Three packages to choose from.", "cards": [
         { "name": "Hotel audio map", "price": "€80 a month", "note": "For hotels, resorts and B&Bs", "list": ["Interactive map", "Up to 50 podcasts around the property", "Multilingual"], "cta": "contact" },
-        { "name": "Custom integrations", "price": "On quotation", "note": "For websites, apps and platforms", "list": ["Widget to paste into your pages", "API and SDK for apps", "We work alongside your developers"], "cta": "contact" },
-        { "name": "White label mobile & web", "price": "On quotation", "note": "With your brand", "list": ["Mobile app and web version with your identity", "Features and content defined together"], "cta": "contact" }
+        { "name": "Custom integrations", "price": "Price on request", "note": "For websites, apps and platforms", "list": ["Widget to paste into your pages", "API and SDK for apps", "We work alongside your developers"], "cta": "contact" },
+        { "name": "White label mobile & web", "price": "Price on request", "note": "With your brand", "list": ["Mobile app and web version with your identity", "Features and content defined together"], "cta": "contact" }
       ] },
       "faq": [
         ["My hotel has specific needs: can I have a custom solution?", "Yes. Besides Hotel audio map, at €80 a month, we prepare custom solutions on request, for example for a group with several properties."],

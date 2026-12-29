@@ -8,8 +8,8 @@ const pipedriveForm = SITE.pipedriveForms[lang];
 const privacy = c.privacy.replace('{privacy}', url(lang, 'privacy'));
 ---
 {pipedriveForm ? (
-  <div class="pipedriveWebForms" data-pd-webforms={pipedriveForm}>
-    <script is:inline src="https://webforms.pipedrive.com/f/loader"></script>
+  <div class="pipedriveWebForms" data-pd-webforms={pipedriveForm} data-title={c.formAria}>
+    <noscript><a class="btn" href={pipedriveForm}>{c.formAria} ↗</a></noscript>
   </div>
 ) : (
   <form class="form" aria-label={c.formAria} data-mailto={SITE.email} data-subject={topic ? `${c.mailSubject}: ${topic}` : c.mailSubject}>
@@ -21,15 +21,28 @@ const privacy = c.privacy.replace('{privacy}', url(lang, 'privacy'));
     <label class="check wide"><input type="checkbox" name="privacy" required><span><Fragment set:html={privacy} /> *</span></label>
     <button type="submit" class="btn wide">{c.submit} ↗</button>
   </form>
-  <script>
-    // Modulo di riserva: finché non è configurato Pipedrive, apre una email precompilata.
-    document.querySelectorAll('form[data-mailto]').forEach((f) => {
-      f.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const v = (n) => (f.elements[n] ? f.elements[n].value : '');
-        const body = [v('name'), v('organization'), v('email'), v('phone'), '', v('message')].join('\n');
-        location.href = `mailto:${f.dataset.mailto}?subject=${encodeURIComponent(f.dataset.subject)}&body=${encodeURIComponent(body)}`;
-      });
-    });
-  </script>
 )}
+<script>
+  // Il modulo Pipedrive si carica solo quando ci si avvicina: la pagina parte più leggera.
+  const box = document.querySelector<HTMLElement>('.pipedriveWebForms');
+  if (box) {
+    const load = () => {
+      const s = document.createElement('script');
+      s.src = 'https://webforms.pipedrive.com/f/loader';
+      document.body.append(s);
+    };
+    // Pipedrive intitola il riquadro "Web Forms": per i lettori di schermo serve un nome chiaro.
+    new MutationObserver(() => { const f = box.querySelector('iframe'); if (f && f.title !== box.dataset.title) f.title = box.dataset.title || ''; }).observe(box, { childList: true, subtree: true });
+    const io = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: '1200px 0px' });
+    io.observe(box);
+  }
+  // Modulo di riserva: finché non è configurato Pipedrive, apre una email precompilata.
+  document.querySelectorAll<HTMLFormElement>('form[data-mailto]').forEach((f) => {
+    f.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const v = (n: string) => (f.elements.namedItem(n) as HTMLInputElement | null)?.value || '';
+      const body = [v('name'), v('organization'), v('email'), v('phone'), '', v('message')].join('\n');
+      location.href = `mailto:${f.dataset.mailto}?subject=${encodeURIComponent(f.dataset.subject)}&body=${encodeURIComponent(body)}`;
+    });
+  });
+</script>

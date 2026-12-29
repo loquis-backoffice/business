@@ -16,12 +16,12 @@
     "lead": "Seis formatos listos para hacer escuchar las historias de un territorio, un museo o una empresa. Parte de lo que quieres conseguir: cada ficha te dice para quién es, qué incluye y cuánto cuesta.",
     "cardsH2": "¿Qué quieres hacer?", "cardsNote": "En las imágenes: el mapa de Loquis, cuatro protagonistas de Genius Loquis, el tótem de «Guarda oltre» en la GNAMC, la señalización de Reggio Emilia, una ilustración de Local Advertising y los podcasts de Loquis en el portal de los trenes Frecce.",
     "extraLabel": "Servicios adicionales", "extraH2": "Para añadir a un proyecto.",
-    "extraP": "Cuatro servicios que completan las soluciones o se realizan por separado, siempre con presupuesto.",
+    "extraP": "Cuatro servicios que completan las soluciones o se realizan por separado, siempre con presupuesto a medida.",
     "extra": [
       { "id": "video-podcast", "name": "Videopodcast", "for": "Marcas, medios, empresas", "text": "Grabamos el podcast también en vídeo, lo publicamos en YouTube y en redes sociales y lo promocionamos con clips breves.", "example": "Ejemplo: Italia.it Videopodcast, con el Ministerio de Turismo italiano", "link": "italia" },
-      { "id": "progetti-digitali", "name": "Proyectos digitales integrados", "for": "Entidades, museos, destinos", "text": "Somos expertos en proyectos integrados de marketing turístico, con eventos, animación del territorio, videomapping, formación y mucho más." },
+      { "id": "progetti-digitali", "name": "Proyectos digitales integrados", "for": "Entidades, museos, destinos", "text": "Somos expertos en proyectos integrados de marketing turístico, con eventos, dinamización del territorio, videomapping, formación y mucho más." },
       { "id": "produzione-ai", "name": "Producción de audio con IA", "for": "Proyectos multilingües y a gran escala", "text": "Producimos podcasts y contenidos de audio con sistemas avanzados de voz con IA, en todos los idiomas del mundo, con voces reconocibles y de altísima calidad." },
-      { "id": "webinar", "name": "Webinars y formación", "for": "Empresas, entidades, formación", "text": "Diseñamos y conducimos webinars y cursos de formación en directo para estudiantes, operadores turísticos y expertos del territorio." }
+      { "id": "webinar", "name": "Webinars y formación", "for": "Empresas, entidades, formación", "text": "Diseñamos e impartimos webinars y cursos de formación en directo para estudiantes, operadores turísticos y expertos del territorio." }
     ],
     "helpH2": "¿No sabes cuál elegir?",
     "helpP": "Cuéntanos el lugar, el público y el objetivo. Te indicamos por qué solución empezar, o cómo combinar varias."
@@ -35,7 +35,7 @@
       "lead": "Reunimos las historias de tus lugares en un mapa para escuchar. Cada episodio está vinculado a un punto del mapa: se escucha in situ o desde casa.",
       "who": "Pueblos, destinos, caminos, parques, carreteras y ferrocarriles",
       "where": "Loquis, plataformas de podcast, webs de los socios, QR en el territorio",
-      "cost": "Con presupuesto. Autogestionado desde 0 €",
+      "cost": "Presupuesto a medida. Autogestionado desde 0 €",
       "what": { "h2": "Un canal con tu nombre.", "items": [
         ["Una identidad reconocible", "El nombre, la portada y la línea editorial son tuyos. Todas las historias están en un solo espacio, fácil de encontrar y de compartir."],
         ["Cada historia en su sitio", "Un pueblo, una etapa, una plaza: cada episodio está vinculado al lugar que cuenta y se activa cuando el oyente está cerca."],
@@ -53,7 +53,7 @@
         ["mobilita", "Marcas y movilidad", "Una empresa presente en el territorio cuenta los lugares que rodean sus sedes, estaciones o áreas de servicio."]
       ] },
       "price": { "h2": "Lo hacemos nosotros o lo gestionas tú.", "cards": [
-        { "name": "Llave en mano", "price": "Con presupuesto", "note": "Las administraciones italianas también pueden contratarlo en MePA", "list": ["Proyecto editorial y producción de los episodios", "Publicación en Loquis y en las plataformas de podcast", "Plan de promoción acordado", "El coste depende del número de episodios, los idiomas y las actividades de lanzamiento"], "cta": "contact" },
+        { "name": "Llave en mano", "price": "Presupuesto a medida", "note": "Las administraciones italianas también pueden contratarlo en MePA", "list": ["Proyecto editorial y producción de los episodios", "Publicación en Loquis y en las plataformas de podcast", "Plan de promoción acordado", "El coste depende del número de episodios, los idiomas y las actividades de lanzamiento"], "cta": "contact" },
         { "name": "Autogestionado", "price": "Desde 0 €", "note": "Con Loquis Studio", "list": ["Subes, publicas y actualizas las historias por tu cuenta", "El plan incluye el espacio del canal en Loquis", "La producción de los contenidos no está incluida"], "cta": "studio", "ctaLabel": "Ir a Loquis Studio" }
       ],
       "plans": { "caption": "Los planes autogestionados de Loquis Studio", "cols": ["Free", "Basic", "Advanced", "Plus"], "rows": [
@@ -128,7 +128,7 @@
       "lead": "En lugar de fichas leídas en voz alta, un relato. Quien visita o viaja abre un QR, usa su propio smartphone y sigue el recorrido a su ritmo, sin aparatos que recoger.",
       "who": "Museos, parques arqueológicos, galerías, exposiciones",
       "where": "QR y enlace desde el navegador, app Loquis",
-      "cost": "Con presupuesto. Autogestionado desde 0 €",
+      "cost": "Presupuesto a medida. Autogestionado desde 0 €",
       "what": { "h2": "Un recorrido que se sigue con el oído.", "items": [
         ["Relatos, no fichas", "Cada parada es una historia breve con voz, música y sonidos: la mirada se queda en las obras y en los lugares."],
         ["Sin aparatos", "Se escucha en el propio teléfono con un QR, incluso sin instalar la app."],
@@ -146,7 +146,7 @@
         ["cammino", "Itinerarios y viajes", "Las historias acompañan a quien se desplaza de una etapa a otra y se pueden escuchar también antes de salir."]
       ] },
       "price": { "h2": "Lo creamos nosotros o lo gestionas tú.", "cards": [
-        { "name": "Tour a medida", "price": "Con presupuesto", "note": "Para museos, parques arqueológicos, exposiciones, ciudades e itinerarios", "list": ["Relatos escritos y grabados para tu recorrido", "QR y enlaces de acceso", "El coste depende del número de paradas y de los idiomas"], "cta": "contact" },
+        { "name": "Tour a medida", "price": "Presupuesto a medida", "note": "Para museos, parques arqueológicos, exposiciones, ciudades e itinerarios", "list": ["Relatos escritos y grabados para tu recorrido", "QR y enlaces de acceso", "El coste depende del número de paradas y de los idiomas"], "cta": "contact" },
         { "name": "Autogestionado", "price": "Desde 0 €", "note": "Con Loquis Studio", "list": ["Subes, publicas y actualizas las paradas por tu cuenta", "Los planes son los de Loquis Studio y el primero es gratuito", "La producción de los contenidos no está incluida"], "cta": "studio", "ctaLabel": "Ir a Loquis Studio" }
       ] },
       "faq": [
@@ -165,7 +165,7 @@
       "lead": "Carteles y tótems a lo largo de un recorrido, cada uno con su QR. Quien pasa lo escanea y escucha la historia de lo que tiene delante, desde el navegador, sin instalar nada.",
       "who": "Ayuntamientos, destinos, museos, parques arqueológicos",
       "where": "In situ, desde el QR. Las historias también quedan disponibles en Loquis",
-      "cost": "Con presupuesto",
+      "cost": "Presupuesto a medida",
       "what": { "h2": "Cada punto de interés se puede escuchar.", "items": [
         ["Carteles con QR", "Cada cartel lleva a la historia del punto en el que se encuentra. Los realizamos junto con Apogeo, nuestro socio para la señalización."],
         ["Tótems interactivos", "Para plazas, entradas y puntos de información: un único acceso a todas las historias del recorrido."],
@@ -183,7 +183,7 @@
         ["musei", "Museos y parques arqueológicos", "Los paneles existentes se enriquecen con un relato, sin añadir más texto que leer."]
       ] },
       "price": { "h2": "Un presupuesto para tu recorrido.", "cards": [
-        { "name": "Recorrido a medida", "price": "Con presupuesto", "note": "En italiano, o en italiano y otro idioma", "list": ["El coste depende del número de carteles, de los contenidos y de los idiomas", "La propuesta indica qué está incluido, también si la instalación lo está o no", "Se puede empezar con pocas paradas y ampliar"], "cta": "contact" }
+        { "name": "Recorrido a medida", "price": "Presupuesto a medida", "note": "En italiano, o en italiano y otro idioma", "list": ["El coste depende del número de carteles, de los contenidos y de los idiomas", "La propuesta indica qué está incluido, también si la instalación lo está o no", "Se puede empezar con pocas paradas y ampliar"], "cta": "contact" }
       ] },
       "faq": [
         ["¿Quien escanea el QR tiene que instalar la app?", "No. La historia se abre en el navegador del smartphone. Hace falta conexión a Internet."],
@@ -254,13 +254,13 @@
       "lead": "El catálogo de Loquis ya está listo: contenidos de audio vinculados a los lugares, para integrar en tu web o en tu app. Tus usuarios los escuchan sin salir de tu servicio.",
       "who": "Portales turísticos, turoperadores, hoteles, agencias de viajes, editores, trenes y aerolíneas",
       "where": "En tu web, en tu app, desde un QR en el hotel",
-      "cost": "Con presupuesto, desde 80 € al mes",
+      "cost": "Presupuesto a medida, desde 80 € al mes",
       "what": { "h2": "Contenidos listos, integración a medida.", "items": [
         ["Un catálogo por lugares", "Seleccionamos las historias según los territorios y los idiomas que necesitas."],
         ["La tecnología adecuada para ti", "Un widget para pegar en una página, API y SDK para una app, o una versión de marca blanca con tu logotipo."],
         ["Reglas claras", "La licencia, la atribución y el soporte técnico quedan escritos en el acuerdo antes de empezar."]
       ] },
-      "steps": { "h2": "De los requisitos a la puesta en línea.", "items": [
+      "steps": { "h2": "De los requisitos a la puesta en marcha.", "items": [
         ["d", "Requisitos", "Nos indicas mercados, idiomas, volúmenes y cómo querrías integrar los contenidos."],
         ["d", "Cobertura", "Comprobamos qué historias del catálogo responden a tus necesidades."],
         ["d", "Acuerdo", "Definimos licencia, atribución, soporte y condiciones económicas."],
@@ -274,8 +274,8 @@
       ] },
       "price": { "h2": "Tres paquetes entre los que elegir.", "cards": [
         { "name": "Hotel audio map", "price": "80 € al mes", "note": "Para hoteles, resorts y B&B", "list": ["Mapa interactivo", "Hasta 50 podcasts en los alrededores del establecimiento", "Multilingüe"], "cta": "contact" },
-        { "name": "Integraciones a medida", "price": "Con presupuesto", "note": "Para webs, apps y plataformas", "list": ["Widget para pegar en las páginas", "API y SDK para las apps", "Acompañamos a tus desarrolladores"], "cta": "contact" },
-        { "name": "Marca blanca móvil y web", "price": "Con presupuesto", "note": "Con tu marca", "list": ["App móvil y versión web con tu identidad", "Funciones y contenidos definidos juntos"], "cta": "contact" }
+        { "name": "Integraciones a medida", "price": "Presupuesto a medida", "note": "Para webs, apps y plataformas", "list": ["Widget para pegar en las páginas", "API y SDK para las apps", "Acompañamos a tus desarrolladores"], "cta": "contact" },
+        { "name": "Marca blanca móvil y web", "price": "Presupuesto a medida", "note": "Con tu marca", "list": ["App móvil y versión web con tu identidad", "Funciones y contenidos definidos juntos"], "cta": "contact" }
       ] },
       "faq": [
         ["Mi hotel tiene necesidades especiales: ¿puedo tener una solución a medida?", "Sí. Además de Hotel audio map, a 80 € al mes, preparamos a petición soluciones personalizadas, por ejemplo para un grupo con varios establecimientos."],

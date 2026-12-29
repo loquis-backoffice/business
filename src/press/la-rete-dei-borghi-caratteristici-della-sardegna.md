@@ -3,9 +3,10 @@ title: "La Rete dei Borghi caratteristici della Sardegna"
 source: "Loquis"
 date: 2026-02-11
 categories: [podcast, turismo]
-summary: "Un racconto corale che attraversa la Sardegna, dando voce ai suoi borghi, luoghi che custodiscono storie di pietra, mare e memoria. “La rete dei borghi caratteristici della Sardegna\" accompagna l’ascoltatore in un viaggio intimo tra centri storici intatti, tradizioni artigiane, paesaggi scolpiti dal vento e culture vive, tramandate anche attraverso la cucina."
+summary: "Un racconto corale che attraversa la Sardegna, dando voce ai suoi borghi, luoghi che custodiscono storie di pietra, mare e memoria. “La rete dei borghi caratteristici della Sardegna” accompagna l’ascoltatore in un viaggio intimo tra centri storici intatti, tradizioni artigiane, paesaggi scolpiti dal vento e culture vive, tramandate anche attraverso la cucina."
 seoTitle: "Borghi caratteristici della Sardegna: il podcast"
 seoDescription: "Un racconto corale su Loquis attraversa i borghi della Sardegna: centri storici, tradizioni artigiane, paesaggi scolpiti dal vento e cucina."
+channelUrl: "https://www.loquis.com/it/channel/387727/La+rete+dei+Borghi+caratteristici+della+Sardegna"
 image: /img/press/la-rete-dei-borghi-caratteristici-della-sardegna.webp
 imageAlt: "Copertina del canale Rete dei borghi caratteristici della Sardegna: un borgo sul mare e una barca"
 imageSize: [1600, 900]
@@ -14,9 +15,9 @@ es:
   seoTitle: "Pueblos característicos de Cerdeña: el podcast"
   seoDescription: "Un relato coral en Loquis recorre los pueblos de Cerdeña: centros históricos, tradiciones artesanas, paisajes esculpidos por el viento y cocina."
 en:
-  summary: "A choral story that crosses Sardinia and gives a voice to its villages, places that hold stories of stone, sea and memory. “La rete dei borghi caratteristici della Sardegna” takes the listener on an intimate journey through intact historic centres, craft traditions, wind-sculpted landscapes and living cultures, also handed down through cooking."
+  summary: "A story told in many voices that crosses Sardinia and gives a voice to its villages, places that hold stories of stone, sea and memory. “La rete dei borghi caratteristici della Sardegna” takes the listener on an intimate journey through intact historic centres, craft traditions, wind-sculpted landscapes and living cultures, also handed down through cooking."
   seoTitle: "Characteristic villages of Sardinia: the podcast"
-  seoDescription: "A choral story on Loquis crosses the villages of Sardinia: historic centres, craft traditions, wind-sculpted landscapes and cooking."
+  seoDescription: "A story in many voices on Loquis crosses the villages of Sardinia: historic centres, craft traditions, wind-sculpted landscapes and cooking."
 links:
   - source: "ACE Times"
     title: "La Sardegna si racconta in podcast, nasce la rete dei borghi caratteristici"

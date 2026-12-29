@@ -23,6 +23,8 @@ gallery:
     alt: "Descrizione"
 # Pulsante "Ascolta il canale su Loquis".
 channelUrl: "https://…"
+# Soluzione a cui rimanda la pagina: mappe-sonore (se manca), genius-loquis, podcast-tour, segnaletica-interattiva, local-advertising, licensing.
+solution: mappe-sonore
 # Se la notizia è un solo articolo di una testata: mettere il nome in "source" e il link qui.
 sourceUrl: "https://…"
 # Articoli che parlano della notizia. "text" e "image" (480 x 320 px) sono facoltativi.

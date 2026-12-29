@@ -56,7 +56,7 @@ export function getNews(lang) {
 
 export function getCases(lang) {
   return casesData.filter((c) => !c.draft).map((c) => ({
-    slug: c.slug, image: c.image, video: c.video, client: c.client, title: c.title[lang] || c.title.it,
+    slug: c.slug, image: c.image, video: c.video, client: c.client[lang] || c.client.it, title: c.title[lang] || c.title.it,
     imageAlt: c.imageAlt[lang] || c.imageAlt.it, summary: c.summary[lang] || c.summary.it, body: c.body[lang] || c.body.it,
     href: url(lang, 'cases', c.slug), pending: (c.body[lang] || c.body.it).some(isPlaceholder),
   }));

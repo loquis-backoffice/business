@@ -39,6 +39,8 @@ const press = kind === 'press' || kind === 'pressItem' ? getPress(lang) : [];
 const item = kind === 'pressItem' ? press.find((p) => p.slug === slug) : null;
 const cs = kind === 'case' ? getCases(lang).find((c) => c.slug === slug) : null;
 const sol = kind === 'solution' ? getSolutions(lang).find((s) => s.id === slug) : null;
+// Dalla notizia alla soluzione adatta a un progetto simile (voce "solution" del file; se manca, Mappe Sonore).
+const used = item && getSolutions(lang).find((s) => s.id === (item.solution || 'mappe-sonore'));
 const isSol = kind === 'solution' || kind === 'solutions';
 const cats = Object.keys(CAT_COLORS);
 
@@ -73,7 +75,7 @@ if (kind === 'magazine') {
   jsonld = [{ '@type': 'NewsArticle', headline: item.title, datePublished: item.date || undefined, description: item.summary, inLanguage: item.lang,
     image: item.image ? abs(item.image) : undefined, url: abs(canonical), mainEntityOfPage: abs(canonical), author: { '@id': abs('/#organization') }, publisher: { '@id': abs('/#organization') }, isBasedOn: item.links?.length ? item.links.map((l) => l.url) : item.sourceUrl || undefined }];
 } else if (kind === 'case') {
-  title = `${cs.title}, ${cs.client} | Loquis`; description = metaDescription(cs.summary); type = 'article'; noindex = cs.pending;
+  title = `${cs.title}: ${d.proj.caseKicker.toLowerCase()} | Loquis`; description = metaDescription(cs.summary); type = 'article'; noindex = cs.pending;
   image = `/img/og/${slug}.jpg`; imageAlt = cs.imageAlt; crumbs = [[cs.title, cs.href]];
   jsonld = [{ '@type': 'Article', headline: cs.title, description: cs.summary, image: abs(cs.image), inLanguage: lang, url: abs(cs.href), mainEntityOfPage: abs(cs.href),
     author: { '@id': abs('/#organization') }, publisher: { '@id': abs('/#organization') }, about: cs.client }];
@@ -132,11 +134,12 @@ if (kind === 'magazine') {
             <h1>{item.title}</h1>
             <p style="font-size:20px;color:#3f4a3f">{item.summary}</p>
           </div>
-          {item.image && <img class="press-cover" src={item.image} alt={item.lang === 'it' ? item.imageAlt || '' : item.title} width={item.imageSize?.[0]} height={item.imageSize?.[1]}>}
+          {item.image && <img class="press-cover" src={item.image} alt={item.lang === 'it' ? item.imageAlt || '' : item.title} width={item.imageSize?.[0]} height={item.imageSize?.[1]} fetchpriority="high">}
           <div class="press-body">
             {item.body ? item.body.map((p) => <p>{p}</p>) : <item.Content />}
             {item.channelUrl && <p><a class="btn" href={item.channelUrl} rel="noopener">{d.press.listen} ↗</a></p>}
             {item.sourceUrl && <p><a class="btn btn-line" href={item.sourceUrl} rel="noopener">{d.press.source} ↗</a></p>}
+            <p lang={lang}><a href={used.href}>{d.press.solution.replace('{name}', used.name)} →</a></p>
           </div>
         </div>
         {item.gallery?.length > 0 && <div class="press-gallery">{item.gallery.map((g) => <img src={g.src} alt={g.alt || ''} loading="lazy">)}</div>}

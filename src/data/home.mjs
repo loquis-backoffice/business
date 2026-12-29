@@ -10,7 +10,7 @@ export const projects = [
   ['Ferrara Turismo', 'ferrara', 'destinations', 'https://www.loquis.com/it/channel/231933/Ferrara+Turismo'],
   ['Mantova, sinfonia di racconti', 'mantova', 'pubdest', 'https://www.loquis.com/it/channel/127022/Mantova+sinfonia+di+racconti'],
   ['Czechia da Vivere', 'czechia', 'intl', 'https://www.loquis.com/it/channel/120817/Czechia+da+Vivere+Viaggio+in+Repubblica+Ceca'],
-  ['Camminando nel Cratere', 'cratere', 'trails', 'https://www.loquis.biz/it/camminando-nel-cratere/'],
+  ['Camminando nel Cratere', 'cratere', 'trails', 'https://www.loquis.com/it/channel/488640/Camminando+nel+Cratere'],
   ['Autogrill Stories', 'autogrill-stories', 'quiz', 'https://www.loquis.com/it/channel/147712/Autogrill+Stories'],
   ['Enjoy Barocco', 'enjoy-barocco', 'destinations', 'https://www.loquis.com/it/channel/410805/Enjoy+Barocco+esplorando+il+sud+est+della+Sicilia'],
 ];

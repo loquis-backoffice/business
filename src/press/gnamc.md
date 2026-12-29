@@ -6,6 +6,8 @@ categories: [podcast, cultura]
 summary: "Un podcast tour immersivo che arricchisce la visita alla Galleria Nazionale d’Arte Moderna e Contemporanea, trasformando sale e cortili in tappe di un racconto sonoro tra arte, patrimonio culturale e innovazione digitale."
 seoTitle: "GNAMC, Guarda oltre: il podcast tour del museo"
 seoDescription: "Il podcast tour della Galleria Nazionale d’Arte Moderna e Contemporanea: sale e cortili diventano tappe di un racconto tra arte e innovazione digitale."
+channelUrl: "https://www.loquis.com/it/channel/619650/GNAMC+Guarda+oltre"
+solution: podcast-tour
 image: /img/press/gnamc.webp
 imageAlt: "Copertina del podcast tour Guarda oltre della GNAMC"
 imageSize: [1600, 900]

@@ -5,6 +5,7 @@ date: 2026-06-25
 categories: [podcast, turismo]
 summary: "Mediterranean Hospitality e Loquis portano il racconto della Costa degli Dei nell’esperienza di soggiorno."
 seoTitle: "Mediterranean Hospitality: i podcast in hotel"
+solution: licensing
 image: /img/press/mediterranean-hospitality.webp
 imageAlt: "Una struttura affacciata sul mare con un grande pino e un giardino"
 imageSize: [685, 482]

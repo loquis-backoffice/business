@@ -3,7 +3,7 @@
     "slug": "italia-it-videopodcast",
     "draft": false,
     "image": "/img/italia-it-videopodcast.jpg",
-    "client": "Ministero del Turismo",
+    "client": { "it": "Ministero del Turismo", "es": "Ministerio de Turismo italiano", "en": "Italy’s Ministry of Tourism" },
     "title": { "it": "Italia.it Videopodcast", "es": "Italia.it Videopodcast", "en": "Italia.it Videopodcast" },
     "imageAlt": {
       "it": "Italia.it Videopodcast: un viaggio tra le regioni italiane, con il Ministero del Turismo e Loquis",
@@ -12,7 +12,7 @@
     },
     "video": "https://www.youtube.com/playlist?list=PLABz8d0sigzE",
     "summary": {
-      "it": "Una serie di 20 episodi, uno per ciascuna regione d’Italia. In ogni puntata un personaggio legato a quel territorio ci porta nei suoi luoghi.",
+      "it": "Una serie di 20 episodi, uno per ciascuna regione d’Italia. In ogni puntata, un personaggio legato a quel territorio ci porta nei suoi luoghi.",
       "es": "Una serie de 20 episodios, uno por cada región de Italia. En cada entrega, un personaje vinculado a ese territorio nos lleva a sus lugares.",
       "en": "A series of 20 episodes, one for each region of Italy. In each episode, a guest with ties to the area takes us to the places that matter to them."
     },
@@ -56,7 +56,7 @@
     "slug": "esempio-caso-studio",
     "draft": true,
     "image": "",
-    "client": "[Cliente]",
+    "client": { "it": "[Cliente]", "es": "[Cliente]", "en": "[Client]" },
     "title": { "it": "[Titolo]", "es": "[Título]", "en": "[Title]" },
     "imageAlt": { "it": "", "es": "", "en": "" },
     "summary": { "it": "[Due o tre righe.]", "es": "[Dos o tres líneas.]", "en": "[Two or three lines.]" },
