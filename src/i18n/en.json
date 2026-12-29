@@ -67,7 +67,7 @@
     "p": "Each solution is a ready-made format that combines <b class=\"p\">production</b>, <b class=\"d\">distribution</b> and <b class=\"r\">promotion</b> in the right measure for your project. The dots on each card show which components it includes.",
     "includes": "Includes",
     "comp": { "p": "production", "d": "distribution", "r": "promotion" },
-    "all": "Compare the solutions",
+    "all": "See all the solutions",
     "cards": [
       { "id": "mappe-sonore", "aud": "Villages, destinations, trails", "name": "Sound Maps", "c": "pdr", "body": "We <b class=\"p\">produce</b> the stories of your area, <b class=\"d\">publish</b> them on your Loquis channel and <b class=\"r\">promote</b> them with a launch plan." },
       { "id": "genius-loquis", "aud": "Tourism and culture SMEs", "name": "Genius Loquis", "c": "pd", "body": "We <b class=\"p\">produce</b> the podcast of your business and <b class=\"d\">bring it</b> to your customers with QR codes and proximity notifications." },

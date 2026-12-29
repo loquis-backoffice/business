@@ -67,7 +67,7 @@
     "p": "Ogni soluzione è un formato pronto che mette insieme <b class=\"p\">produzione</b>, <b class=\"d\">distribuzione</b> e <b class=\"r\">promozione</b> nella misura giusta per il tuo progetto. I pallini su ogni scheda mostrano quali componenti comprende.",
     "includes": "Comprende",
     "comp": { "p": "produzione", "d": "distribuzione", "r": "promozione" },
-    "all": "Confronta le soluzioni",
+    "all": "Scopri tutte le soluzioni",
     "cards": [
       { "id": "mappe-sonore", "aud": "Borghi, destinazioni, cammini", "name": "Mappe Sonore", "c": "pdr", "body": "<b class=\"p\">Produciamo</b> le storie del tuo territorio, le <b class=\"d\">pubblichiamo</b> sul tuo canale Loquis e le <b class=\"r\">promuoviamo</b> con un piano di lancio." },
       { "id": "genius-loquis", "aud": "PMI turistiche e culturali", "name": "Genius Loquis", "c": "pd", "body": "<b class=\"p\">Produciamo</b> il podcast della tua attività e lo <b class=\"d\">facciamo ascoltare</b> ai clienti con QR e notifiche di prossimità." },

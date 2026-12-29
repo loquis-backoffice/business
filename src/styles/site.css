@@ -257,17 +257,6 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .plans { min-width: 760px; table-layout: fixed; }
 .plans thead th { font-family: var(--display); font-size: 22px; text-transform: none; letter-spacing: 0; color: var(--green); }
 .plans tbody th { font-weight: 400; color: var(--muted); }
-.solutions .table th, .solutions .table td { border-color: #41476f; }
-.compare thead th { color: #c3c7e6; }
-.compare tbody th { font-family: var(--display); font-weight: 600; font-size: 22px; line-height: 1.15; min-width: 170px; }
-.compare tbody th a { color: var(--text); text-underline-offset: 5px; text-decoration-color: var(--green); }
-@media (max-width: 899px) {
-  .compare, .compare tbody, .compare tr, .compare th, .compare td { display: block; }
-  .compare thead { display: none; }
-  .compare tr { border-top: 1px solid #7d84b5; padding: 20px 0; }
-  .compare tbody th, .compare tbody td { border: 0; padding: 0 0 12px; }
-  .compare td::before { content: attr(data-l); display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; color: #c3c7e6; }
-}
 .sp-next { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
 .sp-next h2 { font-weight: 400; font-size: 34px; line-height: 1.1; }
 .sp-next .comp { flex-direction: row; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; font-size: 14px; }

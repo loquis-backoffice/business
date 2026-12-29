@@ -1,5 +1,4 @@
 ---
-import Comp from './Comp.astro';
 import Cost from './Cost.astro';
 import PromoEnd from './PromoEnd.astro';
 import SecHead from './SecHead.astro';
@@ -36,22 +35,8 @@ const list = getSolutions(lang);
   <p class="sp-note">{x.cardsNote}</p>
 </section>
 
-<section class="section solutions" id="confronto">
-  <SecHead num="02" name={x.compareLabel} lang={lang} />
-  <h2 class="h-sec sp-h2" style="margin-bottom:16px">{x.compareH2}</h2>
-  <p class="lead" style="max-width:760px;margin-bottom:40px" set:html={x.compareP}></p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label={x.compareH2}>
-    <table class="table compare">
-      <thead><tr><th scope="col">{x.colName}</th><th scope="col">{u.who}</th><th scope="col">{u.includes}</th><th scope="col">{u.where}</th><th scope="col">{u.cost}</th></tr></thead>
-      <tbody>{list.map((s) => (
-        <tr><th scope="row"><a href={s.href}>{s.name}</a></th><td data-l={u.who}>{s.who}</td><td data-l={u.includes}><Comp lang={lang} comp={s.comp} compact /></td><td data-l={u.where}>{s.where}</td><td data-l={u.cost}><Cost s={s} /></td></tr>
-      ))}</tbody>
-    </table>
-  </div>
-</section>
-
 <section class="section" id="servizi">
-  <SecHead num="03" name={x.extraLabel} color="var(--green)" lang={lang} />
+  <SecHead num="02" name={x.extraLabel} color="var(--green)" lang={lang} />
   <div class="split">
     <div class="col-a"><h2 class="h-sec">{x.extraH2}</h2><p class="lead">{x.extraP}</p></div>
     <ul class="rows col-b sx-extra">
@@ -63,5 +48,5 @@ const list = getSolutions(lang);
   </div>
 </section>
 
-<SolutionContact lang={lang} num="04" h2={x.helpH2} p={x.helpP} />
+<SolutionContact lang={lang} num="03" h2={x.helpH2} p={x.helpP} />
 <PromoEnd />
