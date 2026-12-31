@@ -1,5 +1,90 @@
 [
   {
+    "id": "2026-12-30-comodoro-audioguide",
+    "date": "2026-12-30",
+    "source": "ABC Diario",
+    "categories": ["podcast", "turismo", "cultura"],
+    "url": "https://www.abcdiario.com.ar/locales/2026/12/30/comodoro-ya-tiene-audioguias-gratuitas-para-recorrer-seis-de-sus-barrios-historicos-91475.html",
+    "title": {
+      "it": "Argentina, Comodoro Rivadavia racconta in audio sei quartieri storici",
+      "es": "Argentina: Comodoro Rivadavia narra en audio seis barrios históricos",
+      "en": "Argentina: Comodoro Rivadavia tells the story of six historic districts in audio"
+    },
+    "summary": {
+      "it": "L’ente turistico comunale pubblica audioguide gratuite su Spotify e YouTube, con luoghi georeferenziati e testimonianze di personaggi locali. Seguiranno la costa e un’area protetta.",
+      "es": "El ente turístico municipal publica audioguías gratuitas en Spotify y YouTube, con lugares georreferenciados y testimonios de personajes locales. Seguirán la costa y un área protegida.",
+      "en": "The city tourist board has released free audio guides on Spotify and YouTube, with georeferenced places and accounts from local figures. The coast and a protected area will follow."
+    }
+  },
+  {
+    "id": "2026-12-30-napoli-segnaletica-turistica",
+    "date": "2026-12-30",
+    "source": "Cronache della Campania",
+    "categories": ["turismo", "cultura"],
+    "url": "https://www.cronachedellacampania.it/2026/12/napoli-nuova-segnaletica-turistica-541-cartelli-alleggerire/",
+    "title": {
+      "it": "Napoli, 541 nuovi cartelli con QR per alleggerire il centro storico",
+      "es": "Nápoles: 541 nuevas señales con QR para aliviar el centro histórico",
+      "en": "Naples plans 541 new signs with QR codes to ease pressure on its historic centre"
+    },
+    "summary": {
+      "it": "Approvato il progetto preliminare: 48 totem, percorsi pedonali verso luoghi meno noti e QR code collegati a una piattaforma multilingue. Spesa stimata: circa 1,03 milioni di euro.",
+      "es": "Aprobado el proyecto preliminar: 48 tótems, recorridos a pie hacia lugares menos conocidos y códigos QR vinculados a una plataforma multilingüe. Coste estimado: unos 1,03 millones de euros.",
+      "en": "The preliminary plan is approved: 48 totems, walking routes to lesser-known places and QR codes linked to a multilingual platform. The estimated cost is about €1.03 million."
+    }
+  },
+  {
+    "id": "2026-12-30-catanzaro-mosaicom",
+    "date": "2026-12-30",
+    "source": "LaC News24",
+    "categories": ["turismo", "podcast", "cultura"],
+    "url": "https://www.lacnews24.it/cultura/mosaicom-entra-nel-vivo-dal-mare-alla-sila-catanzaro-si-racconta-in-quattro-tessere-m1u8ie7o",
+    "title": {
+      "it": "Catanzaro, audioguide e totem per un itinerario dal mare alla Sila",
+      "es": "Catanzaro: audioguías y tótems para un itinerario del mar a la Sila",
+      "en": "Catanzaro: audio guides and totems for a route from the sea to the Sila mountains"
+    },
+    "summary": {
+      "it": "Il progetto comunale MO.S.A.I.CO.M. riceve 50.000 euro dalla Regione Calabria: tre totem multimediali, almeno dieci itinerari, visite virtuali e audioguide curate da guide abilitate.",
+      "es": "El proyecto municipal MO.S.A.I.CO.M. recibe 50.000 euros de la Región de Calabria: tres tótems multimedia, al menos diez itinerarios, visitas virtuales y audioguías a cargo de guías oficiales.",
+      "en": "The city’s MO.S.A.I.CO.M. project receives €50,000 from the Calabria Region: three multimedia totems, at least ten routes, virtual visits and audio guides curated by certified guides."
+    }
+  },
+  {
+    "id": "2026-12-28-cilento-podcast-san-giovanni-a-piro",
+    "date": "2026-12-28",
+    "source": "Cilento Notizie",
+    "categories": ["podcast", "turismo", "cultura"],
+    "url": "https://www.cilentonotizie.it/dettaglio/58809/san-giovanni-a-piro-il-nuovo-podcast-di-cilento-e-vallo-di-diano-experience-racconta-il-borgo-ai-piedi-del-monte-bulgheria/",
+    "title": {
+      "it": "Cilento, il podcast dei dieci Comuni arriva a San Giovanni a Piro",
+      "es": "Cilento: el pódcast de los diez municipios llega a San Giovanni a Piro",
+      "en": "Cilento: the podcast by ten municipalities reaches San Giovanni a Piro"
+    },
+    "summary": {
+      "it": "La nuova puntata di «Cilento e Vallo di Diano Experience» racconta il borgo ai piedi del Monte Bulgheria, dai monaci basiliani a Scario. Il progetto è cofinanziato dal Ministero del Turismo.",
+      "es": "El nuevo episodio de «Cilento e Vallo di Diano Experience» narra el pueblo al pie del monte Bulgheria, de los monjes basilianos a Scario. El proyecto está cofinanciado por el Ministerio de Turismo italiano.",
+      "en": "The new episode of “Cilento e Vallo di Diano Experience” explores the village below Monte Bulgheria, from Basilian monks to Scario. The project is co-funded by Italy’s Ministry of Tourism."
+    }
+  },
+  {
+    "id": "2026-12-28-apollosa-cammino-san-gennaro",
+    "date": "2026-12-28",
+    "source": "NTR24",
+    "categories": ["turismo", "cultura"],
+    "url": "https://www.ntr24.tv/2026/12/28/apollosa-punta-sul-cammino-di-san-gennaro-intesa-per-segnaletica-e-promozione-del-territorio/",
+    "title": {
+      "it": "Cammino di San Gennaro, ad Apollosa segnaletica e contenuti digitali",
+      "es": "Camino de San Gennaro: señalización y contenidos digitales en Apollosa",
+      "en": "Cammino di San Gennaro: signage and digital content in Apollosa"
+    },
+    "summary": {
+      "it": "Il Comune sannita e l’associazione Metadventures firmano un’intesa di cinque anni per segnalare il tratto locale del cammino, con schede informative e contenuti accessibili tramite QR code.",
+      "es": "El municipio y la asociación Metadventures firman un acuerdo de cinco años para señalizar el tramo local del camino, con fichas informativas y contenidos accesibles mediante códigos QR.",
+      "en": "The municipality and the Metadventures association have signed a five-year agreement to signpost the local stretch of the trail, with information sheets and content accessed via QR codes."
+    }
+  },
+  {
     "id": "2026-12-27-dolores-hidalgo-audioguida",
     "date": "2026-12-27",
     "source": "Gobierno de Guanajuato",
