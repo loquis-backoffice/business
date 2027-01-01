@@ -1,0 +1,30 @@
+---
+import { t } from '../lib.mjs';
+const { cover: c, lang } = Astro.props;
+const h = t(lang).hero;
+const x = h.covers[c.id];
+const audio = c.audio[lang];
+const name = `${x.title} - ${x.sub}`;
+---
+<div class:list={['cover', c.card && 'cover-card']}>
+  {c.card ? (
+    <div class="hero-img"><img src={c.backdrop} alt="" width="1200" height="534"></div>
+  ) : (
+    <div class="hero-img"><picture><source media="(max-width: 900px)" type="image/avif" srcset={`/img/${c.image}-1000.avif`} width={c.small[0]} height={c.small[1]}><source media="(max-width: 900px)" srcset={`/img/${c.image}-1000.webp`} width={c.small[0]} height={c.small[1]}><source type="image/avif" srcset={`/img/${c.image}.avif`}><img src={`/img/${c.image}.webp`} alt={x.alt} width={c.width} height={c.height} fetchpriority="high"></picture></div>
+  )}
+  <div class="hero-shade" aria-hidden="true"></div>
+  {c.card && <img class="hero-card" src={c.card} alt={x.alt} width={c.width} height={c.height} fetchpriority="high">}
+  <div class="hero-pod">
+    <p><strong lang="it">{x.title}</strong><span lang={c.subTranslated ? undefined : 'it'}>{x.sub}</span></p>
+    {audio && (
+      <button type="button" class="hero-play" data-audio="hero" data-src={audio} data-name={name} aria-label={`${h.listen}: ${name}`}>
+        <span class="pulse"></span><span class="pulse"></span>
+        <span class="core">
+          <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+          <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg>
+        </span>
+      </button>
+    )}
+  </div>
+  {x.credit && <p class="hero-credit" set:html={x.credit}></p>}
+</div>

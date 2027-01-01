@@ -9,12 +9,14 @@
   "hero": {
     "kicker": "Podcast geolocalizzati per territori, cultura e imprese",
     "h1": "Ogni luogo<br>ha una <span class=\"accent\">storia.</span>",
-    "listen": "Ascolta: In viaggio con Fresi - La leggenda di Tavolara",
     "tags": ["Produzione", "Distribuzione", "Promozione"],
     "scroll": "scroll",
-    "podcast": ["In viaggio con Fresi", "La leggenda di Tavolara"],
-    "credit": "Fotomontaggio realizzato con IA a partire da due foto di Wikimedia Commons: il panorama di Roberto Mura (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA 3.0</a>) e il ritratto di Francyskus (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>). Immagine distribuita con licenza <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA</a>.",
-    "alt": "Fotomontaggio: Stefano Fresi con lo zaino in spalla su un sentiero dell’Isola di Tavolara, con il mare alle spalle"
+    "listen": "Ascolta",
+    "covers": {
+      "fresi": {"title": "In viaggio con Fresi", "sub": "La leggenda di Tavolara", "alt": "Fotomontaggio: Stefano Fresi con lo zaino in spalla su un sentiero dell’Isola di Tavolara, con il mare alle spalle", "credit": "Fotomontaggio realizzato con IA a partire da due foto di Wikimedia Commons: il panorama di Roberto Mura (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA 3.0</a>) e il ritratto di Francyskus (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>). Immagine distribuita con licenza <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA</a>."},
+      "mantova": {"title": "Mantova, sinfonia di racconti", "sub": "con Neri Marcorè", "alt": "Copertina del podcast «Mantova, sinfonia di racconti»: ritratto in bianco e nero di Neri Marcorè davanti al profilo di Mantova, con il Castello di San Giorgio e la cupola di Sant’Andrea"},
+      "barriocast": {"title": "Barriocast", "sub": "Salvatore Esposito e il primo ciak di Gomorra a Ponticelli", "alt": "Copertina del podcast Barriocast: dieci voci del canale con cuffie e microfono, in bianco e nero, su uno sfondo geometrico colorato"}
+    }
   },
   "about": {
     "h2": "Noi di Loquis<br>la facciamo<br><span class=\"accent-dark\">ascoltare.</span>",
@@ -142,7 +144,7 @@
   },
   "inst": { "aria": "Sostegno istituzionale", "label": "Progetto realizzato<br>con il sostegno di" },
   "footer": { "trademark": "Loquis è un marchio registrato di Georadio SRL", "privacy": "Privacy", "cookie": "Cookie", "accessibility": "Accessibilità" },
-  "player": { "toggle": "Pausa o riprendi", "next": "Successiva", "close": "Chiudi", "names": { "hero": "In viaggio con Fresi - La leggenda di Tavolara", "prod": "01 Produzione", "distr": "02 Distribuzione", "prom": "03 Promozione", "sol": "04 Soluzioni", "num": "06 In numeri", "oss": "07 Osservatorio", "cont": "08 Contatti", "estratto": "Estratto" } },
+  "player": { "toggle": "Pausa o riprendi", "next": "Successiva", "close": "Chiudi", "names": { "prod": "01 Produzione", "distr": "02 Distribuzione", "prom": "03 Promozione", "sol": "04 Soluzioni", "num": "06 In numeri", "oss": "07 Osservatorio", "cont": "08 Contatti", "estratto": "Estratto" } },
   "magazine": {
     "title": "Magazine: marketing del territorio e storytelling | Loquis",
     "description": "Notizie e progetti su come destinazioni, musei e imprese raccontano i propri luoghi: turismo, cultura, podcast e marketing del territorio.",

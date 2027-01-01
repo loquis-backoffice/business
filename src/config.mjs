@@ -41,10 +41,10 @@ export const SITE = {
     es: 'https://webforms.pipedrive.com/f/6GSiGRnhWb2Q1bsSZtBxvas7xeL5T39ym8xqrM4jnhVKl26v8yRkSVZN5MGlY1JtLR',
     en: 'https://webforms.pipedrive.com/f/6FBdqu46hd4WcPb0ZkhzGtzaMp6teNCGZOFSTbkxrfO1dtSLrs3FfUXqKBkWQR5CMj',
   },
-  // Audio per lingua. Le sezioni senza file non mostrano il pulsante di ascolto.
+  // Audio per lingua (quello della copertina è in src/data/covers.mjs). Le sezioni senza file non mostrano il pulsante di ascolto.
   audio: {
     it: {
-      hero: '/audio/it/leggenda-tavolara.mp3', prod: '/audio/it/prod.mp4', distr: '/audio/it/distr.mp4',
+      prod: '/audio/it/prod.mp4', distr: '/audio/it/distr.mp4',
       prom: '/audio/it/prom.mp4', sol: '/audio/it/sol.mp4', num: '/audio/it/num.mp4',
       oss: '/audio/it/oss.mp4', cont: '/audio/it/cont.mp4', estratto: '/audio/it/estratto.mp4',
     },

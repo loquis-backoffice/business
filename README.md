@@ -30,7 +30,8 @@ Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex`, sia nell'HTML sia nel
 | --- | --- |
 | Moduli contatti Pipedrive | già collegati, uno per lingua: `pipedriveForms` in `src/config.mjs`; si caricano quando il visitatore si avvicina alla sezione |
 | Altri pixel di statistiche | `src/snippets/analytics.html`. Attenzione: parte senza attendere il consenso; per i servizi che lo richiedono va collegato al banner |
-| Audio dell'hero e delle sezioni | `public/audio/<lingua>/` e percorsi in `src/config.mjs` |
+| Copertine della home (una a caso a ogni apertura) | foto, audio e id in `src/data/covers.mjs`; testi e crediti in `src/i18n/*.json`, voce `hero.covers`. `?copertina=<id>` ne mostra una precisa |
+| Audio delle sezioni | `public/audio/<lingua>/` e percorsi in `src/config.mjs` |
 | Uscite stampa | un file per uscita in `src/press/` (modello: `_modello.md`) |
 | Casi studio | `src/data/cases.json` (`"draft": false` per pubblicare, `"featured": true` per mostrarlo anche in home) |
 

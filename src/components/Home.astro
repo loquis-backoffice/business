@@ -1,4 +1,5 @@
 ---
+import HeroCover from './HeroCover.astro';
 import Play from './Play.astro';
 import SecHead from './SecHead.astro';
 import AboutMap from './AboutMap.astro';
@@ -8,12 +9,12 @@ import ContactForm from './ContactForm.astro';
 import { SITE, url } from '../config.mjs';
 import { t, getNews, getCases, solutionCardHref } from '../lib.mjs';
 import { clients, projects } from '../data/home.mjs';
+import { covers } from '../data/covers.mjs';
 
 const { lang } = Astro.props;
 const d = t(lang);
 const news = getNews(lang).slice(0, 6);
 const cases = getCases(lang).filter((c) => c.featured); // gli altri sono nella pagina dei casi studio
-const heroAudio = (SITE.audio[lang] || {}).hero;
 const pad = (n) => String(n).padStart(2, '0');
 const numColors = ['#78db8e', '#a3afff', '#ffb86b', '#f0f0f4'];
 const numIcons = [
@@ -25,20 +26,6 @@ const numIcons = [
 const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp[k]).join(', ')}`;
 ---
 <section class="hero" id="top">
-  <div class="hero-img"><picture><source media="(max-width: 900px)" type="image/avif" srcset="/img/hero-tavolara-1000.avif" width="1000" height="724"><source media="(max-width: 900px)" srcset="/img/hero-tavolara-1000.webp" width="1000" height="724"><source type="image/avif" srcset="/img/hero-tavolara.avif"><img src="/img/hero-tavolara.webp" alt={d.hero.alt} width="2172" height="724" fetchpriority="high"></picture></div>
-  <div class="hero-shade" aria-hidden="true"></div>
-  <div class="hero-pod">
-    <p lang="it"><strong>{d.hero.podcast[0]}</strong><span>{d.hero.podcast[1]}</span></p>
-    {heroAudio && (
-      <button type="button" class="hero-play" data-audio="hero" data-src={heroAudio} data-name={d.player.names.hero} aria-label={d.hero.listen}>
-        <span class="pulse"></span><span class="pulse"></span>
-        <span class="core">
-          <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
-          <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg>
-        </span>
-      </button>
-    )}
-  </div>
   <div class="hero-body">
     <p class="hero-kicker caps">{d.hero.kicker}</p>
     <h1 set:html={d.hero.h1}></h1>
@@ -46,8 +33,20 @@ const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp
       <span><span style="color:var(--green)">{d.hero.tags[0]}</span> · <span style="color:var(--blue)">{d.hero.tags[1]}</span> · <span style="color:var(--orange)">{d.hero.tags[2]}</span></span>
       <span>{d.hero.scroll} ↓</span>
     </div>
-    <p class="hero-credit" set:html={d.hero.credit}></p>
   </div>
+  {/* Una copertina a caso a ogni apertura: le altre restano nei <template> e non vengono scaricate.
+      ?copertina=<id> ne forza una. Senza JavaScript si vede la prima. */}
+  {covers.map((c) => <template data-cover={c.id}><HeroCover cover={c} lang={lang} /></template>)}
+  <noscript><HeroCover cover={covers[0]} lang={lang} /></noscript>
+  <script is:inline>
+    (function () {
+      var hero = document.getElementById('top');
+      var all = hero.querySelectorAll('template[data-cover]');
+      var want = new URLSearchParams(location.search).get('copertina');
+      var pick = Array.prototype.find.call(all, function (x) { return x.dataset.cover === want; }) || all[Math.floor(Math.random() * all.length)];
+      hero.prepend(pick.content.cloneNode(true));
+    })();
+  </script>
 </section>
 
 <section class="light" id="chi-siamo">

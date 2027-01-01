@@ -9,12 +9,14 @@
   "hero": {
     "kicker": "Geolocated podcasts for destinations, culture and business",
     "h1": "Every place<br>has a <span class=\"accent\">story.</span>",
-    "listen": "Listen: In viaggio con Fresi - La leggenda di Tavolara",
     "tags": ["Production", "Distribution", "Promotion"],
     "scroll": "scroll",
-    "podcast": ["In viaggio con Fresi", "La leggenda di Tavolara"],
-    "credit": "Photomontage made with AI from two Wikimedia Commons photos: the landscape by Roberto Mura (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA 3.0</a>) and the portrait by Francyskus (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>). Image distributed under the <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA</a> licence.",
-    "alt": "Photomontage: Stefano Fresi with a backpack on a trail on Tavolara Island, with the sea in the background"
+    "listen": "Listen",
+    "covers": {
+      "fresi": {"title": "In viaggio con Fresi", "sub": "La leggenda di Tavolara", "alt": "Photomontage: Stefano Fresi with a backpack on a trail on Tavolara Island, with the sea in the background", "credit": "Photomontage made with AI from two Wikimedia Commons photos: the landscape by Roberto Mura (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA 3.0</a>) and the portrait by Francyskus (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>). Image distributed under the <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA</a> licence."},
+      "mantova": {"title": "Mantova, sinfonia di racconti", "sub": "with Neri Marcorè", "alt": "Cover of the podcast “Mantova, sinfonia di racconti”: black and white portrait of Neri Marcorè in front of the Mantua skyline, with the Castle of St George and the dome of Sant’Andrea"},
+      "barriocast": {"title": "Barriocast", "sub": "Salvatore Esposito e il primo ciak di Gomorra a Ponticelli", "alt": "Cover of the Barriocast podcast: ten voices from the channel with headphones and microphones, in black and white, on a colourful geometric background"}
+    }
   },
   "about": {
     "h2": "At Loquis<br>we make it<br><span class=\"accent-dark\">heard.</span>",
@@ -142,7 +144,7 @@
   },
   "inst": { "aria": "Institutional support", "label": "Project carried out<br>with the support of" },
   "footer": { "trademark": "Loquis is a registered trademark of Georadio SRL", "privacy": "Privacy", "cookie": "Cookies", "accessibility": "Accessibility" },
-  "player": { "toggle": "Pause or resume", "next": "Next", "close": "Close", "names": { "hero": "In viaggio con Fresi - La leggenda di Tavolara", "prod": "01 Production", "distr": "02 Distribution", "prom": "03 Promotion", "sol": "04 Solutions", "num": "06 In numbers", "oss": "07 Observatory", "cont": "08 Contact", "estratto": "Excerpt" } },
+  "player": { "toggle": "Pause or resume", "next": "Next", "close": "Close", "names": { "prod": "01 Production", "distr": "02 Distribution", "prom": "03 Promotion", "sol": "04 Solutions", "num": "06 In numbers", "oss": "07 Observatory", "cont": "08 Contact", "estratto": "Excerpt" } },
   "magazine": {
     "title": "Magazine: place marketing and storytelling | Loquis",
     "description": "News and projects on how destinations, museums and businesses tell the stories of their places: tourism, culture, podcasts and place marketing.",
