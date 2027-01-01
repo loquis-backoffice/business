@@ -6,7 +6,7 @@ const x = h.covers[c.id];
 const audio = c.audio[lang];
 const name = `${x.title} - ${x.sub}`;
 ---
-<div class:list={['cover', c.panel && 'cover-panel']} style={c.panel && `--share:${c.share};--max:${c.max};--fade:${c.fade}`}>
+<div class:list={['cover', c.panel && 'cover-panel', c.full && 'cover-full']} style={c.panel && `--share:${c.share || '100%'};--max:${c.max || '100%'};--fade:${c.fade}`}>
   {c.panel ? (
     <img class="hero-panel" src={c.panel} alt={x.alt} width={c.width} height={c.height} fetchpriority="high">
   ) : (

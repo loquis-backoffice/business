@@ -8,7 +8,7 @@
   "nav": { "skip": "Skip to content", "label": "Main navigation", "home": "Loquis, back to home", "factory": "Factory", "solutions": "Solutions", "projects": "Projects", "observatory": "Observatory", "about": "About us", "contact": "Contact us", "menu": "Open or close the menu", "language": "Language" },
   "hero": {
     "kicker": "Geolocated podcasts for destinations, culture and business",
-    "h1": "Every place<br>has a <span class=\"accent\">story.</span>",
+    "h1": "Every place <br>has a <span class=\"accent\">story.</span>",
     "tags": ["Production", "Distribution", "Promotion"],
     "scroll": "scroll",
     "listen": "Listen",
