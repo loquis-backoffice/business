@@ -8,7 +8,7 @@ import { institutions } from '../data/home.mjs';
 import dmSans from '@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2?url';
 import josefin from '@fontsource-variable/josefin-sans/files/josefin-sans-latin-wght-normal.woff2?url';
 import analytics from '../snippets/analytics.html?raw';
-import iubenda from '../snippets/iubenda.html?raw';
+import ConsentBanner from '../components/ConsentBanner.astro';
 
 const { lang, title, description, alternates, canonical, image = '/img/og/home.jpg', imageAlt, type = 'website', noindex = false, translated = LANGS, crumbs, jsonld = [], light = false, ctaHref, ctaLabel } = Astro.props;
 const d = t(lang);
@@ -60,7 +60,6 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json" set:html={graph}></script>
-{hasSnippet(iubenda) && <Fragment set:html={iubenda} />}
 {hasSnippet(analytics) && <Fragment set:html={analytics} />}
 </head>
 <body>
@@ -92,21 +91,23 @@ const hasSnippet = (s) => s.replace(/<!--[\s\S]*?-->/g, '').trim().length > 0;
   {institutions.map(([alt, file, w]) => <img src={'/img/inst/' + file} alt={alt} width={w} height="32" loading="lazy">)}
 </section>
 <footer class="footer">
-  <span>{d.footer.trademark}</span>
+  <p>{d.footer.trademark}<br>{d.legal.company}</p>
   <nav aria-label="Footer">
     <a href={url(lang, 'solutions')}>{d.nav.solutions}</a>
     <a href={url(lang, 'magazine')}>{d.magazine.label}</a>
     <a href={url(lang, 'press')}>{d.press.label}</a>
     <a href={url(lang, 'cases')}>{d.cases.label}</a>
-    <a href={url(lang, 'privacy')}>{d.footer.privacy}</a>
-    <a href={url(lang, 'cookie')}>{d.footer.cookie}</a>
+    <a href={SITE.privacyPolicy} rel="noopener">{d.footer.privacy}</a>
+    <a href={SITE.cookiePolicy} rel="noopener">{d.footer.cookie}</a>
     <a href={url(lang, 'accessibility')}>{d.footer.accessibility}</a>
+    <button type="button" data-consent-open>{d.consent.manage}</button>
     <a href={SITE.consumerSite} rel="noopener">Loquis.com</a>
     <a href={SITE.social.facebook} rel="noopener">Facebook</a>
     <a href={SITE.social.instagram} rel="noopener">Instagram</a>
     <a href={SITE.social.linkedin} rel="noopener">LinkedIn</a>
   </nav>
 </footer>
+<ConsentBanner lang={lang} />
 <script>
   const btn = document.querySelector('.nav-toggle');
   const links = document.getElementById('nav-links');

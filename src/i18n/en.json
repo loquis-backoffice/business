@@ -175,10 +175,23 @@
     "label": "Case studies", "back": "Back to projects", "client": "Client", "watch": "Watch the series on YouTube", "cta": "Let’s talk about your project"
   },
   "legal": {
-    "privacy": { "title": "Privacy policy", "description": "Information on the processing of personal data on the Loquis Business website." },
-    "cookie": { "title": "Cookie policy", "description": "Information on the cookies and services used by the Loquis Business website." },
-    "accessibility": { "title": "Accessibility statement", "description": "Information on the accessibility of the Loquis Business website." },
-    "pending": "[Text to be provided.]"
+    "company": "Georadio SRL · Via Firenze 47/A · 00184 Rome · VAT no. 14571251009",
+    "accessibility": {
+      "title": "Accessibility statement", "description": "How Loquis works towards a website everyone can understand and use: the WCAG 2.2 level AA goal and access to audio content.",
+      "body": [
+        "We want getting to know Loquis, exploring our solutions and contacting us to be easy for everyone.",
+        "For Loquis, making the stories of places accessible also means paying attention to how people access information. Our goal is to offer a website that can be understood and used by everyone, including people who browse with a keyboard, a screen reader or other assistive tools.",
+        "The Web Content Accessibility Guidelines (WCAG) 2.2, level AA, are our reference for designing and improving the site. We focus on readable text, contrast, keyboard use, clear links and forms that are easy to understand.",
+        "The overall level of conformance has not yet been confirmed by a full assessment. We therefore state level AA as a working goal, without claiming any accessibility certification for the site.",
+        "We want controls and the cursor position to be recognisable during keyboard navigation, pages to be organised with consistent headings, and images that convey information to have useful descriptions. We also pay attention to reading with magnification and to using the site on screens of different sizes.",
+        "On a site about audio experiences, access to information should not depend on listening alone. Text alternatives to multimedia content and the ability to use the players with assistive tools are aspects to consider in every development of the service."
+      ]
+    }
+  },
+  "consent": {
+    "title": "Cookies and statistics",
+    "text": "We use technical cookies to run the site and, only with your consent, Google Analytics to understand in aggregate how it is used. You can change your mind at any time from “Consent management” at the bottom of the page.",
+    "link": "Cookie policy", "reject": "Reject", "accept": "Accept", "close": "Close and reject statistics cookies", "manage": "Consent management"
   },
   "notFound": { "title": "Page not found", "text": "The address has changed or the page no longer exists. You can start again from here.", "home": "Go to the home page" },
   "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]

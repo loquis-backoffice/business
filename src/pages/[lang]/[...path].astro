@@ -4,14 +4,14 @@ import NewsCard from '../../components/NewsCard.astro';
 import SolutionPage from '../../components/SolutionPage.astro';
 import SolutionsIndex from '../../components/SolutionsIndex.astro';
 import { SOLUTIONS } from '../../data/solutions.mjs';
-import { LANGS, ROUTES, SITE, CAT_COLORS, url, absUrl, isPlaceholder } from '../../config.mjs';
+import { LANGS, ROUTES, SITE, CAT_COLORS, url, absUrl } from '../../config.mjs';
 import { t, getNews, getPress, getCases, getSolutions, solutionSlug, tSol, formatDate, metaDescription } from '../../lib.mjs';
 
 export function getStaticPaths() {
   const out = [];
   const alts = (key, slug) => Object.fromEntries(LANGS.map((l) => [l, url(l, key, slug)]));
   for (const lang of LANGS) {
-    for (const key of ['solutions', 'magazine', 'press', 'cases', 'privacy', 'cookie', 'accessibility']) {
+    for (const key of ['solutions', 'magazine', 'press', 'cases', 'accessibility']) {
       out.push({ params: { lang, path: ROUTES[key][lang] }, props: { kind: key, alternates: alts(key) } });
     }
     for (const { id } of SOLUTIONS) {
@@ -86,7 +86,7 @@ if (kind === 'magazine') {
     author: { '@id': abs('/#organization') }, publisher: { '@id': abs('/#organization') }, about: cs.client }];
 } else {
   title = `${d.legal[kind].title} | Loquis`; description = d.legal[kind].description;
-  crumbs = [[d.legal[kind].title, url(lang, kind)]]; noindex = isPlaceholder(d.legal.pending);
+  crumbs = [[d.legal[kind].title, url(lang, kind)]];
 }
 ---
 <Base lang={lang} title={title} description={description} alternates={alternates} canonical={canonical} image={image} imageAlt={imageAlt} type={type} noindex={noindex} translated={translated} crumbs={crumbs} jsonld={jsonld} light={!isSol} ctaHref={sol?.buyUrl || (isSol ? '#modulo' : undefined)} ctaLabel={sol?.buyUrl && tSol(lang).ui.buy}>
@@ -191,10 +191,10 @@ if (kind === 'magazine') {
       </article>
     </Fragment>)}
 
-    {['privacy', 'cookie', 'accessibility'].includes(kind) && (
+    {kind === 'accessibility' && (
       <article class="prose">
         <h1>{d.legal[kind].title}</h1>
-        <p>{d.legal.pending}</p>
+        {d.legal[kind].body.map((p) => <p>{p}</p>)}
       </article>
     )}
   </div>}

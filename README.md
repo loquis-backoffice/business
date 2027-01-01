@@ -29,10 +29,8 @@ Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex`, sia nell'HTML sia nel
 | Cosa | Dove si mette |
 | --- | --- |
 | Moduli contatti Pipedrive | già collegati, uno per lingua: `pipedriveForms` in `src/config.mjs`; si caricano quando il visitatore si avvicina alla sezione |
-| Pixel di statistiche | `src/snippets/analytics.html` |
-| iubenda (banner e blocco preventivo) | `src/snippets/iubenda.html` |
+| Altri pixel di statistiche | `src/snippets/analytics.html`. Attenzione: parte senza attendere il consenso; per i servizi che lo richiedono va collegato al banner |
 | Audio dell'hero e delle sezioni | `public/audio/<lingua>/` e percorsi in `src/config.mjs` |
-| Testi legali | `src/i18n/*.json` (voce `legal`) o incorporati da iubenda |
 | Uscite stampa | un file per uscita in `src/press/` (modello: `_modello.md`) |
 | Casi studio | `src/data/cases.json` (`"draft": false` per pubblicare, `"featured": true` per mostrarlo anche in home) |
 
@@ -44,6 +42,14 @@ Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex`, sia nell'HTML sia nel
 - Notizie del Magazine: `src/data/news.json` (le aggiorna l'agente: vedi `agent/magazine-agent.md`)
 - Clienti, mappe sonore, loghi istituzionali: `src/data/home.mjs`
 - Indirizzi delle pagine per lingua: `src/config.mjs`
+
+## Parte legale e cookie
+
+- Privacy e Cookie Policy: link a iubenda, `privacyPolicy` e `cookiePolicy` in `src/config.mjs`.
+- Dichiarazione di accessibilità e dati della società: voce `legal` in `src/i18n/*.json`.
+- Banner dei cookie: `src/components/ConsentBanner.astro`, testi alla voce `consent` in `src/i18n/*.json`. È lo stesso
+  meccanismo del sito precedente (stessa chiave di memoria, scelta valida 180 giorni). Google Analytics (`gaId` in
+  `src/config.mjs`) si carica solo dopo "Accetta" e solo con `SITE_INDEXABLE=true`, quindi non sul sito di prova.
 
 ## Passaggio su business.loquis.com
 

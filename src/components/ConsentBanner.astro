@@ -1,0 +1,77 @@
+---
+// Banner dei cookie, ripreso dal sito precedente: Google Analytics si carica solo dopo "Accetta".
+import { SITE } from '../config.mjs';
+import { t } from '../lib.mjs';
+const c = t(Astro.props.lang).consent;
+---
+<section class="consent" role="dialog" aria-labelledby="consent-title" data-ga={SITE.indexable ? SITE.gaId : undefined} hidden>
+  <button type="button" class="close" data-consent="no" aria-label={c.close}>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+  </button>
+  <h2 id="consent-title" tabindex="-1">{c.title}</h2>
+  <p>{c.text}</p>
+  <a class="more" href={SITE.cookiePolicy} rel="noopener">{c.link}</a>
+  <div class="choices">
+    <button type="button" class="btn" data-consent="no">{c.reject}</button>
+    <button type="button" class="btn" data-consent="si">{c.accept}</button>
+  </div>
+</section>
+<script>
+  // Stessa chiave del sito precedente: su business.loquis.com chi ha già scelto non rivede il banner.
+  const KEY = 'loquis-consenso-statistiche';
+  const MAX_AGE = 180 * 24 * 60 * 60 * 1000;
+  const box = document.querySelector<HTMLElement>('.consent');
+  const w = window as any;
+  let loaded = false;
+
+  const saved = () => {
+    try {
+      const v = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (v && (v.scelta === 'si' || v.scelta === 'no') && Date.now() - Number(v.quando) < MAX_AGE) return v.scelta;
+    } catch {}
+    return null;
+  };
+  const start = () => {
+    const id = box?.dataset.ga;
+    if (!id) return;
+    if (loaded) { w.gtag('consent', 'update', { analytics_storage: 'granted' }); return; }
+    loaded = true;
+    w.dataLayer = w.dataLayer || [];
+    w.gtag = function () { w.dataLayer.push(arguments); };
+    w.gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    w.gtag('js', new Date());
+    w.gtag('config', id, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
+    document.head.append(s);
+  };
+  // Consenso negato o ritirato: ferma le statistiche e cancella i cookie di Google Analytics.
+  const stop = () => {
+    w.gtag?.('consent', 'update', { analytics_storage: 'denied' });
+    const host = location.hostname.split('.');
+    const domains = ['', ...host.map((_, i) => '.' + host.slice(i).join('.')).slice(0, -1)];
+    document.cookie.split(';').map((c) => c.split('=')[0].trim()).filter((n) => n.startsWith('_ga')).forEach((n) => domains.forEach((d) => {
+      document.cookie = `${n}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${d ? `; domain=${d}` : ''}`;
+    }));
+  };
+
+  if (box) {
+    let opener: HTMLElement | null = null;
+    if (saved() === 'si') start();
+    if (saved() === null) box.hidden = false;
+    box.querySelectorAll<HTMLElement>('[data-consent]').forEach((b) => b.addEventListener('click', () => {
+      const scelta = b.dataset.consent;
+      try { localStorage.setItem(KEY, JSON.stringify({ scelta, quando: Date.now() })); } catch {}
+      if (scelta === 'si') start(); else stop();
+      box.hidden = true;
+      opener?.focus();
+      opener = null;
+    }));
+    document.querySelectorAll<HTMLElement>('[data-consent-open]').forEach((b) => b.addEventListener('click', () => {
+      opener = b;
+      box.hidden = false;
+      document.getElementById('consent-title')?.focus();
+    }));
+  }
+</script>

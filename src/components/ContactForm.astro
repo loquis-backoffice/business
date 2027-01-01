@@ -1,11 +1,11 @@
 ---
-import { SITE, url } from '../config.mjs';
+import { SITE } from '../config.mjs';
 import { t } from '../lib.mjs';
 // topic: nome della soluzione, aggiunto all'oggetto della richiesta.
 const { lang, topic } = Astro.props;
 const c = t(lang).contact;
 const pipedriveForm = SITE.pipedriveForms[lang];
-const privacy = c.privacy.replace('{privacy}', url(lang, 'privacy'));
+const privacy = c.privacy.replace('{privacy}', SITE.privacyPolicy);
 ---
 {pipedriveForm ? (
   <div class="pipedriveWebForms" data-pd-webforms={pipedriveForm} data-title={c.formAria}>

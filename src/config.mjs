@@ -25,6 +25,12 @@ export const SITE = {
     instagram: 'https://www.instagram.com/loquis_app/',
     linkedin: 'https://www.linkedin.com/company/loquisproject',
   },
+  // Informative gestite su iubenda, le stesse per tutte le lingue.
+  privacyPolicy: 'https://www.iubenda.com/privacy-policy/69857419',
+  cookiePolicy: 'https://www.iubenda.com/privacy-policy/69857419/cookie-policy',
+  // Google Analytics (stessa proprietà del sito attuale). Parte solo dopo "Accetta" nel banner dei cookie
+  // e solo con SITE_INDEXABLE=true: le visite al sito di prova non finiscono nelle statistiche.
+  gaId: 'G-HMF6E0JHLZ',
   consumerSite: 'https://www.loquis.com/',
   // Moduli contatti Pipedrive (Web Forms), uno per lingua (quelli con "New" nel nome).
   // Campi, colori e carattere si modificano in Pipedrive.
@@ -53,8 +59,6 @@ export const ROUTES = {
   press: { it: 'rassegna-stampa', es: 'sala-de-prensa', en: 'press' },
   solutions: { it: 'soluzioni', es: 'soluciones', en: 'solutions' },
   cases: { it: 'casi-studio', es: 'casos-de-estudio', en: 'case-studies' },
-  privacy: { it: 'privacy-policy', es: 'politica-de-privacidad', en: 'privacy-policy' },
-  cookie: { it: 'cookie-policy', es: 'politica-de-cookies', en: 'cookie-policy' },
   accessibility: { it: 'accessibilita', es: 'accesibilidad', en: 'accessibility' },
 };
 

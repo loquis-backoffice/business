@@ -175,10 +175,23 @@
     "label": "Casos de estudio", "back": "Volver a los proyectos", "client": "Cliente", "watch": "Mira la serie en YouTube", "cta": "Hablemos de tu proyecto"
   },
   "legal": {
-    "privacy": { "title": "Política de privacidad", "description": "Información sobre el tratamiento de los datos personales en la web de Loquis Business." },
-    "cookie": { "title": "Política de cookies", "description": "Información sobre las cookies y los servicios utilizados por la web de Loquis Business." },
-    "accessibility": { "title": "Declaración de accesibilidad", "description": "Información sobre la accesibilidad de la web de Loquis Business." },
-    "pending": "[Texto pendiente.]"
+    "company": "Georadio SRL · Via Firenze 47/A · 00184 Roma · N.º IVA 14571251009",
+    "accessibility": {
+      "title": "Declaración de accesibilidad", "description": "Cómo trabaja Loquis para ofrecer un sitio comprensible y utilizable por todas las personas: el objetivo WCAG 2.2, nivel AA, y el acceso al audio.",
+      "body": [
+        "Queremos que conocer Loquis, explorar nuestras soluciones y ponerse en contacto con nosotros sea sencillo para todas las personas.",
+        "Para Loquis, hacer accesibles las historias de los lugares significa prestar atención también a la forma en que las personas acceden a la información. Nuestro objetivo es ofrecer un sitio comprensible y utilizable también por quienes navegan con un teclado, un lector de pantalla u otras herramientas de asistencia.",
+        "Las Pautas de accesibilidad para el contenido web (WCAG) 2.2, nivel AA, son la referencia para el diseño y la mejora del sitio. La atención se centra en la legibilidad de los textos, los contrastes, el uso con teclado, la claridad de los enlaces y la comprensión de los formularios.",
+        "El nivel global de conformidad todavía no está acreditado por una evaluación completa. Por ello, indicamos el nivel AA como objetivo de trabajo, sin atribuir al sitio una certificación de accesibilidad.",
+        "Queremos que los controles y la posición del cursor sean reconocibles durante la navegación con teclado, organizar las páginas con títulos coherentes y ofrecer descripciones útiles de las imágenes que transmiten información. También prestamos atención a la lectura con ampliación y al uso del sitio en pantallas de distintos tamaños.",
+        "En un sitio que presenta experiencias de audio, el acceso a la información no debería depender solo de la escucha. Las alternativas textuales a los contenidos multimedia y la posibilidad de usar los reproductores con herramientas de asistencia son aspectos que deben tenerse en cuenta en cada evolución del servicio."
+      ]
+    }
+  },
+  "consent": {
+    "title": "Cookies y estadísticas",
+    "text": "Usamos cookies técnicas para que el sitio funcione y, solo con tu consentimiento, Google Analytics para entender de forma agregada cómo se utiliza. Puedes cambiar de opinión cuando quieras desde «Gestión del consentimiento» al final de la página.",
+    "link": "Política de cookies", "reject": "Rechazar", "accept": "Aceptar", "close": "Cerrar y rechazar las cookies estadísticas", "manage": "Gestión del consentimiento"
   },
   "notFound": { "title": "Página no encontrada", "text": "La dirección ha cambiado o la página ya no existe. Puedes volver a empezar desde aquí.", "home": "Ir al inicio" },
   "months": ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sept", "oct", "nov", "dic"]

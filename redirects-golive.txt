@@ -102,3 +102,10 @@
 /it/news/*                                                                  /it/magazine/                                                               301
 /en/news/*                                                                  /en/magazine/                                                               301
 /es/noticias/*                                                              /es/magazine/                                                               301
+# Pagine legali: informative su iubenda.
+/en/cookie-policy/                                                          https://www.iubenda.com/privacy-policy/69857419/cookie-policy               301
+/en/privacy-policy/                                                         https://www.iubenda.com/privacy-policy/69857419                             301
+/es/politica-de-cookies/                                                    https://www.iubenda.com/privacy-policy/69857419/cookie-policy               301
+/es/politica-de-privacidad/                                                 https://www.iubenda.com/privacy-policy/69857419                             301
+/it/cookie-policy/                                                          https://www.iubenda.com/privacy-policy/69857419/cookie-policy               301
+/it/privacy-policy/                                                         https://www.iubenda.com/privacy-policy/69857419                             301

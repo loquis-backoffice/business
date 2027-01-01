@@ -175,10 +175,23 @@
     "label": "Casi studio", "back": "Torna ai progetti", "client": "Cliente", "watch": "Guarda la serie su YouTube", "cta": "Parliamo del tuo progetto"
   },
   "legal": {
-    "privacy": { "title": "Privacy policy", "description": "Informazioni sul trattamento dei dati personali nel sito Loquis Business." },
-    "cookie": { "title": "Cookie policy", "description": "Informazioni sui cookie e sui servizi utilizzati dal sito Loquis Business." },
-    "accessibility": { "title": "Dichiarazione di accessibilità", "description": "Informazioni sull’accessibilità del sito Loquis Business." },
-    "pending": "[Testo da fornire.]"
+    "company": "Georadio SRL · Via Firenze 47/A · 00184 Roma · P.IVA 14571251009",
+    "accessibility": {
+      "title": "Dichiarazione di accessibilità", "description": "Come Loquis lavora per un sito comprensibile e utilizzabile da tutte le persone: l’obiettivo WCAG 2.2, livello AA, e l’accesso ai contenuti audio.",
+      "body": [
+        "Vogliamo che conoscere Loquis, esplorare le nostre soluzioni e contattarci sia semplice per tutte le persone.",
+        "Per Loquis, rendere accessibili le storie dei luoghi significa prestare attenzione anche al modo in cui le persone accedono alle informazioni. Il nostro obiettivo è offrire un sito comprensibile e utilizzabile anche da chi naviga con una tastiera, un lettore di schermo o altri strumenti di assistenza.",
+        "Le Linee guida per l’accessibilità dei contenuti web (WCAG) 2.2, livello AA, sono il riferimento per la progettazione e il miglioramento del sito. L’attenzione si concentra sulla leggibilità dei testi, sui contrasti, sull’uso da tastiera, sulla chiarezza dei collegamenti e sulla comprensione dei moduli.",
+        "Il livello complessivo di conformità non è ancora attestato da una valutazione completa. Indichiamo quindi il livello AA come obiettivo di lavoro, senza attribuire al sito una certificazione di accessibilità.",
+        "Vogliamo rendere riconoscibili i comandi e la posizione del cursore durante la navigazione da tastiera, organizzare le pagine con titoli coerenti e fornire descrizioni utili per le immagini che trasmettono informazioni. Dedichiamo attenzione anche alla lettura con ingrandimento e all’uso del sito su schermi di dimensioni diverse.",
+        "Per un sito che racconta esperienze audio, l’accesso alle informazioni non dovrebbe dipendere soltanto dall’ascolto. Le alternative testuali ai contenuti multimediali e la possibilità di usare i player con strumenti di assistenza sono aspetti da considerare in ogni evoluzione del servizio."
+      ]
+    }
+  },
+  "consent": {
+    "title": "Cookie e statistiche",
+    "text": "Usiamo cookie tecnici per far funzionare il sito e, solo con il tuo consenso, Google Analytics per capire in forma aggregata come viene usato. Puoi cambiare idea quando vuoi da «Gestione del consenso» in fondo alla pagina.",
+    "link": "Cookie policy", "reject": "Rifiuta", "accept": "Accetta", "close": "Chiudi e rifiuta i cookie statistici", "manage": "Gestione del consenso"
   },
   "notFound": { "title": "Pagina non trovata", "text": "L’indirizzo è cambiato o la pagina non esiste più. Puoi ripartire da qui.", "home": "Vai alla home" },
   "months": ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"]

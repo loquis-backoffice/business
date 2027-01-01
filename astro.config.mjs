@@ -10,7 +10,6 @@ const site = process.env.SITE_URL || 'https://business.loquis.com';
 const json = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), 'utf8'));
 const cases = json('./src/data/cases.json').filter((c) => !c.draft);
 const pending = LANGS.flatMap((l) => [
-  ...(isPlaceholder(json(`./src/i18n/${l}.json`).legal.pending) ? ['privacy', 'cookie', 'accessibility'].map((k) => url(l, k)) : []),
   ...cases.filter((c) => (c.body[l] || c.body.it).some(isPlaceholder)).map((c) => url(l, 'cases', c.slug)),
 ]);
 
