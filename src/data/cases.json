@@ -644,7 +644,7 @@
   },
   {
     "slug": "classic-challenge",
-    "draft": false,
+    "draft": true,
     "image": "/img/cases/classic-challenge.webp",
     "imageSize": [800, 800],
     "client": { "it": "Progetto culturale", "es": "Proyecto cultural", "en": "Cultural project" },
@@ -683,7 +683,7 @@
   },
   {
     "slug": "last-minute",
-    "draft": false,
+    "draft": true,
     "image": "/img/cases/last-minute.webp",
     "imageSize": [1024, 682],
     "client": { "it": "Distribuzione e analisi degli ascolti", "es": "Distribución y análisis de las escuchas", "en": "Distribution and listening analysis" },

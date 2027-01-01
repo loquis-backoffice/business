@@ -4,7 +4,7 @@
 # Le pagine delle soluzioni conservano gli indirizzi del sito attuale: non serve reindirizzarle,
 # tranne Branded Channel che ora si chiama Mappe Sonore.
 # I casi studio senza pagina propria (Moovit, Regione Sardegna, Travel Podcast, esempio di Local Advertising)
-# portano alla notizia o alla soluzione corrispondente.
+# portano alla notizia o alla soluzione corrispondente; Classic Challenge e Last Minute (in bozza) all'elenco.
 # Su Netlify la prima regola ("/") richiede "301!" perché esiste già una pagina di rinvio.
 /                                                                           /it/                                                                        301
 /en/solutions/branded-channel/                                              /en/solutions/sound-maps/                                                   301
@@ -14,10 +14,10 @@
 /en/accessibility-statement/                                                /en/accessibility/                                                          301
 /en/agency/                                                                 /en/#promozione                                                             301
 /en/case-study/camminando-nel-cratere/                                      /en/case-studies/camminando-nel-cratere/                                    301
-/en/case-study/classic-challenge/                                           /en/case-studies/classic-challenge/                                         301
+/en/case-study/classic-challenge/                                           /en/case-studies/                                                           301
 /en/case-study/hotel-map/                                                   /en/case-studies/palazzo-montemartini/                                      301
 /en/case-study/la-plage-resort/                                             /en/case-studies/la-plage-resort/                                           301
-/en/case-study/last-minute/                                                 /en/case-studies/last-minute/                                               301
+/en/case-study/last-minute/                                                 /en/case-studies/                                                           301
 /en/case-study/matera/                                                      /en/case-studies/matera/                                                    301
 /en/case-study/moovit/                                                      /en/press/moovit-ti-porta-a-destinazione-loquis-ti-racconta-la-citta/       301
 /en/case-study/pompei-la-citta-viva/                                        /en/case-studies/pompei-la-citta-viva/                                      301
@@ -30,10 +30,10 @@
 /en/news/                                                                   /en/magazine/                                                               301
 /es/agency/                                                                 /es/#promozione                                                             301
 /es/case-study/camminando-nel-cratere/                                      /es/casos-de-estudio/camminando-nel-cratere/                                301
-/es/case-study/classic-challenge/                                           /es/casos-de-estudio/classic-challenge/                                     301
+/es/case-study/classic-challenge/                                           /es/casos-de-estudio/                                                       301
 /es/case-study/hotel-map/                                                   /es/casos-de-estudio/palazzo-montemartini/                                  301
 /es/case-study/la-plage-resort/                                             /es/casos-de-estudio/la-plage-resort/                                       301
-/es/case-study/last-minute/                                                 /es/casos-de-estudio/last-minute/                                           301
+/es/case-study/last-minute/                                                 /es/casos-de-estudio/                                                       301
 /es/case-study/matera/                                                      /es/casos-de-estudio/matera/                                                301
 /es/case-study/moovit/                                                      /es/sala-de-prensa/moovit-ti-porta-a-destinazione-loquis-ti-racconta-la-citta/301
 /es/case-study/pompei-la-citta-viva/                                        /es/casos-de-estudio/pompei-la-citta-viva/                                  301
@@ -58,11 +58,11 @@
 /it/case-study/Rosemary/                                                    /it/casi-studio/rosemary-terra-e-sapori/                                    301
 /it/case-study/Spagna-Affascinante/                                         /it/casi-studio/spagna-affascinante/                                        301
 /it/case-study/camminando-nel-cratere/                                      /it/casi-studio/camminando-nel-cratere/                                     301
-/it/case-study/classic-challenge/                                           /it/casi-studio/classic-challenge/                                          301
+/it/case-study/classic-challenge/                                           /it/casi-studio/                                                            301
 /it/case-study/hotel-map/                                                   /it/casi-studio/palazzo-montemartini/                                       301
 /it/case-study/italia-it/                                                   /it/casi-studio/italia-it-videopodcast/                                     301
 /it/case-study/la-plage-resort/                                             /it/casi-studio/la-plage-resort/                                            301
-/it/case-study/last-minute/                                                 /it/casi-studio/last-minute/                                                301
+/it/case-study/last-minute/                                                 /it/casi-studio/                                                            301
 /it/case-study/matera/                                                      /it/casi-studio/matera/                                                     301
 /it/case-study/moovit/                                                      /it/rassegna-stampa/moovit-ti-porta-a-destinazione-loquis-ti-racconta-la-citta/301
 /it/case-study/pompei-la-citta-viva/                                        /it/casi-studio/pompei-la-citta-viva/                                       301
