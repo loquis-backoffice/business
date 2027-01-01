@@ -111,11 +111,10 @@ b.p { color: var(--green); } b.d { color: var(--blue); } b.r { color: var(--oran
 .hero-kicker { margin-bottom: 20px; color: var(--text); font-size: 14px; }
 .hero h1 { font-size: clamp(44px, 10.5vw, 168px); line-height: 0.9; letter-spacing: -0.03em; }
 .hero-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 48px; padding-top: 16px; border-top: 1px solid rgba(240, 240, 244, 0.35); color: #d5d6dc; }
-/* Copertina a riquadro: grafica intera, mai più larga del file, su uno sfondo sfocato */
-.hero-card { position: absolute; z-index: 1; top: 40px; right: var(--pad); width: min(384px, 28vw); height: auto; border-radius: 14px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5); }
-.cover-card .hero-pod { top: calc(40px + min(384px, 28vw) * 0.56 + 18px); right: var(--pad); width: min(384px, 28vw); flex-direction: row-reverse; justify-content: flex-end; gap: 16px; }
-.cover-card .hero-pod p { text-align: left; }
-.cover-card .hero-shade { background-color: rgba(15, 18, 20, 0.35); }
+/* Copertina a pannello: immagine accostata al bordo destro, sfumata a sinistra e in basso */
+.hero-panel { position: absolute; top: 0; right: 0; width: min(var(--share), var(--max)); height: auto; -webkit-mask: linear-gradient(to right, transparent 0%, #000 14%) intersect, linear-gradient(to top, transparent 0%, #000 var(--fade)); mask: linear-gradient(to right, transparent 0%, #000 14%) intersect, linear-gradient(to top, transparent 0%, #000 var(--fade)); }
+.cover-panel .hero-shade { background: none; }
+.cover-panel .hero-pod { right: calc(min(var(--share), var(--max)) + 20px); }
 /* Schermi stretti: immagine a tutta larghezza, ritagliata sul protagonista; podcast e pulsante stanno in una fascia sopra la foto. */
 @media (max-width: 900px) {
   .hero { min-height: 800px; }
@@ -124,10 +123,11 @@ b.p { color: var(--green); } b.d { color: var(--blue); } b.r { color: var(--oran
   .hero-shade { background: linear-gradient(to top, var(--ink) 0%, rgba(15, 18, 20, 0.6) 40%, rgba(15, 18, 20, 0) 70%); }
   .hero-pod { top: 0; left: 0; right: 0; min-height: 80px; padding: 10px var(--pad); flex-direction: row-reverse; justify-content: flex-end; gap: 18px; }
   .hero-pod p { text-align: left; }
-  .cover-card .hero-pod { top: 0; right: 0; width: auto; gap: 18px; }
-  .cover-card .hero-pod strong { font-size: 19px; }
-  .hero-card { top: 112px; left: var(--pad); right: auto; width: min(384px, 100% - 2 * var(--pad)); }
+  .hero-panel { top: 80px; width: 100%; max-height: 430px; object-fit: cover; object-position: top; -webkit-mask: linear-gradient(to top, transparent 0%, #000 var(--fade)); mask: linear-gradient(to top, transparent 0%, #000 var(--fade)); }
+  .cover-panel .hero-pod { right: 0; }
+  .cover-panel .hero-pod strong { font-size: 19px; }
 }
+@media (max-width: 600px) { .hero:has(> .cover-panel) { min-height: 700px; } }
 @media (prefers-reduced-motion: reduce) { .hero-img img { animation: none; } .hero-play .pulse { animation: none; opacity: 0; } }
 
 /* Chi siamo: la mappa sfuma sotto il testo; su telefono sta tra titolo e testo */
