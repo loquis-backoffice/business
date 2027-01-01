@@ -14,10 +14,18 @@ es:
   summary: "Presentado el canal de podcasts geolocalizados de Loquis promovido por el GAL Terra Barocca, que acompaña a los visitantes al descubrimiento de Ragusa, Modica, Scicli, Ispica y Santa Croce Camerina. Entre los lugares narrados, también los del célebre comisario Montalbano."
   seoTitle: "Enjoy Barocco: el podcast de Ragusa, Modica y Scicli"
   seoDescription: "El canal de podcasts geolocalizados del GAL Terra Barocca en Loquis: Ragusa, Modica, Scicli, Ispica, Santa Croce Camerina y los lugares de Montalbano."
+  body:
+    - "El canal reúne 56 historias. Diez forman el itinerario dedicado al comisario Montalbano: la casa de Punta Secca, el ayuntamiento de Scicli convertido en comisaría, la Fornace Penna de Sampieri, Ragusa Ibla, Modica e Ispica. Las narra Cesare Bocci, que en la serie interpreta a Mimì Augello, con textos de Vincenzo Cammarata."
+    - "Los otros 46 podcasts, escritos y narrados por Giuliana Piazzese, amplían la mirada al resto del sudeste siciliano: las ciudades barrocas patrimonio de la UNESCO, los senderos, las playas, la cocina e incluso lugares que hoy ya no se pueden visitar."
+    - "El canal se presentó en el MACc de Scicli. Se escucha en Loquis y en el portal enjoybarocco.com, la marca con la que el GAL Terra Barocca promociona el destino."
 en:
   summary: "GAL Terra Barocca has launched its channel of geolocated podcasts on Loquis, which guides visitors through Ragusa, Modica, Scicli, Ispica and Santa Croce Camerina. The places featured include those of the famous Inspector Montalbano."
   seoTitle: "Enjoy Barocco: a podcast on Ragusa, Modica and Scicli"
   seoDescription: "GAL Terra Barocca’s geolocated podcast channel on Loquis: Ragusa, Modica, Scicli, Ispica, Santa Croce Camerina and the Inspector Montalbano locations."
+  body:
+    - "The channel holds 56 stories. Ten make up the itinerary devoted to Inspector Montalbano: the house in Punta Secca, the Scicli town hall that became the police station, the Fornace Penna in Sampieri, Ragusa Ibla, Modica and Ispica. They are narrated by Cesare Bocci, who plays Mimì Augello in the series, with texts by Vincenzo Cammarata."
+    - "The other 46 podcasts, written and narrated by Giuliana Piazzese, widen the view to the rest of south-eastern Sicily: the UNESCO-listed Baroque towns, the trails, the beaches, the food, and even places that can no longer be visited."
+    - "The channel was presented at the MACc in Scicli. It can be heard on Loquis and on enjoybarocco.com, the brand through which GAL Terra Barocca promotes the destination."
 links:
   - source: "Travel Quotidiano"
     title: "Gal Terra Barocca racconta il territorio del South East Sicily con il podcast"
@@ -87,3 +95,9 @@ links:
     text: "Podcast Enjoy Barocco su Loquis: il Sud Est della Sicilia tra città barocche, sapori iblei e i luoghi di Montalbano narrati da Cesare…"
     image: /img/press/enjoy-barocco-14.webp
 ---
+
+Sono 56 le storie del canale. Dieci formano l’itinerario dedicato al commissario Montalbano: la casa di Punta Secca, il municipio di Scicli diventato commissariato, la Fornace Penna di Sampieri, Ragusa Ibla, Modica e Ispica. Le racconta Cesare Bocci, che nella serie è Mimì Augello, su testi di Vincenzo Cammarata.
+
+Gli altri 46 podcast, scritti e narrati da Giuliana Piazzese, allargano lo sguardo al resto del Sud-Est siciliano: le città barocche patrimonio UNESCO, i sentieri, le spiagge, la cucina e anche luoghi che oggi non si possono più visitare.
+
+Il canale è stato presentato al MACc di Scicli. Si ascolta su Loquis e sul portale enjoybarocco.com, il marchio con cui il GAL Terra Barocca promuove la destinazione.

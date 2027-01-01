@@ -11,7 +11,7 @@ export function getStaticPaths() {
   const out = [];
   const alts = (key, slug) => Object.fromEntries(LANGS.map((l) => [l, url(l, key, slug)]));
   for (const lang of LANGS) {
-    for (const key of ['solutions', 'magazine', 'press', 'privacy', 'cookie', 'accessibility']) {
+    for (const key of ['solutions', 'magazine', 'press', 'cases', 'privacy', 'cookie', 'accessibility']) {
       out.push({ params: { lang, path: ROUTES[key][lang] }, props: { kind: key, alternates: alts(key) } });
     }
     for (const { id } of SOLUTIONS) {
@@ -37,10 +37,11 @@ const home = url(lang, 'home');
 const news = kind === 'magazine' ? getNews(lang) : [];
 const press = kind === 'press' || kind === 'pressItem' ? getPress(lang) : [];
 const item = kind === 'pressItem' ? press.find((p) => p.slug === slug) : null;
+const cases = kind === 'cases' ? getCases(lang) : [];
 const cs = kind === 'case' ? getCases(lang).find((c) => c.slug === slug) : null;
 const sol = kind === 'solution' ? getSolutions(lang).find((s) => s.id === slug) : null;
-// Dalla notizia alla soluzione adatta a un progetto simile (voce "solution" del file; se manca, Mappe Sonore).
-const used = item && getSolutions(lang).find((s) => s.id === (item.solution || 'mappe-sonore'));
+// Dalla notizia o dal caso studio alla soluzione adatta a un progetto simile (voce "solution"; se manca, nelle notizie vale Mappe Sonore).
+const used = (item || cs?.solution) && getSolutions(lang).find((s) => s.id === ((item || cs).solution || 'mappe-sonore'));
 const isSol = kind === 'solution' || kind === 'solutions';
 const cats = Object.keys(CAT_COLORS);
 
@@ -74,9 +75,13 @@ if (kind === 'magazine') {
   canonical = url(item.lang, 'press', slug);
   jsonld = [{ '@type': 'NewsArticle', headline: item.title, datePublished: item.date || undefined, description: item.summary, inLanguage: item.lang,
     image: item.image ? abs(item.image) : undefined, url: abs(canonical), mainEntityOfPage: abs(canonical), author: { '@id': abs('/#organization') }, publisher: { '@id': abs('/#organization') }, isBasedOn: item.links?.length ? item.links.map((l) => l.url) : item.sourceUrl || undefined }];
+} else if (kind === 'cases') {
+  title = d.cases.title; description = d.cases.description; image = `/img/og/${cases[0].slug}.jpg`; crumbs = [[d.cases.label, url(lang, 'cases')]];
+  jsonld = [{ '@type': 'CollectionPage', name: d.cases.label, description, url: abs(url(lang, 'cases')), inLanguage: lang,
+    mainEntity: { '@type': 'ItemList', itemListElement: cases.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(c.href), name: c.title })) } }];
 } else if (kind === 'case') {
   title = `${cs.title}: ${d.proj.caseKicker.toLowerCase()} | Loquis`; description = metaDescription(cs.summary); type = 'article'; noindex = cs.pending;
-  image = `/img/og/${slug}.jpg`; imageAlt = cs.imageAlt; crumbs = [[cs.title, cs.href]];
+  image = `/img/og/${slug}.jpg`; imageAlt = cs.imageAlt; crumbs = [[d.cases.label, url(lang, 'cases')], [cs.title, cs.href]];
   jsonld = [{ '@type': 'Article', headline: cs.title, description: cs.summary, image: abs(cs.image), inLanguage: lang, url: abs(cs.href), mainEntityOfPage: abs(cs.href),
     author: { '@id': abs('/#organization') }, publisher: { '@id': abs('/#organization') }, about: cs.client }];
 } else {
@@ -155,16 +160,33 @@ if (kind === 'magazine') {
       </article>
     </Fragment>)}
 
-    {kind === 'case' && (<Fragment>
+    {kind === 'cases' && (<Fragment>
       <a class="caps back" href={home + '#progetti'}>← {d.cases.back}</a>
+      <div class="page-head" style="margin-top:40px"><h1>{d.cases.h1}</h1><p>{d.cases.intro}</p></div>
+      <div class="case-grid">{cases.map((c, i) => (
+        <a class="case-card" href={c.href}>
+          <img src={c.image} alt={c.imageAlt} width={c.imageSize[0]} height={c.imageSize[1]} loading={i < 3 ? undefined : 'lazy'}>
+          <span class="caps kicker">{c.client}</span>
+          <h2>{c.title}</h2>
+          <p>{c.summary}</p>
+          <span class="more" aria-hidden="true">{d.proj.caseCta} →</span>
+        </a>
+      ))}</div>
+    </Fragment>)}
+
+    {kind === 'case' && (<Fragment>
+      <a class="caps back" href={url(lang, 'cases')}>← {d.cases.backAll}</a>
       <article class="prose" style="margin-top:40px">
         <p class="caps kicker">{d.proj.caseKicker} · {cs.client}</p>
         <h1>{cs.title}</h1>
         <p style="font-size:20px;color:#3f4a3f">{cs.summary}</p>
-        <img src={cs.image} alt={cs.imageAlt} width="1280" height="720">
+        <img class:list={[cs.imageSize[0] === cs.imageSize[1] && 'square']} src={cs.image} alt={cs.imageAlt} width={cs.imageSize[0]} height={cs.imageSize[1]}>
         {/* Una voce che inizia con "## " diventa un titolo. */}
         {cs.body.map((p) => p.startsWith('## ') ? <h2>{p.slice(3)}</h2> : <p>{p}</p>)}
         {cs.video && <p><a class="btn btn-line" href={cs.video} rel="noopener">{d.cases.watch} ↗</a></p>}
+        {cs.channelUrl && <p><a class="btn btn-line" href={cs.channelUrl} rel="noopener">{d.press.listen} ↗</a></p>}
+        {cs.storyUrl && <p><a class="btn btn-line" href={cs.storyUrl} rel="noopener">{d.cases.story} ↗</a></p>}
+        {used && <p><a href={used.href}>{d.press.solution.replace('{name}', used.name)} →</a></p>}
         <p><a class="btn" href={home + '#modulo'}>{d.cases.cta} ↗</a></p>
       </article>
     </Fragment>)}

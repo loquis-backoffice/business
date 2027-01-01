@@ -299,7 +299,8 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .sx-extra li { scroll-margin-top: 100px; }
 
 /* Progetti */
-.carousel { margin-bottom: 64px; }
+.carousel { margin-bottom: 32px; }
+.cases-all { margin-bottom: 64px; }
 .carousel-view { overflow: hidden; }
 .track { display: flex; transition: transform 0.5s ease; }
 @media (prefers-reduced-motion: reduce) { .track { transition: none; } }
@@ -402,7 +403,15 @@ a.sol-card:hover { color: var(--ink); background: #e6e8ef; }
 .prose { max-width: 760px; font-size: 18px; display: flex; flex-direction: column; gap: 18px; }
 .prose h1 { font-size: clamp(36px, 5vw, 64px); line-height: 1; }
 .prose h2 { font-size: 30px; margin-top: 16px; }
-.prose img { width: 100%; }
+.prose img { width: 100%; height: auto; }
+.prose img.square { max-width: 480px; }
+.case-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 48px 32px; }
+.case-card { display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--ink); }
+.case-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #dfe6da; border: 1px solid #cdd5c8; }
+.case-card h2 { font-size: 26px; line-height: 1.1; }
+.case-card p { font-size: 16px; color: #3f4a3f; }
+.case-card .more { font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--green-d); }
+.case-card:hover h2 { text-decoration: underline; text-underline-offset: 4px; }
 /* Pagina di una notizia Loquis */
 .press-item { max-width: 1280px; }
 .press-links ul { list-style: none; margin: 20px 0 0; padding: 0; }

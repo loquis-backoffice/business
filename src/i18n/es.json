@@ -170,7 +170,8 @@
     "read": "Leer"
   },
   "cases": {
-    "title": "Casos de estudio | Loquis", "description": "Los proyectos realizados por Loquis para entidades, destinos y empresas.",
+    "title": "Casos de estudio: podcasts para territorios | Loquis", "description": "Los proyectos de Loquis para entidades, museos, destinos y empresas: del Ministerio de Turismo italiano a Autogrill, de Ostia antica a las bodegas de Apulia.",
+    "h1": "Casos de estudio.", "intro": "Los proyectos realizados con entidades, museos, destinos y empresas. Cada uno parte de un lugar y de las historias de quienes lo viven.", "all": "Todos los casos de estudio", "story": "Escucha el relato en Loquis", "backAll": "Volver a los casos de estudio",
     "label": "Casos de estudio", "back": "Volver a los proyectos", "client": "Cliente", "watch": "Mira la serie en YouTube", "cta": "Hablemos de tu proyecto"
   },
   "legal": {

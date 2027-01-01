@@ -195,7 +195,7 @@
       "next": { "mappe-sonore": "Per produrre le storie e riunirle in un canale del territorio.", "podcast-tour": "Per trasformare le tappe in una visita guidata." }
     },
     "local-advertising": {
-      "name": "Local Advertising", "goal": "Audio spot di prossimità", "caption": "Illustrazione",
+      "name": "Local Advertising", "goal": "Spot audio di prossimità", "caption": "Illustrazione",
       "title": "Local Advertising: messaggi audio di prossimità | Loquis",
       "description": "Messaggi audio e notifiche che raggiungono chi si trova vicino alla tua attività o al tuo evento, grazie al GPS. Da 500 € per 3.000 ascolti.",
       "promise": "Il tuo messaggio per chi è nei dintorni.",

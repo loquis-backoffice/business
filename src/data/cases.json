@@ -2,6 +2,7 @@
   {
     "slug": "italia-it-videopodcast",
     "draft": false,
+    "featured": true,
     "image": "/img/italia-it-videopodcast.jpg",
     "client": { "it": "Ministero del Turismo", "es": "Ministerio de Turismo italiano", "en": "Italy’s Ministry of Tourism" },
     "title": { "it": "Italia.it Videopodcast", "es": "Italia.it Videopodcast", "en": "Italia.it Videopodcast" },
@@ -53,13 +54,694 @@
     }
   },
   {
+    "slug": "camminando-nel-cratere",
+    "draft": false,
+    "featured": true,
+    "image": "/img/cases/camminando-nel-cratere.webp",
+    "imageSize": [768, 432],
+    "client": { "it": "Commissario Straordinario Ricostruzione Sisma 2016", "es": "Comisario Extraordinario para la Reconstrucción, terremoto de 2016", "en": "Special Commissioner for Reconstruction, 2016 earthquake" },
+    "title": { "it": "Camminando nel Cratere", "es": "Camminando nel Cratere", "en": "Camminando nel Cratere" },
+    "imageAlt": {
+      "it": "Camminando nel Cratere: l’altopiano in fiore ai piedi dei monti",
+      "es": "Camminando nel Cratere: la meseta en flor al pie de los montes",
+      "en": "Camminando nel Cratere: the plateau in bloom at the foot of the mountains"
+    },
+    "channelUrl": "https://www.loquis.com/it/channel/488640/Camminando+nel+Cratere",
+    "solution": "mappe-sonore",
+    "summary": {
+      "it": "Storie di rinascita lungo l’Appennino: un viaggio sonoro tra Abruzzo, Lazio, Marche e Umbria, nei territori segnati dal sisma del 2016.",
+      "es": "Historias de renacimiento a lo largo de los Apeninos: un viaje sonoro por Abruzos, Lacio, Marcas y Umbría, en los territorios marcados por el terremoto de 2016.",
+      "en": "Stories of rebirth along the Apennines: an audio journey through Abruzzo, Lazio, Marche and Umbria, in the areas struck by the 2016 earthquake."
+    },
+    "body": {
+      "it": [
+        "## Quattro regioni, un filo comune",
+        "Il progetto racconta i comuni del cratere sismico attraverso i cammini che li attraversano: la Via di Francesco, il Cammino dei Cappuccini, il Cammino nelle Terre Mutate, il Cammino Naturale dei Parchi.",
+        "Da Amatrice a Camerino, da Arquata del Tronto a Norcia, le storie mettono al centro la memoria dei luoghi e le comunità che li abitano. L’invito è a un turismo lento e consapevole.",
+        "## Le voci",
+        "A raccontare sono Neri Marcorè, Nada e il Commissario alla Ricostruzione Guido Castelli, che ha promosso il progetto. Il canale è stato presentato alla BIT di Milano nel febbraio 2026, a dieci anni dal sisma, e conta 200 podcast."
+      ],
+      "es": [
+        "## Cuatro regiones, un hilo común",
+        "El proyecto cuenta los municipios del cráter sísmico a través de los caminos que los recorren: la Via di Francesco, el Cammino dei Cappuccini, el Cammino nelle Terre Mutate y el Cammino Naturale dei Parchi.",
+        "De Amatrice a Camerino, de Arquata del Tronto a Norcia, las historias ponen en el centro la memoria de los lugares y las comunidades que los habitan. Es una invitación a un turismo lento y consciente.",
+        "## Las voces",
+        "Narran Neri Marcorè, Nada y el Comisario para la Reconstrucción, Guido Castelli, que ha promovido el proyecto. El canal se presentó en la feria BIT de Milán en febrero de 2026, a los diez años del terremoto, y cuenta con 200 podcasts."
+      ],
+      "en": [
+        "## Four regions, one common thread",
+        "The project describes the municipalities of the earthquake zone through the walking routes that cross them: the Via di Francesco, the Cammino dei Cappuccini, the Cammino nelle Terre Mutate and the Cammino Naturale dei Parchi.",
+        "From Amatrice to Camerino, from Arquata del Tronto to Norcia, the stories focus on the memory of places and the communities that live there. They invite visitors to travel slowly and mindfully.",
+        "## The voices",
+        "The narrators are Neri Marcorè, Nada and the Reconstruction Commissioner Guido Castelli, who promoted the project. The channel was presented at the BIT trade fair in Milan in February 2026, ten years after the earthquake, and has 200 podcasts."
+      ]
+    }
+  },
+  {
+    "slug": "iter-io-te-e-roma",
+    "draft": false,
+    "featured": true,
+    "image": "/img/cases/iter-io-te-e-roma.webp",
+    "imageSize": [1280, 720],
+    "client": { "it": "Municipio I Roma Centro", "es": "Municipio I Roma Centro", "en": "Municipio I Roma Centro" },
+    "title": { "it": "ITER - Io, te e Roma", "es": "ITER - Io, te e Roma", "en": "ITER - You, Me and Rome" },
+    "imageAlt": {
+      "it": "ITER - Io, te e Roma: Gian Marco D’Eusebi davanti ai tetti e alle cupole del centro di Roma",
+      "es": "ITER - Io, te e Roma: Gian Marco D’Eusebi ante los tejados y las cúpulas del centro de Roma",
+      "en": "ITER - Io, te e Roma: Gian Marco D’Eusebi in front of the rooftops and domes of central Rome"
+    },
+    "channelUrl": { "it": "https://www.loquis.com/it/channel/321528/ITER+Io+te+e+Roma", "es": "https://www.loquis.com/it/channel/321528/ITER+Io+te+e+Roma", "en": "https://www.loquis.com/en/channel/321562/ITER+You+Me+and+Rome" },
+    "solution": "mappe-sonore",
+    "summary": {
+      "it": "Un viaggio sonoro tra i vicoli e le piazze del centro storico di Roma, alla scoperta di storie, leggende e memorie della città.",
+      "es": "Un viaje sonoro por las callejuelas y plazas del centro histórico de Roma, en busca de historias, leyendas y memorias de la ciudad.",
+      "en": "An audio journey through the lanes and squares of Rome’s historic centre, in search of the city’s stories, legends and memories."
+    },
+    "body": {
+      "it": [
+        "## Il progetto",
+        "ITER è il podcast del Municipio I Roma Centro, realizzato in collaborazione con Loquis. Racconta il centro della capitale partendo dalle storie meno conosciute, con mini-tour tematici sui punti di interesse del Municipio.",
+        "Lo conduce Gian Marco D’Eusebi, autore e comunicatore noto online come Azzykky.",
+        "## Dove si ascolta",
+        "Il progetto prevede 15 episodi, in italiano e in inglese, pubblicati a partire dal 31 luglio 2026. Sono geolocalizzati: su Loquis si ascoltano passeggiando, davanti ai luoghi di cui parlano."
+      ],
+      "es": [
+        "## El proyecto",
+        "ITER es el podcast del Municipio I Roma Centro, el distrito del centro histórico, realizado en colaboración con Loquis. Cuenta el corazón de la capital a partir de sus historias menos conocidas, con minirrutas temáticas por los puntos de interés del distrito.",
+        "Lo presenta Gian Marco D’Eusebi, autor y comunicador conocido en la red como Azzykky.",
+        "## Dónde se escucha",
+        "El proyecto prevé 15 episodios, en italiano y en inglés, publicados a partir del 31 de julio de 2026. Están geolocalizados: en Loquis se escuchan paseando, ante los lugares de los que hablan."
+      ],
+      "en": [
+        "## The project",
+        "ITER is the podcast of Municipio I Roma Centro, the historic centre’s district council, made in collaboration with Loquis. It describes the heart of the capital through its lesser-known stories, with short themed tours of the district’s points of interest.",
+        "The host is Gian Marco D’Eusebi, an author and communicator known online as Azzykky.",
+        "## Where to listen",
+        "The project includes 15 episodes, in Italian and English, released from 31 July 2026. They are geolocated: on Loquis, you can hear them as you walk, in front of the places they describe."
+      ]
+    }
+  },
+  {
+    "slug": "mosaico-di-voci",
+    "draft": false,
+    "featured": true,
+    "image": "/img/cases/mosaico-di-voci.webp",
+    "imageSize": [1280, 720],
+    "client": { "it": "Parco archeologico di Ostia antica", "es": "Parque arqueológico de Ostia antica", "en": "Archaeological Park of Ostia Antica" },
+    "title": { "it": "Mosaico di voci", "es": "Mosaico di voci", "en": "Mosaico di voci" },
+    "imageAlt": {
+      "it": "Mosaico di voci: busti e teste di epoca romana esposti nel Parco archeologico di Ostia antica",
+      "es": "Mosaico di voci: bustos y cabezas de época romana expuestos en el Parque arqueológico de Ostia antica",
+      "en": "Mosaico di voci: Roman busts and heads on display at the Archaeological Park of Ostia Antica"
+    },
+    "channelUrl": "https://www.loquis.com/it/channel/436302/Mosaico+di+voci+Storie+di+Ostia+antica+e+Porto",
+    "solution": "podcast-tour",
+    "summary": {
+      "it": "Le storie e i protagonisti dell’antica Ostia e di Porto, per scoprire la città multietnica alla foce del Tevere.",
+      "es": "Las historias y los protagonistas de la antigua Ostia y de Porto, para descubrir la ciudad multiétnica de la desembocadura del Tíber.",
+      "en": "The stories and people of ancient Ostia and Portus, to discover the multi-ethnic city at the mouth of the Tiber."
+    },
+    "body": {
+      "it": [
+        "## Il porto di Roma, tappa per tappa",
+        "Il podcast del Parco archeologico di Ostia antica, realizzato con Loquis, racconta la città tra il II e il III secolo d.C.: un centro commerciale vivace e cosmopolita, dove persone e culture di tutto il Mediterraneo vivevano fianco a fianco.",
+        "Ogni episodio è una tappa: Porta Romana, il Piazzale delle Corporazioni, i quartieri residenziali, le necropoli di Pianabella e Laurentina, il Castello di Giulio II, il Museo delle navi romane di Fiumicino.",
+        "## Le voci di chi studia la città",
+        "Gli episodi sono 13, di circa 7-8 minuti. Alla narrazione si alternano esperti e archeologi, tra cui il direttore del Parco Alessandro D’Alessio. Si ascoltano sul sito e sull’app Loquis, durante la visita o da casa."
+      ],
+      "es": [
+        "## El puerto de Roma, etapa a etapa",
+        "El podcast del Parque arqueológico de Ostia antica, realizado con Loquis, cuenta la ciudad entre los siglos II y III d. C.: un centro comercial vivo y cosmopolita, donde personas y culturas de todo el Mediterráneo convivían.",
+        "Cada episodio es una etapa: Porta Romana, el Piazzale delle Corporazioni, los barrios residenciales, las necrópolis de Pianabella y Laurentina, el Castillo de Julio II, el Museo de las naves romanas de Fiumicino.",
+        "## Las voces de quienes estudian la ciudad",
+        "Son 13 episodios, de unos 7-8 minutos. La narración se alterna con expertos y arqueólogos, entre ellos el director del Parque, Alessandro D’Alessio. Se escuchan en la web y en la app de Loquis, durante la visita o desde casa."
+      ],
+      "en": [
+        "## Rome’s harbour, stop by stop",
+        "The podcast of the Archaeological Park of Ostia Antica, made with Loquis, describes the city between the 2nd and 3rd centuries AD: a lively, cosmopolitan trading centre where people and cultures from across the Mediterranean lived side by side.",
+        "Each episode is a stop: Porta Romana, the Piazzale delle Corporazioni, the residential districts, the Pianabella and Laurentina necropolises, the Castle of Julius II, the Museum of Roman Ships in Fiumicino.",
+        "## The voices of those who study the city",
+        "There are 13 episodes of around 7-8 minutes. The narration alternates with experts and archaeologists, including the Park’s director, Alessandro D’Alessio. They are available on the Loquis website and app, during the visit or at home."
+      ]
+    }
+  },
+  {
+    "slug": "spagna-affascinante",
+    "draft": false,
+    "featured": true,
+    "image": "/img/cases/spagna-affascinante.webp",
+    "imageSize": [1280, 720],
+    "client": { "it": "Ente Spagnolo del Turismo a Roma", "es": "Oficina Española de Turismo en Roma", "en": "Spanish Tourist Office in Rome" },
+    "title": { "it": "Spagna Affascinante", "es": "Spagna Affascinante", "en": "Spagna Affascinante" },
+    "imageAlt": {
+      "it": "Spagna Affascinante: il museo Guggenheim di Bilbao nella copertina del canale",
+      "es": "Spagna Affascinante: el museo Guggenheim de Bilbao en la portada del canal",
+      "en": "Spagna Affascinante: the Guggenheim Museum Bilbao on the channel cover"
+    },
+    "channelUrl": "https://www.loquis.com/it/channel/280608/Spagna+Affascinante",
+    "solution": "mappe-sonore",
+    "summary": {
+      "it": "La Spagna fuori dai percorsi più noti: paesaggi, città, tradizioni e sapori in un canale podcast per i viaggiatori italiani.",
+      "es": "La España que queda fuera de las rutas más conocidas: paisajes, ciudades, tradiciones y sabores en un canal de podcast para los viajeros italianos.",
+      "en": "Spain beyond the best-known routes: landscapes, cities, traditions and flavours in a podcast channel for Italian travellers."
+    },
+    "body": {
+      "it": [
+        "## Quattro itinerari",
+        "L’Ente Spagnolo del Turismo a Roma ha scelto Loquis per raccontare la Spagna meno scontata. Il canale conta 15 episodi geolocalizzati, divisi in quattro itinerari.",
+        "«Assaggi del Nord» segue i paesaggi verdi e le tradizioni atlantiche. «Itinerario Don Chisciotte» attraversa la Mancia. «Itinerario del Califfato» va da Granada a Cordova. «Aragona, crocevia di culture» racconta i castelli e l’incontro tra religioni.",
+        "## Scritto e narrato da Loquis Factory",
+        "I testi sono di Margherita Paglionico, la voce di Isabella Tabarini, entrambe della Loquis Factory. Il canale è online da giugno 2025 e si ascolta gratis sul sito e sull’app."
+      ],
+      "es": [
+        "## Cuatro itinerarios",
+        "La Oficina Española de Turismo en Roma eligió Loquis para contar la España menos previsible. El canal reúne 15 episodios geolocalizados, divididos en cuatro itinerarios.",
+        "«Assaggi del Nord» sigue los paisajes verdes y las tradiciones atlánticas. «Itinerario Don Chisciotte» atraviesa La Mancha. «Itinerario del Califfato» va de Granada a Córdoba. «Aragona, crocevia di culture» habla de los castillos y del encuentro entre religiones.",
+        "## Escrito y narrado por Loquis Factory",
+        "Los textos son de Margherita Paglionico y la voz, de Isabella Tabarini, ambas de Loquis Factory. El canal está en línea desde junio de 2025 y se escucha gratis en la web y en la app."
+      ],
+      "en": [
+        "## Four itineraries",
+        "The Spanish Tourist Office in Rome chose Loquis to describe a less predictable Spain. The channel has 15 geolocated episodes, divided into four itineraries.",
+        "“Assaggi del Nord” follows the green landscapes and Atlantic traditions. “Itinerario Don Chisciotte” crosses La Mancha. “Itinerario del Califfato” runs from Granada to Cordoba. “Aragona, crocevia di culture” tells of castles and the meeting of religions.",
+        "## Written and narrated by Loquis Factory",
+        "The texts are by Margherita Paglionico and the voice is Isabella Tabarini’s, both from Loquis Factory. The channel has been online since June 2025 and is free on the website and app."
+      ]
+    }
+  },
+  {
+    "slug": "autogrill-stories",
+    "draft": false,
+    "featured": true,
+    "image": "/img/cases/autogrill-stories.webp",
+    "imageSize": [1280, 720],
+    "client": { "it": "Autogrill", "es": "Autogrill", "en": "Autogrill" },
+    "title": { "it": "Autogrill Stories", "es": "Autogrill Stories", "en": "Autogrill Stories" },
+    "imageAlt": {
+      "it": "Autogrill Stories: una viaggiatrice con le cuffie davanti a un’area di servizio Autogrill",
+      "es": "Autogrill Stories: una viajera con auriculares ante un área de servicio Autogrill",
+      "en": "Autogrill Stories: a traveller wearing headphones in front of an Autogrill service area"
+    },
+    "channelUrl": "https://www.loquis.com/it/channel/147712/Autogrill+Stories",
+    "solution": "mappe-sonore",
+    "summary": {
+      "it": "Storie, curiosità e itinerari per scoprire cultura, paesaggi e sapori nei dintorni degli Autogrill.",
+      "es": "Historias, curiosidades e itinerarios para descubrir la cultura, los paisajes y los sabores en los alrededores de los Autogrill.",
+      "en": "Stories, curiosities and itineraries to discover culture, landscapes and flavours around Autogrill service areas."
+    },
+    "body": {
+      "it": [
+        "## La sosta diventa un punto di partenza",
+        "Autogrill Stories è il primo canale podcast di Autogrill, realizzato con Loquis e presentato nell’aprile 2025. L’idea è semplice: intorno a ogni area di sosta c’è un territorio che chi viaggia spesso attraversa senza conoscere.",
+        "I 30 episodi portano verso borghi, bellezze naturali, tradizioni ed eccellenze gastronomiche poco lontani dall’autostrada, con itinerari da seguire subito o da tenere per il prossimo viaggio.",
+        "## Un brand che racconta i luoghi",
+        "Per un marchio presente lungo le strade italiane, il podcast è un modo per parlare ai viaggiatori attraverso i posti che incontrano. Il canale si ascolta su Loquis."
+      ],
+      "es": [
+        "## La parada se convierte en punto de partida",
+        "Autogrill Stories es el primer canal de podcast de Autogrill, realizado con Loquis y presentado en abril de 2025. La idea es sencilla: alrededor de cada área de servicio hay un territorio que quien viaja suele atravesar sin conocerlo.",
+        "Los 30 episodios llevan a pueblos, parajes naturales, tradiciones y especialidades gastronómicas cercanos a la autopista, con itinerarios para seguir en el momento o guardar para el próximo viaje.",
+        "## Una marca que cuenta los lugares",
+        "Para una marca presente en las carreteras italianas, el podcast es una forma de hablar a los viajeros a través de los lugares que encuentran. El canal se escucha en Loquis."
+      ],
+      "en": [
+        "## A stop becomes a starting point",
+        "Autogrill Stories is Autogrill’s first podcast channel, made with Loquis and presented in April 2025. The idea is simple: around every service area there is a place that travellers often cross without getting to know it.",
+        "The 30 episodes lead to villages, natural beauty spots, traditions and fine food not far from the motorway, with itineraries to follow right away or save for the next trip.",
+        "## A brand that tells the story of places",
+        "For a brand found along Italy’s roads, the podcast is a way to speak to travellers through the places they come across. The channel is available on Loquis."
+      ]
+    }
+  },
+  {
+    "slug": "palazzo-montemartini",
+    "draft": false,
+    "image": "/img/cases/palazzo-montemartini.webp",
+    "imageSize": [1024, 675],
+    "client": { "it": "Palazzo Montemartini", "es": "Palazzo Montemartini", "en": "Palazzo Montemartini" },
+    "title": { "it": "Palazzo Montemartini, la mappa dell’hotel", "es": "Palazzo Montemartini, el mapa del hotel", "en": "Palazzo Montemartini, the hotel map" },
+    "imageAlt": {
+      "it": "La pagina con la mappa di Roma e i racconti audio di Palazzo Montemartini, aperta su un computer",
+      "es": "La página con el mapa de Roma y los relatos de audio de Palazzo Montemartini, abierta en un ordenador",
+      "en": "The page with the map of Rome and Palazzo Montemartini’s audio stories, open on a laptop"
+    },
+    "storyUrl": { "it": "https://www.loquis.com/it/loquis/11094418/Palazzo+Montemartini+Eleganza+tra+Storia+e+Modernit", "es": "https://www.loquis.com/es/loquis/11095608/Palazzo+Montemartini+Elegancia+entre+Historia+y+Modernidad", "en": "https://www.loquis.com/en/loquis/11095606/Palazzo+Montemartini+Elegance+Between+History+and+Modernity" },
+    "solution": "licensing",
+    "summary": {
+      "it": "Una mappa di Roma con racconti audio, dedicata agli ospiti dell’hotel: la scoperta della città comincia dalla struttura.",
+      "es": "Un mapa de Roma con relatos de audio, dedicado a los huéspedes del hotel: el descubrimiento de la ciudad empieza en el propio establecimiento.",
+      "en": "A map of Rome with audio stories for the hotel’s guests: discovering the city starts from the property itself."
+    },
+    "body": {
+      "it": [
+        "## Dal benvenuto alla scoperta",
+        "L’ospite riceve il link alla guida nelle comunicazioni di benvenuto o inquadra il QR code in hotel. Sul telefono trova una mappa di Roma con i racconti dei luoghi: sceglie un punto e ne ascolta la storia.",
+        "## Una pagina con l’identità dell’hotel",
+        "La pagina porta il marchio della struttura e mette insieme mappa, racconti dei dintorni e storia del palazzo. Per lo staff è un materiale pronto da condividere prima dell’arrivo e durante il soggiorno."
+      ],
+      "es": [
+        "## De la bienvenida al descubrimiento",
+        "El huésped recibe el enlace a la guía en las comunicaciones de bienvenida o escanea el código QR en el hotel. En el teléfono encuentra un mapa de Roma con los relatos de los lugares: elige un punto y escucha su historia.",
+        "## Una página con la identidad del hotel",
+        "La página lleva la marca del establecimiento y reúne el mapa, los relatos de los alrededores y la historia del palacio. Para el personal es un material listo para compartir antes de la llegada y durante la estancia."
+      ],
+      "en": [
+        "## From welcome to discovery",
+        "Guests receive the link to the guide in their welcome messages or scan the QR code at the hotel. On their phone they find a map of Rome with the stories of its places: they pick a spot and listen.",
+        "## A page with the hotel’s identity",
+        "The page carries the property’s branding and brings together the map, stories of the surrounding area and the history of the building. For staff, it is ready-made material to share before arrival and during the stay."
+      ]
+    }
+  },
+  {
+    "slug": "matera",
+    "draft": false,
+    "image": "/img/cases/matera.webp",
+    "imageSize": [720, 720],
+    "client": { "it": "Morellini · Feltrinelli", "es": "Morellini · Feltrinelli", "en": "Morellini · Feltrinelli" },
+    "title": { "it": "Matera, la guida da ascoltare", "es": "Matera, la guía para escuchar", "en": "Matera, a guide to listen to" },
+    "imageAlt": {
+      "it": "Copertina della guida audio Matera: la città dei Sassi con i marchi Morellini e Feltrinelli",
+      "es": "Portada de la audioguía Matera: la ciudad de los Sassi con las marcas Morellini y Feltrinelli",
+      "en": "Cover of the Matera audio guide: the city of the Sassi with the Morellini and Feltrinelli brands"
+    },
+    "channelUrl": "https://www.loquis.com/it/channel/135369/Matera+Guida+Feltrinelli+Morellini",
+    "solution": "mappe-sonore",
+    "summary": {
+      "it": "Dalle pagine di una guida alle strade di Matera: una raccolta di storie per leggere la città dei Sassi attraverso l’ascolto.",
+      "es": "De las páginas de una guía a las calles de Matera: una colección de historias para leer la ciudad de los Sassi a través de la escucha.",
+      "en": "From the pages of a guidebook to the streets of Matera: a collection of stories to read the city of the Sassi by listening."
+    },
+    "body": {
+      "it": [
+        "## Una guida che si ascolta sul posto",
+        "Matera invita a guardare, ma anche a fermarsi e capire. Il progetto porta il lavoro di una guida editoriale nel linguaggio dell’audio, con storie che si seguono bene anche camminando.",
+        "Ogni racconto ha un titolo, un’immagine e un punto sulla mappa. Si può scegliere una tappa prima di partire, oppure ritrovare la storia quando si è nelle vicinanze.",
+        "## Per gli editori di viaggio",
+        "Un canale dedicato tiene insieme i contenuti e mantiene visibile il marchio dell’editore. Il testo già scritto trova così un secondo pubblico: quello che arriva in città e vuole ascoltare."
+      ],
+      "es": [
+        "## Una guía que se escucha sobre el terreno",
+        "Matera invita a mirar, pero también a detenerse y comprender. El proyecto lleva el trabajo de una guía editorial al lenguaje del audio, con historias que se siguen bien incluso caminando.",
+        "Cada relato tiene un título, una imagen y un punto en el mapa. Se puede elegir una etapa antes de salir o reencontrar la historia cuando se está cerca.",
+        "## Para las editoriales de viajes",
+        "Un canal propio reúne los contenidos y mantiene visible la marca de la editorial. El texto ya escrito encuentra así un segundo público: el que llega a la ciudad y quiere escuchar."
+      ],
+      "en": [
+        "## A guide to hear on the spot",
+        "Matera invites you to look, but also to pause and understand. The project brings the work of a published guide into the language of audio, with stories that are easy to follow even while walking.",
+        "Each story has a title, an image and a point on the map. You can choose a stop before setting off, or find the story again when you are nearby.",
+        "## For travel publishers",
+        "A dedicated channel holds the content together and keeps the publisher’s brand visible. Text that already exists finds a second audience: people who arrive in the city and want to listen."
+      ]
+    }
+  },
+  {
+    "slug": "pompei-la-citta-viva",
+    "draft": false,
+    "image": "/img/cases/pompei-la-citta-viva.webp",
+    "imageSize": [720, 720],
+    "client": { "it": "Piano P · Electa", "es": "Piano P · Electa", "en": "Piano P · Electa" },
+    "title": { "it": "Pompei. La città viva", "es": "Pompei. La città viva", "en": "Pompei. La città viva" },
+    "imageAlt": {
+      "it": "Copertina illustrata di Pompei. La città viva: una persona cammina verso il Vesuvio tra le case antiche",
+      "es": "Portada ilustrada de Pompei. La città viva: una persona camina hacia el Vesubio entre las casas antiguas",
+      "en": "Illustrated cover of Pompei. La città viva: a person walking towards Vesuvius among the ancient houses"
+    },
+    "channelUrl": "https://www.loquis.com/it/channel/126907/Pompei+La+citt+viva",
+    "solution": "mappe-sonore",
+    "summary": {
+      "it": "Ascoltare Pompei per immaginare la città prima che diventasse un sito archeologico: la serie di Piano P con Electa, anche su Loquis.",
+      "es": "Escuchar Pompeya para imaginar la ciudad antes de que fuera un yacimiento arqueológico: la serie de Piano P con Electa, también en Loquis.",
+      "en": "Listening to Pompeii to imagine the city before it became an archaeological site: the series by Piano P with Electa, also on Loquis."
+    },
+    "body": {
+      "it": [
+        "## Una città abitata",
+        "La serie è prodotta da Piano P in collaborazione con Electa. In sei puntate, condotte da Carlo Annese, racconta la vita quotidiana, le arti e i costumi dell’antica Pompei, la storia degli scavi e l’influenza della città sulla cultura degli ultimi tre secoli.",
+        "Intervengono 26 ospiti tra archeologi, studiosi, artisti e scrittori, insieme a Massimo Osanna, allora direttore del Parco archeologico.",
+        "## Il ruolo di Loquis",
+        "Loquis ospita la serie in un canale dedicato e la lega ai luoghi di cui parla. Un podcast già pubblicato altrove trova così anche l’ascolto di chi sta visitando Pompei o sta preparando il viaggio."
+      ],
+      "es": [
+        "## Una ciudad habitada",
+        "La serie es una producción de Piano P en colaboración con Electa. En seis entregas, presentadas por Carlo Annese, cuenta la vida cotidiana, las artes y las costumbres de la antigua Pompeya, la historia de las excavaciones y la influencia de la ciudad en la cultura de los últimos tres siglos.",
+        "Participan 26 invitados, entre arqueólogos, estudiosos, artistas y escritores, junto a Massimo Osanna, entonces director del Parque arqueológico.",
+        "## El papel de Loquis",
+        "Loquis aloja la serie en un canal propio y la vincula a los lugares de los que habla. Un podcast ya publicado en otros medios llega así también a quien está visitando Pompeya o preparando el viaje."
+      ],
+      "en": [
+        "## A city full of life",
+        "The series is produced by Piano P in collaboration with Electa. In six episodes hosted by Carlo Annese, it describes the everyday life, arts and customs of ancient Pompeii, the history of the excavations and the city’s influence on the culture of the last three centuries.",
+        "It features 26 guests, including archaeologists, scholars, artists and writers, together with Massimo Osanna, then director of the Archaeological Park.",
+        "## The role of Loquis",
+        "Loquis hosts the series in a dedicated channel and links it to the places it describes. A podcast already published elsewhere also reaches people who are visiting Pompeii or planning their trip."
+      ]
+    }
+  },
+  {
+    "slug": "tesori-della-malopolska",
+    "draft": false,
+    "image": "/img/cases/tesori-della-malopolska.webp",
+    "imageSize": [720, 720],
+    "client": { "it": "Regione Małopolska", "es": "Región de Małopolska", "en": "Małopolska Region" },
+    "title": { "it": "I tesori della Małopolska", "es": "Los tesoros de Małopolska", "en": "The treasures of Małopolska" },
+    "imageAlt": {
+      "it": "Copertina de I tesori della Małopolska: la basilica di Santa Maria a Cracovia",
+      "es": "Portada de Los tesoros de Małopolska: la basílica de Santa María de Cracovia",
+      "en": "Cover of The treasures of Małopolska: St Mary’s Basilica in Kraków"
+    },
+    "channelUrl": "https://www.loquis.com/it/channel/131270/I+tesori+della+Malopolska",
+    "solution": "mappe-sonore",
+    "summary": {
+      "it": "Un viaggio nella Małopolska, la regione polacca di Cracovia, attraverso le sue storie: un percorso audio da esplorare con il proprio ritmo.",
+      "es": "Un viaje por Małopolska, la región polaca de Cracovia, a través de sus historias: un recorrido en audio para explorar a tu propio ritmo.",
+      "en": "A journey through Małopolska, the Polish region of Kraków, told through its stories: an audio route to explore at your own pace."
+    },
+    "body": {
+      "it": [
+        "## Raccontare un’intera regione",
+        "Quando la destinazione è una regione, il racconto deve tenere insieme luoghi diversi senza ridurli a un elenco di attrazioni. Il canale offre un filo narrativo che accompagna chi viaggia da una tappa alla successiva.",
+        "Il linguaggio è pensato per chi incontra la Małopolska per la prima volta: il contesto di una storia conta quanto il luogo in cui è ambientata.",
+        "## Prima e durante il viaggio",
+        "Luoghi, paesaggio e patrimonio culturale si alternano. Ogni racconto è legato a un punto sulla mappa: aiuta a immaginare un itinerario da casa e si ritrova durante il soggiorno."
+      ],
+      "es": [
+        "## Contar una región entera",
+        "Cuando el destino es una región, el relato debe unir lugares distintos sin reducirlos a una lista de atracciones. El canal ofrece un hilo narrativo que acompaña a quien viaja de una etapa a la siguiente.",
+        "El lenguaje está pensado para quien descubre Małopolska por primera vez: el contexto de una historia cuenta tanto como el lugar en el que se ambienta.",
+        "## Antes y durante el viaje",
+        "Se alternan lugares, paisaje y patrimonio cultural. Cada relato está vinculado a un punto del mapa: ayuda a imaginar un itinerario desde casa y se reencuentra durante la estancia."
+      ],
+      "en": [
+        "## Telling the story of a whole region",
+        "When the destination is a region, the narrative must hold different places together without reducing them to a list of attractions. The channel offers a thread that accompanies travellers from one stop to the next.",
+        "The language is meant for people discovering Małopolska for the first time: the context of a story matters as much as the place where it is set.",
+        "## Before and during the trip",
+        "Places, landscape and cultural heritage alternate. Each story is linked to a point on the map: it helps listeners imagine an itinerary at home and find it again during their stay."
+      ]
+    }
+  },
+  {
+    "slug": "sorelle-pepe-winery",
+    "draft": false,
+    "image": "/img/cases/sorelle-pepe-winery.webp",
+    "imageSize": [1160, 1160],
+    "client": { "it": "Cantina vinicola, Puglia", "es": "Bodega, Apulia", "en": "Winery, Puglia" },
+    "title": { "it": "Sorelle Pepe Winery", "es": "Sorelle Pepe Winery", "en": "Sorelle Pepe Winery" },
+    "imageAlt": {
+      "it": "La masseria delle Sorelle Pepe tra i campi di Poggiorsini, in bianco e nero",
+      "es": "La masía de las hermanas Pepe entre los campos de Poggiorsini, en blanco y negro",
+      "en": "The Pepe sisters’ farmhouse among the fields of Poggiorsini, in black and white"
+    },
+    "storyUrl": "https://www.loquis.com/it/loquis/14745683/Sorelle+Pepe+Winery+l+Anima+dell+Aglianico+tra+Puglia+e+Basilicata",
+    "solution": "genius-loquis",
+    "summary": {
+      "it": "Quattro sorelle, l’Aglianico e una storia di famiglia al confine tra Puglia e Basilicata, in un racconto della raccolta Genius Loquis.",
+      "es": "Cuatro hermanas, el Aglianico y una historia de familia en la frontera entre Apulia y Basilicata, en un relato de la colección Genius Loquis.",
+      "en": "Four sisters, Aglianico wine and a family story on the border between Puglia and Basilicata, in a story from the Genius Loquis collection."
+    },
+    "body": {
+      "it": [
+        "## Una storia di famiglia",
+        "A Poggiorsini, Caterina, Valentina, Micaela e Raffaella portano avanti l’eredità di famiglia in una masseria con due secoli di storia. Il racconto segue il passaggio tra le generazioni e il lavoro con l’Aglianico, nelle versioni rosso e rosé.",
+        "## Il territorio dentro il racconto",
+        "Il racconto fa parte di Genius Loquis - Eccellenze dai territori, la raccolta con cui Loquis dà voce ad aziende, strutture e botteghe legate a un luogo. Chi è in zona lo trova sulla mappa, gli altri lo ascoltano dal sito o dall’app."
+      ],
+      "es": [
+        "## Una historia de familia",
+        "En Poggiorsini, Caterina, Valentina, Micaela y Raffaella continúan el legado familiar en una masía con dos siglos de historia. El relato sigue el relevo entre generaciones y el trabajo con el Aglianico, en sus versiones tinto y rosado.",
+        "## El territorio dentro del relato",
+        "El relato forma parte de Genius Loquis - Eccellenze dai territori, la colección con la que Loquis da voz a empresas, alojamientos y comercios vinculados a un lugar. Quien está cerca lo encuentra en el mapa; los demás lo escuchan en la web o en la app."
+      ],
+      "en": [
+        "## A family story",
+        "In Poggiorsini, Caterina, Valentina, Micaela and Raffaella carry on the family legacy in a farmhouse with two centuries of history. The story follows the handover between generations and their work with Aglianico, in red and rosé versions.",
+        "## The place within the story",
+        "The story is part of Genius Loquis - Eccellenze dai territori, the collection in which Loquis gives a voice to businesses, hotels and shops rooted in a place. People nearby find it on the map; everyone else can listen on the website or app."
+      ]
+    }
+  },
+  {
+    "slug": "la-plage-resort",
+    "draft": false,
+    "image": "/img/cases/la-plage-resort.webp",
+    "imageSize": [1160, 1160],
+    "client": { "it": "Resort, Taormina", "es": "Resort, Taormina", "en": "Resort, Taormina" },
+    "title": { "it": "La Plage Resort", "es": "La Plage Resort", "en": "La Plage Resort" },
+    "imageAlt": {
+      "it": "Ritratto in bianco e nero per il racconto di La Plage Resort nella raccolta Genius Loquis",
+      "es": "Retrato en blanco y negro para el relato de La Plage Resort en la colección Genius Loquis",
+      "en": "Black and white portrait for the La Plage Resort story in the Genius Loquis collection"
+    },
+    "storyUrl": "https://www.loquis.com/it/loquis/14856753/La+Plage+Resort+il+segreto+elegante+di+Taormina",
+    "solution": "genius-loquis",
+    "summary": {
+      "it": "L’ospitalità di Taormina raccontata attraverso il paesaggio di Isola Bella, in un racconto della raccolta Genius Loquis.",
+      "es": "La hospitalidad de Taormina contada a través del paisaje de Isola Bella, en un relato de la colección Genius Loquis.",
+      "en": "Taormina’s hospitality told through the landscape of Isola Bella, in a story from the Genius Loquis collection."
+    },
+    "body": {
+      "it": [
+        "## L’ospitalità incontra il paesaggio",
+        "La Plage Resort si trova a Taormina, nel contesto di Isola Bella. Il racconto descrive il rapporto tra la struttura, il mare e la vegetazione mediterranea, con architetture leggere che lasciano spazio al paesaggio. Anche la cucina, legata a ingredienti locali e di stagione, entra nella storia.",
+        "## Un luogo da conoscere ascoltando",
+        "Il racconto fa parte di Genius Loquis - Eccellenze dai territori, la raccolta con cui Loquis dà voce ad aziende, strutture e botteghe legate a un luogo. Chi è in zona lo trova sulla mappa, gli altri lo ascoltano dal sito o dall’app."
+      ],
+      "es": [
+        "## La hospitalidad se encuentra con el paisaje",
+        "La Plage Resort está en Taormina, en el entorno de Isola Bella. El relato describe la relación entre el establecimiento, el mar y la vegetación mediterránea, con arquitecturas ligeras que dejan espacio al paisaje. También la cocina, ligada a ingredientes locales y de temporada, entra en la historia.",
+        "## Un lugar para conocer escuchando",
+        "El relato forma parte de Genius Loquis - Eccellenze dai territori, la colección con la que Loquis da voz a empresas, alojamientos y comercios vinculados a un lugar. Quien está cerca lo encuentra en el mapa; los demás lo escuchan en la web o en la app."
+      ],
+      "en": [
+        "## Hospitality meets landscape",
+        "La Plage Resort is in Taormina, in the setting of Isola Bella. The story describes the relationship between the property, the sea and the Mediterranean vegetation, with light architecture that leaves room for the landscape. The cuisine, rooted in local and seasonal ingredients, is part of the story too.",
+        "## A place to get to know by listening",
+        "The story is part of Genius Loquis - Eccellenze dai territori, the collection in which Loquis gives a voice to businesses, hotels and shops rooted in a place. People nearby find it on the map; everyone else can listen on the website or app."
+      ]
+    }
+  },
+  {
+    "slug": "rosemary-terra-e-sapori",
+    "draft": false,
+    "image": "/img/cases/rosemary-terra-e-sapori.webp",
+    "imageSize": [1280, 1280],
+    "client": { "it": "Ristorante, Roma", "es": "Restaurante, Roma", "en": "Restaurant, Rome" },
+    "title": { "it": "Rosemary Terra e Sapori", "es": "Rosemary Terra e Sapori", "en": "Rosemary Terra e Sapori" },
+    "imageAlt": {
+      "it": "Il gruppo di lavoro di Rosemary Terra e Sapori nel ristorante, in bianco e nero",
+      "es": "El equipo de Rosemary Terra e Sapori en el restaurante, en blanco y negro",
+      "en": "The Rosemary Terra e Sapori team in the restaurant, in black and white"
+    },
+    "storyUrl": { "it": "https://www.loquis.com/it/loquis/14501403/Rosemary+Terra+e+Sapori+Il+gusto+sostenibile+e+l+anima+romana", "es": "https://www.loquis.com/it/loquis/14501403/Rosemary+Terra+e+Sapori+Il+gusto+sostenibile+e+l+anima+romana", "en": "https://www.loquis.com/en/loquis/14539766/Rosemary+Terra+e+Sapori+Sustainable+taste+and+the+Roman+soul" },
+    "solution": "genius-loquis",
+    "summary": {
+      "it": "La ristorazione sostenibile incontra l’inclusione sociale nel cuore di Roma, in un racconto della raccolta Genius Loquis.",
+      "es": "La restauración sostenible se une a la inclusión social en el corazón de Roma, en un relato de la colección Genius Loquis.",
+      "en": "Sustainable food meets social inclusion in the heart of Rome, in a story from the Genius Loquis collection."
+    },
+    "body": {
+      "it": [
+        "## Un ristorante e la sua città",
+        "Il podcast «Il gusto sostenibile e l’anima romana» presenta Rosemary Terra e Sapori attraverso le scelte che lo distinguono: una cucina attenta alla sostenibilità e un gruppo di lavoro che fa spazio all’inclusione sociale.",
+        "## Un racconto che resta sulla mappa",
+        "Il racconto fa parte di Genius Loquis - Eccellenze dai territori, la raccolta con cui Loquis dà voce ad aziende, strutture e botteghe legate a un luogo. Chi è in zona lo trova sulla mappa, gli altri lo ascoltano dal sito o dall’app."
+      ],
+      "es": [
+        "## Un restaurante y su ciudad",
+        "El podcast «Il gusto sostenibile e l’anima romana» presenta Rosemary Terra e Sapori a través de las decisiones que lo distinguen: una cocina atenta a la sostenibilidad y un equipo que da espacio a la inclusión social.",
+        "## Un relato que permanece en el mapa",
+        "El relato forma parte de Genius Loquis - Eccellenze dai territori, la colección con la que Loquis da voz a empresas, alojamientos y comercios vinculados a un lugar. Quien está cerca lo encuentra en el mapa; los demás lo escuchan en la web o en la app."
+      ],
+      "en": [
+        "## A restaurant and its city",
+        "The podcast “Il gusto sostenibile e l’anima romana” presents Rosemary Terra e Sapori through the choices that set it apart: cooking with an eye to sustainability and a team that makes room for social inclusion.",
+        "## A story that stays on the map",
+        "The story is part of Genius Loquis - Eccellenze dai territori, the collection in which Loquis gives a voice to businesses, hotels and shops rooted in a place. People nearby find it on the map; everyone else can listen on the website or app."
+      ]
+    }
+  },
+  {
+    "slug": "prisco-pizza-spirits",
+    "draft": false,
+    "image": "/img/cases/prisco-pizza-spirits.webp",
+    "imageSize": [1279, 1280],
+    "client": { "it": "Pizzeria, Boscotrecase", "es": "Pizzería, Boscotrecase", "en": "Pizzeria, Boscotrecase" },
+    "title": { "it": "Prisco Pizza & Spirits", "es": "Prisco Pizza & Spirits", "en": "Prisco Pizza & Spirits" },
+    "imageAlt": {
+      "it": "Due persone di Prisco Pizza & Spirits con una pizza e un cocktail, in bianco e nero",
+      "es": "Dos personas de Prisco Pizza & Spirits con una pizza y un cóctel, en blanco y negro",
+      "en": "Two people from Prisco Pizza & Spirits with a pizza and a cocktail, in black and white"
+    },
+    "storyUrl": "https://www.loquis.com/it/loquis/14882910/Prisco+Pizza+Spirits+dove+la+pizza+incontra+la+mixology",
+    "solution": "genius-loquis",
+    "summary": {
+      "it": "La pizza vesuviana incontra la mixology a Boscotrecase, alle pendici del Vesuvio, in un racconto della raccolta Genius Loquis.",
+      "es": "La pizza vesubiana se encuentra con la mixología en Boscotrecase, en las laderas del Vesubio, en un relato de la colección Genius Loquis.",
+      "en": "Vesuvian pizza meets mixology in Boscotrecase, on the slopes of Vesuvius, in a story from the Genius Loquis collection."
+    },
+    "body": {
+      "it": [
+        "## Dove la pizza incontra la mixology",
+        "Il titolo del podcast dice già tutto: da una parte la tradizione della pizza vesuviana, dall’altra l’arte dei cocktail. A unirle è un locale di Boscotrecase, ai piedi del Vesuvio.",
+        "## Un racconto che resta sulla mappa",
+        "Il racconto fa parte di Genius Loquis - Eccellenze dai territori, la raccolta con cui Loquis dà voce ad aziende, strutture e botteghe legate a un luogo. Chi è in zona lo trova sulla mappa, gli altri lo ascoltano dal sito o dall’app."
+      ],
+      "es": [
+        "## Donde la pizza se encuentra con la mixología",
+        "El título del podcast ya lo dice todo: por un lado, la tradición de la pizza vesubiana; por otro, el arte de los cócteles. Las une un local de Boscotrecase, a los pies del Vesubio.",
+        "## Un relato que permanece en el mapa",
+        "El relato forma parte de Genius Loquis - Eccellenze dai territori, la colección con la que Loquis da voz a empresas, alojamientos y comercios vinculados a un lugar. Quien está cerca lo encuentra en el mapa; los demás lo escuchan en la web o en la app."
+      ],
+      "en": [
+        "## Where pizza meets mixology",
+        "The podcast’s title says it all: on one side the tradition of Vesuvian pizza, on the other the art of cocktails. What unites them is a restaurant in Boscotrecase, at the foot of Vesuvius.",
+        "## A story that stays on the map",
+        "The story is part of Genius Loquis - Eccellenze dai territori, the collection in which Loquis gives a voice to businesses, hotels and shops rooted in a place. People nearby find it on the map; everyone else can listen on the website or app."
+      ]
+    }
+  },
+  {
+    "slug": "porto-di-mola",
+    "draft": false,
+    "image": "/img/cases/porto-di-mola.webp",
+    "imageSize": [1280, 1280],
+    "client": { "it": "Tenuta agricola, Galluccio", "es": "Finca agrícola, Galluccio", "en": "Farm estate, Galluccio" },
+    "title": { "it": "Porto di Mola", "es": "Porto di Mola", "en": "Porto di Mola" },
+    "imageAlt": {
+      "it": "Ritratto in bianco e nero per il racconto di Porto di Mola nella raccolta Genius Loquis",
+      "es": "Retrato en blanco y negro para el relato de Porto di Mola en la colección Genius Loquis",
+      "en": "Black and white portrait for the Porto di Mola story in the Genius Loquis collection"
+    },
+    "storyUrl": "https://www.loquis.com/it/loquis/15021293/Porto+Di+Mola",
+    "solution": "genius-loquis",
+    "summary": {
+      "it": "La vite e l’olivo incontrano l’innovazione nella tenuta Porto di Mola, a Galluccio, in un racconto della raccolta Genius Loquis.",
+      "es": "La vid y el olivo se encuentran con la innovación en la finca Porto di Mola, en Galluccio, en un relato de la colección Genius Loquis.",
+      "en": "Vines and olive trees meet innovation on the Porto di Mola estate in Galluccio, in a story from the Genius Loquis collection."
+    },
+    "body": {
+      "it": [
+        "## Tradizione e innovazione in tenuta",
+        "Porto di Mola coltiva vite e olivo a Galluccio. Il podcast presenta la tenuta a partire da questo doppio legame: con una tradizione agricola del territorio e con il modo in cui oggi la si rinnova.",
+        "## Un racconto che resta sulla mappa",
+        "Il racconto fa parte di Genius Loquis - Eccellenze dai territori, la raccolta con cui Loquis dà voce ad aziende, strutture e botteghe legate a un luogo. Chi è in zona lo trova sulla mappa, gli altri lo ascoltano dal sito o dall’app."
+      ],
+      "es": [
+        "## Tradición e innovación en la finca",
+        "Porto di Mola cultiva vid y olivo en Galluccio. El podcast presenta la finca a partir de este doble vínculo: con una tradición agrícola del territorio y con la manera en que hoy se renueva.",
+        "## Un relato que permanece en el mapa",
+        "El relato forma parte de Genius Loquis - Eccellenze dai territori, la colección con la que Loquis da voz a empresas, alojamientos y comercios vinculados a un lugar. Quien está cerca lo encuentra en el mapa; los demás lo escuchan en la web o en la app."
+      ],
+      "en": [
+        "## Tradition and innovation on the estate",
+        "Porto di Mola grows vines and olive trees in Galluccio. The podcast presents the estate through this double bond: with a local farming tradition and with the way it is being renewed today.",
+        "## A story that stays on the map",
+        "The story is part of Genius Loquis - Eccellenze dai territori, the collection in which Loquis gives a voice to businesses, hotels and shops rooted in a place. People nearby find it on the map; everyone else can listen on the website or app."
+      ]
+    }
+  },
+  {
+    "slug": "classic-challenge",
+    "draft": false,
+    "image": "/img/cases/classic-challenge.webp",
+    "imageSize": [800, 800],
+    "client": { "it": "Progetto culturale", "es": "Proyecto cultural", "en": "Cultural project" },
+    "title": { "it": "Classic Challenge", "es": "Classic Challenge", "en": "Classic Challenge" },
+    "imageAlt": {
+      "it": "Copertina di Classic Challenge: una statua antica e la Torre di Pisa su fondo verde",
+      "es": "Portada de Classic Challenge: una estatua antigua y la Torre de Pisa sobre fondo verde",
+      "en": "Classic Challenge cover: an ancient statue and the Leaning Tower of Pisa on a green background"
+    },
+    "solution": "mappe-sonore",
+    "summary": {
+      "it": "Un invito a scoprire il patrimonio attraverso l’ascolto, tra curiosità, contenuti culturali e luoghi da esplorare.",
+      "es": "Una invitación a descubrir el patrimonio a través de la escucha, entre curiosidad, contenidos culturales y lugares por explorar.",
+      "en": "An invitation to discover heritage through listening, between curiosity, cultural content and places to explore."
+    },
+    "body": {
+      "it": [
+        "## La curiosità apre il racconto",
+        "Come avvicinare le persone a un contenuto culturale e invitarle ad approfondirlo? Classic Challenge parte dalla curiosità: racconta un dettaglio, dà contesto a un luogo e apre una nuova domanda.",
+        "## Un formato, più storie",
+        "L’identità visiva tiene insieme i contenuti e li rende riconoscibili. Ogni racconto sviluppa un tema preciso e si ascolta anche da solo, ma invita a proseguire verso una storia collegata o verso il luogo di cui parla."
+      ],
+      "es": [
+        "## La curiosidad abre el relato",
+        "¿Cómo acercar a las personas a un contenido cultural e invitarlas a profundizar? Classic Challenge parte de la curiosidad: cuenta un detalle, da contexto a un lugar y abre una nueva pregunta.",
+        "## Un formato, varias historias",
+        "La identidad visual une los contenidos y los hace reconocibles. Cada relato desarrolla un tema concreto y también se escucha por separado, pero invita a seguir hacia una historia relacionada o hacia el lugar del que habla."
+      ],
+      "en": [
+        "## Curiosity opens the story",
+        "How do you bring people closer to cultural content and invite them to explore it? Classic Challenge starts from curiosity: it tells a detail, gives context to a place and opens up a new question.",
+        "## One format, many stories",
+        "The visual identity holds the content together and makes it recognisable. Each story develops a specific theme and can be heard on its own, but invites listeners on to a related story or to the place it describes."
+      ]
+    }
+  },
+  {
+    "slug": "last-minute",
+    "draft": false,
+    "image": "/img/cases/last-minute.webp",
+    "imageSize": [1024, 682],
+    "client": { "it": "Distribuzione e analisi degli ascolti", "es": "Distribución y análisis de las escuchas", "en": "Distribution and listening analysis" },
+    "title": { "it": "Last Minute", "es": "Last Minute", "en": "Last Minute" },
+    "imageAlt": {
+      "it": "Una persona consulta sul telefono una pagina con podcast di viaggio",
+      "es": "Una persona consulta en el teléfono una página con podcasts de viajes",
+      "en": "A person looking at a page of travel podcasts on a phone"
+    },
+    "solution": "licensing",
+    "summary": {
+      "it": "Seguire l’interesse per una destinazione attraverso l’audio: contenuti di viaggio, distribuzione e lettura degli ascolti.",
+      "es": "Seguir el interés por un destino a través del audio: contenidos de viaje, distribución y lectura de las escuchas.",
+      "en": "Tracking interest in a destination through audio: travel content, distribution and the reading of listening data."
+    },
+    "body": {
+      "it": [
+        "## Capire che cosa interessa a chi viaggia",
+        "Il progetto osserva per ventisei settimane il rapporto tra destinazioni e contenuti audio: quali mete attirano l’attenzione, quali storie vengono ascoltate, come cambia l’interesse nel tempo.",
+        "## Dai dati alle scelte editoriali",
+        "Il confronto per periodo, mercato e destinazione distingue chi ha solo visto un contenuto da chi lo ha ascoltato davvero. Il risultato aiuta a decidere quali temi approfondire e quali destinazioni raccontare meglio."
+      ],
+      "es": [
+        "## Entender qué interesa a quien viaja",
+        "El proyecto observa durante veintiséis semanas la relación entre destinos y contenidos de audio: qué destinos atraen la atención, qué historias se escuchan y cómo cambia el interés con el tiempo.",
+        "## De los datos a las decisiones editoriales",
+        "La comparación por periodo, mercado y destino distingue a quien solo ha visto un contenido de quien lo ha escuchado de verdad. El resultado ayuda a decidir qué temas profundizar y qué destinos contar mejor."
+      ],
+      "en": [
+        "## Understanding what interests travellers",
+        "Over twenty-six weeks, the project looks at the relationship between destinations and audio content: which places attract attention, which stories are listened to, how interest changes over time.",
+        "## From data to editorial choices",
+        "Comparing by period, market and destination separates people who merely saw a piece of content from those who actually listened. The result helps decide which themes to explore further and which destinations to describe better."
+      ]
+    }
+  },
+  {
     "slug": "esempio-caso-studio",
     "draft": true,
     "image": "",
     "client": { "it": "[Cliente]", "es": "[Cliente]", "en": "[Client]" },
     "title": { "it": "[Titolo]", "es": "[Título]", "en": "[Title]" },
     "imageAlt": { "it": "", "es": "", "en": "" },
-    "summary": { "it": "[Due o tre righe.]", "es": "[Dos o tres líneas.]", "en": "[Two or three lines.]" },
-    "body": { "it": ["[Testo.]"], "es": ["[Texto.]"], "en": ["[Text.]"] }
+    "summary": {
+      "it": "[Due o tre righe.]",
+      "es": "[Dos o tres líneas.]",
+      "en": "[Two or three lines.]"
+    },
+    "body": {
+      "it": [
+        "[Testo.]"
+      ],
+      "es": [
+        "[Texto.]"
+      ],
+      "en": [
+        "[Text.]"
+      ]
+    }
   }
 ]

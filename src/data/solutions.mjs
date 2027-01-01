@@ -38,7 +38,7 @@ export const SOLUTION_PROJECTS = {
   navi: { name: 'Voci dal lago, Museo delle Navi Romane', image: '/img/solutions/pj-navi.webp', href: 'https://www.loquis.com/it/channel/528043/Voci+dal+lago+Le+navi+romane+e+il+Museo+di+Nemi' },
   changes: { name: 'Fondazione CHANGES', image: '/img/solutions/pj-changes.webp', href: 'https://www.loquis.com/it/channel/420726/Fondazione+CHANGES' },
   mhg: { name: 'Mediterranean Hospitality', image: '/img/press/mediterranean-hospitality.webp', press: 'mediterranean-hospitality' },
-  montemartini: { name: 'Palazzo Montemartini', image: '/img/solutions/pj-montemartini.webp', href: 'https://www.loquis.biz/it/hotel-map-new/' },
+  montemartini: { name: 'Palazzo Montemartini', image: '/img/solutions/pj-montemartini.webp', case: 'palazzo-montemartini' },
   italia: { name: 'Italia.it Videopodcast', image: '/img/italia-it-videopodcast.jpg', case: 'italia-it-videopodcast' },
   portale: { name: 'Portale Italia.it', image: '/img/solutions/pj-portale.webp', href: 'https://www.italia.it/it/italia/archivio-podcast' },
   sardegna: { name: 'Regione Sardegna', image: '/img/solutions/pj-sardegna.webp', href: 'https://www.loquis.com/it/channel/387727/La+rete+dei+Borghi+caratteristici+della+Sardegna' },

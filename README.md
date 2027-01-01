@@ -34,7 +34,7 @@ Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex`, sia nell'HTML sia nel
 | Audio dell'hero e delle sezioni | `public/audio/<lingua>/` e percorsi in `src/config.mjs` |
 | Testi legali | `src/i18n/*.json` (voce `legal`) o incorporati da iubenda |
 | Uscite stampa | un file per uscita in `src/press/` (modello: `_modello.md`) |
-| Casi studio | `src/data/cases.json` (`"draft": false` per pubblicare) |
+| Casi studio | `src/data/cases.json` (`"draft": false` per pubblicare, `"featured": true` per mostrarlo anche in home) |
 
 ## Dove sono i contenuti
 

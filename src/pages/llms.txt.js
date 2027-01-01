@@ -31,6 +31,7 @@ export function GET({ site }) {
     ...LANGS.map((l) => `- [${t(l).nav.solutions} (${l})](${abs(url(l, 'solutions'))})`),
     ...LANGS.map((l) => `- [Magazine (${l})](${abs(url(l, 'magazine'))})`),
     ...LANGS.map((l) => `- [${t(l).press.label} (${l})](${abs(url(l, 'press'))})`),
+    ...LANGS.map((l) => `- [${t(l).cases.label} (${l})](${abs(url(l, 'cases'))})`),
     ...getCases('it').filter((c) => !c.pending).map((c) => `- [${c.title}](${abs(c.href)}): ${c.summary}`),
     '',
     '## Progetti e notizie Loquis',

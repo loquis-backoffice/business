@@ -27,7 +27,7 @@
   "listenSection": "Ascolta la sezione",
   "prod": {
     "label": "Produzione", "side": "Loquis Factory",
-    "h2": "Ad ogni luogo<br>il suo podcast.",
+    "h2": "A ogni luogo<br>il suo podcast.",
     "p": "<b class=\"accent\">Loquis Factory è l’unica società di produzione podcast specializzata nel racconto dei luoghi.</b> Un network di oltre 100 autori, speaker, creator e sound designer trasforma ogni luogo nel suo podcast: ricerca sul campo, scrittura, voci e sound design.",
     "cta": "Parla con la Factory",
     "stylesLabel": "Stili di produzione",
@@ -170,7 +170,8 @@
     "read": "Leggi"
   },
   "cases": {
-    "title": "Casi studio | Loquis", "description": "I progetti realizzati da Loquis per enti, destinazioni e imprese.",
+    "title": "Casi studio: i podcast per territori e imprese | Loquis", "description": "I progetti di Loquis per enti, musei, destinazioni e imprese: dal Ministero del Turismo ad Autogrill, da Ostia antica alle cantine della Puglia.",
+    "h1": "Casi studio.", "intro": "I progetti realizzati con enti, musei, destinazioni e imprese. Ognuno parte da un luogo e dalle storie di chi lo vive.", "all": "Tutti i casi studio", "story": "Ascolta il racconto su Loquis", "backAll": "Torna ai casi studio",
     "label": "Casi studio", "back": "Torna ai progetti", "client": "Cliente", "watch": "Guarda la serie su YouTube", "cta": "Parliamo del tuo progetto"
   },
   "legal": {

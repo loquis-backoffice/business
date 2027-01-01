@@ -170,7 +170,8 @@
     "read": "Read"
   },
   "cases": {
-    "title": "Case studies | Loquis", "description": "Projects delivered by Loquis for public bodies, destinations and businesses.",
+    "title": "Case studies: podcasts for places and brands | Loquis", "description": "Loquis projects for public bodies, museums, destinations and businesses: from Italy’s Ministry of Tourism to Autogrill, from Ostia Antica to Puglia wineries.",
+    "h1": "Case studies.", "intro": "Projects made with public bodies, museums, destinations and businesses. Each one starts from a place and the stories of the people who know it.", "all": "All case studies", "story": "Listen to the story on Loquis", "backAll": "Back to case studies",
     "label": "Case studies", "back": "Back to projects", "client": "Client", "watch": "Watch the series on YouTube", "cta": "Let’s talk about your project"
   },
   "legal": {

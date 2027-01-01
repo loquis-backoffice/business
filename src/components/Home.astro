@@ -12,7 +12,7 @@ import { clients, projects } from '../data/home.mjs';
 const { lang } = Astro.props;
 const d = t(lang);
 const news = getNews(lang).slice(0, 6);
-const cases = getCases(lang);
+const cases = getCases(lang).filter((c) => c.featured); // gli altri sono nella pagina dei casi studio
 const heroAudio = (SITE.audio[lang] || {}).hero;
 const pad = (n) => String(n).padStart(2, '0');
 const numColors = ['#78db8e', '#a3afff', '#ffb86b', '#f0f0f4'];
@@ -159,6 +159,7 @@ const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp
       )}
     </div>
   )}
+  <p class="cases-all"><a class="btn btn-line" href={url(lang, 'cases')}>{d.cases.all} ↗</a></p>
 
   <div class="marquee" aria-label={d.proj.clientsAria}>
     <p class="caps kicker">{d.proj.clients}</p>
@@ -182,11 +183,10 @@ const compLabel = (c) => `${d.sol.includes}: ${c.split('').map((k) => d.sol.comp
   </div>
   <div class="carousel-view">
     <div class="track pj-track" data-pj-track>
-      {projects.map(([name, file, cat, href], i) => (
+      {projects.map(([name, file, cat, href]) => (
         <div class="pj">
           <div class="pj-cover">
             <img src={`/img/projects/${file}.jpg`} alt={name} width="300" height="300" loading="lazy">
-            <Play k={'pj' + i} src="estratto" lang={lang} label={`${d.proj.excerpt}: ${name}`} />
           </div>
           <a href={href} rel="noopener"><span class="caps kicker">{d.proj.cat[cat]}</span><strong>{name} <span class="accent-dark" aria-hidden="true">↗</span></strong></a>
         </div>

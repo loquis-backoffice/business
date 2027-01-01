@@ -14,10 +14,18 @@ es:
   summary: "Le vie dei Monti Azzurri es el canal de podcast en Loquis que cuenta el interior de Las Marcas. El proyecto nace en el marco de las estrategias de puesta en valor territorial promovidas por la Unione Montana dei Monti Azzurri, con el objetivo de promover el patrimonio cultural, el paisaje y la identidad de la zona."
   seoTitle: "Le vie dei Monti Azzurri: el podcast de Las Marcas"
   seoDescription: "El proyecto de la Unione Montana dei Monti Azzurri con Loquis para dar a conocer el patrimonio cultural y paisajístico del interior de Las Marcas."
+  body:
+    - "Siete itinerarios narrativos, entre ellos el Anello della Val di Fiastra, la Sibilla, la Pedemontana y el Acquerello piceno, unen pueblos como San Ginesio, Loro Piceno, Urbisaglia, Tolentino, Belforte del Chienti y Caldarola. Se pasa por abadías, teatros, museos y los paisajes de Leopardi, con especial atención a quien viaja a pie o en bicicleta."
+    - "Los textos son de Lucia Tancredi, que los narra junto a Neri Marcorè. Una serie de entrevistas da la palabra a quienes viven y trabajan en estas tierras."
+    - "El canal se presentó en la Pinacoteca de Ripe San Ginesio. Para Giampiero Feliciotti, presidente de la Unione Montana, es fruto de más de diez años de trabajo en movilidad sostenible y turismo lento. La producción es de Loquis Factory y la coordinación, de Sandro Polci."
 en:
   summary: "Le vie dei Monti Azzurri is the podcast channel on Loquis that tells the story of inland Marche. The project is part of the local development strategies promoted by the Unione Montana dei Monti Azzurri, and aims to promote the area’s cultural heritage, landscape and identity."
   seoTitle: "Le vie dei Monti Azzurri: a podcast on inland Marche"
   seoDescription: "The Unione Montana dei Monti Azzurri project with Loquis to showcase the cultural and landscape heritage of inland Marche."
+  body:
+    - "Seven narrative itineraries, including the Val di Fiastra loop, the Sibilla, the Pedemontana and the Acquerello piceno, connect villages such as San Ginesio, Loro Piceno, Urbisaglia, Tolentino, Belforte del Chienti and Caldarola. They pass abbeys, theatres, museums and the landscapes of the poet Leopardi, with particular attention to those travelling on foot or by bike."
+    - "The texts are by Lucia Tancredi, who narrates them with Neri Marcorè. A series of interviews gives a voice to those who live and work in the area."
+    - "The channel was presented at the Pinacoteca in Ripe San Ginesio. For Giampiero Feliciotti, president of the Unione Montana, it grew out of more than ten years’ work on sustainable mobility and slow tourism. The production is by Loquis Factory, coordinated by Sandro Polci."
 links:
   - source: "Agenzia ANSA"
     title: "Nasce 'Le Vie dei Monti Azzurri', podcast per raccontare le Marche interne"
@@ -78,3 +86,9 @@ links:
     text: "Tra borghi e paesaggi dei Monti Azzurri, questo itinerario di due giorni svela un’entroterra autentico, da vivere anche attraverso…"
     image: /img/press/le-vie-dei-monti-azzurri-12.webp
 ---
+
+Sette itinerari narrativi, tra cui l’Anello della Val di Fiastra, la Sibilla, la Pedemontana e l’Acquerello piceno, collegano borghi come San Ginesio, Loro Piceno, Urbisaglia, Tolentino, Belforte del Chienti e Caldarola. Si passa da abbazie, teatri, musei e paesaggi leopardiani, con un’attenzione particolare a chi viaggia a piedi o in bicicletta.
+
+I testi sono di Lucia Tancredi, che li racconta insieme a Neri Marcorè. Una serie di interviste dà la parola a chi in queste terre vive e lavora.
+
+Il canale è stato presentato alla Pinacoteca di Ripe San Ginesio. Per Giampiero Feliciotti, presidente dell’Unione Montana, nasce da oltre dieci anni di lavoro sulla mobilità dolce e sul turismo lento. La produzione è di Loquis Factory, il coordinamento di Sandro Polci.
