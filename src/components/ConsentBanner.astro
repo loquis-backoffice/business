@@ -9,8 +9,7 @@ const c = t(Astro.props.lang).consent;
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
   </button>
   <h2 id="consent-title" tabindex="-1">{c.title}</h2>
-  <p>{c.text}</p>
-  <a class="more" href={SITE.cookiePolicy} rel="noopener">{c.link}</a>
+  <p>{c.text} <a href={SITE.cookiePolicy} rel="noopener">{c.link}</a></p>
   <div class="choices">
     <button type="button" class="btn" data-consent="no">{c.reject}</button>
     <button type="button" class="btn" data-consent="si">{c.accept}</button>

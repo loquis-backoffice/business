@@ -190,7 +190,7 @@
   },
   "consent": {
     "title": "Cookies and statistics",
-    "text": "We use technical cookies to run the site and, only with your consent, Google Analytics to understand in aggregate how it is used. You can change your mind at any time from “Consent management” at the bottom of the page.",
+    "text": "We use technical cookies and, only if you accept, Google Analytics for aggregate statistics. You can change your mind from “Consent management” at the bottom of the page.",
     "link": "Cookie policy", "reject": "Reject", "accept": "Accept", "close": "Close and reject statistics cookies", "manage": "Consent management"
   },
   "notFound": { "title": "Page not found", "text": "The address has changed or the page no longer exists. You can start again from here.", "home": "Go to the home page" },

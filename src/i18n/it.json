@@ -190,7 +190,7 @@
   },
   "consent": {
     "title": "Cookie e statistiche",
-    "text": "Usiamo cookie tecnici per far funzionare il sito e, solo con il tuo consenso, Google Analytics per capire in forma aggregata come viene usato. Puoi cambiare idea quando vuoi da «Gestione del consenso» in fondo alla pagina.",
+    "text": "Usiamo cookie tecnici e, solo se accetti, Google Analytics per statistiche aggregate. Puoi cambiare idea da «Gestione del consenso» in fondo alla pagina.",
     "link": "Cookie policy", "reject": "Rifiuta", "accept": "Accetta", "close": "Chiudi e rifiuta i cookie statistici", "manage": "Gestione del consenso"
   },
   "notFound": { "title": "Pagina non trovata", "text": "L’indirizzo è cambiato o la pagina non esiste più. Puoi ripartire da qui.", "home": "Vai alla home" },
