@@ -8,7 +8,7 @@
   "nav": { "skip": "Ir al contenido", "label": "Navegación principal", "home": "Loquis, volver al inicio", "factory": "Factory", "solutions": "Soluciones", "projects": "Proyectos", "observatory": "Observatorio", "about": "Quiénes somos", "contact": "Contáctanos", "menu": "Abrir o cerrar el menú", "language": "Idioma" },
   "hero": {
     "kicker": "Podcasts geolocalizados para territorios, cultura y empresas",
-    "h1": "Cada lugar<br>tiene una <span class=\"accent\">voz.</span>",
+    "h1": "Cada lugar<br>tiene una <span class=\"accent\">historia.</span>",
     "listen": "Escucha: In viaggio con Fresi - La leggenda di Tavolara",
     "tags": ["Producción", "Distribución", "Promoción"],
     "scroll": "scroll",
