@@ -14,7 +14,7 @@ const name = `${x.title} - ${x.sub}`;
   )}
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-pod">
-    <p><strong lang="it">{x.title}</strong><span lang={c.subTranslated ? undefined : 'it'}>{x.sub}</span></p>
+    <p><strong lang="it">{x.title}</strong><span lang={c.subTranslated ? undefined : 'it'}>{x.sub}</span>{x.by && <span class="by">{x.by}</span>}</p>
     {audio && (
       <button type="button" class="hero-play" data-audio="hero" data-src={audio} data-name={name} aria-label={`${h.listen}: ${name}`}>
         <span class="pulse"></span><span class="pulse"></span>

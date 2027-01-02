@@ -15,7 +15,7 @@
     "covers": {
       "fresi": {"title": "In viaggio con Fresi", "sub": "La leggenda di Tavolara", "alt": "Fotomontaje: Stefano Fresi con mochila en un sendero de la isla de Tavolara, con el mar de fondo", "credit": "Fotomontaje realizado con IA a partir de dos fotos de Wikimedia Commons: el paisaje de Roberto Mura (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA 3.0</a>) y el retrato de Francyskus (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>). Imagen distribuida con licencia <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"license noopener\">CC BY-SA</a>."},
       "mantova": {"title": "Mantova, sinfonia di racconti", "sub": "con Neri Marcorè", "alt": "Portada del podcast «Mantova, sinfonia di racconti»: retrato en blanco y negro de Neri Marcorè ante el perfil de Mantua, con el castillo de San Jorge y la cúpula de San Andrés"},
-      "barriocast": {"title": "Barriocast", "sub": "Salvatore Esposito e il primo ciak di Gomorra a Ponticelli", "alt": "Portada del podcast Barriocast: diez voces del canal con auriculares y micrófono, en blanco y negro, sobre un fondo geométrico de colores"}
+      "barriocast": {"title": "Barriocast", "sub": "Salvatore Esposito e il primo ciak di Gomorra a Ponticelli", "by": "de Boris Sollazzo & Friends", "alt": "Portada del podcast Barriocast: diez voces del canal con auriculares y micrófono, en blanco y negro, sobre un fondo geométrico de colores"}
     }
   },
   "about": {
