@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { LANGS, url, isPlaceholder } from './src/config.mjs';
+import { externalLinks } from './src/external-links.mjs';
 
 // SITE_URL: indirizzo pubblico del sito (prova o definitivo), senza barra finale.
 const site = process.env.SITE_URL || 'https://business.loquis.com';
@@ -19,5 +20,5 @@ export default defineConfig({
   build: { format: 'directory' },
   redirects: { '/': '/it/' },
   // Le versioni nelle altre lingue sono dichiarate (hreflang) in ogni pagina.
-  integrations: [sitemap({ filter: (page) => !pending.includes(new URL(page).pathname) })],
+  integrations: [sitemap({ filter: (page) => !pending.includes(new URL(page).pathname) }), externalLinks(site)],
 });

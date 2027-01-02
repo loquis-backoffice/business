@@ -43,6 +43,7 @@ Con `SITE_INDEXABLE=false` ogni pagina esce con `noindex`, sia nell'HTML sia nel
 - Notizie del Magazine: `src/data/news.json` (le aggiorna l'agente: vedi `agent/magazine-agent.md`)
 - Clienti, mappe sonore, loghi istituzionali: `src/data/home.mjs`
 - Indirizzi delle pagine per lingua: `src/config.mjs`
+- Link verso altri siti: si aprono da soli in una nuova scheda, ci pensa la build (`src/external-links.mjs`)
 
 ## Parte legale e cookie
 
