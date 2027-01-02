@@ -1,5 +1,6 @@
 import sharp from 'sharp';
 import { join } from 'node:path';
+import { LANGS } from '../../../config.mjs';
 import { SOLUTIONS } from '../../../data/solutions.mjs';
 import { getPress, getCases } from '../../../lib.mjs';
 
@@ -7,7 +8,9 @@ import { getPress, getCases } from '../../../lib.mjs';
 // (alcune piattaforme non leggono il formato WebP). Si creano da sole per ogni notizia e caso studio.
 export function getStaticPaths() {
   const items = [
-    ['home', '/img/hero-tavolara.webp', 'right'], // il protagonista è a destra
+    // Home e pagine senza immagine propria: logo e titolo, una per lingua (1200 x 630, testi nel quadrato centrale)
+    ['home', '../src/assets/share/home-it.jpg'], // indirizzo usato dai link condivisi in passato
+    ...LANGS.map((l) => ['home-' + l, `../src/assets/share/home-${l}.jpg`]),
     ['magazine', '/img/magazine-osservatorio.webp'],
     ['soluzioni', '/img/solutions/hero-mappe-sonore.webp'],
     ...SOLUTIONS.map((s) => ['soluzione-' + s.id, `/img/solutions/${s.og || s.image}.webp`]),

@@ -10,7 +10,7 @@ import josefin from '@fontsource-variable/josefin-sans/files/josefin-sans-latin-
 import analytics from '../snippets/analytics.html?raw';
 import ConsentBanner from '../components/ConsentBanner.astro';
 
-const { lang, title, description, alternates, canonical, image = '/img/og/home.jpg', imageAlt, type = 'website', noindex = false, translated = LANGS, crumbs, jsonld = [], light = false, ctaHref, ctaLabel } = Astro.props;
+const { lang, title, description, alternates, canonical, image = `/img/og/home-${Astro.props.lang}.jpg`, imageAlt = Astro.props.image ? undefined : `Loquis: ${t(Astro.props.lang).hero.h1.replace(/<[^>]+>/g, '')}`, type = 'website', noindex = false, translated = LANGS, crumbs, jsonld = [], light = false, ctaHref, ctaLabel } = Astro.props;
 const d = t(lang);
 const abs = absUrl;
 const self = canonical || Astro.url.pathname.replace(/\/?$/, '/');
