@@ -123,7 +123,8 @@ b.p { color: var(--green); } b.d { color: var(--blue); } b.r { color: var(--oran
   .hero-pod p { text-align: left; }
   .hero-panel { top: 80px; height: auto; max-height: 430px; object-position: top; -webkit-mask: linear-gradient(to top, transparent 0%, #000 var(--fade)); mask: linear-gradient(to top, transparent 0%, #000 var(--fade)); }
   .cover-panel .hero-pod strong { font-size: 19px; }
-  .hero-pod p:has(.by) { gap: 0; font-size: 13px; }
+  .hero-pod p:has(.by) { gap: 0; font-size: 13px; line-height: 1.25; }
+  .hero-pod:has(.by) { padding-block: 2px; }
 }
 /* Computer: "group" = più persone, payoff su una riga in basso; "person" = ritratto a destra, testi a sinistra */
 @media (min-width: 901px) {
