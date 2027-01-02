@@ -19,5 +19,5 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory' },
   // Le versioni nelle altre lingue sono dichiarate (hreflang) in ogni pagina.
-  integrations: [sitemap({ filter: (page) => !pending.includes(new URL(page).pathname) }), externalLinks(site)],
+  integrations: [sitemap({ filter: (page) => new URL(page).pathname !== '/' && !pending.includes(new URL(page).pathname) }), externalLinks(site)],
 });
